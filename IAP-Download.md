@@ -1,18 +1,17 @@
-# 다운로드
-## Android 용 다운로드
+# Download
+## Download for Android
 
-|다운로드|설명|
+|Download|Description|
 |-----|-----|
-|[iap_plugin (zip)](http://dev.onestore.co.kr/devpoc/reference/attach/iap_plugin.zip/TstoreDevCenter/Tools_IAP)|인앱SDK 최신 라이브러리|
-[iap_sample(zip)](http://dev.onestore.co.kr/devpoc/reference/attach/iap_sample_dev.zip/TstoreDevCenter/Tools_IAP)|최신 인앱SDK가 적용된 테스트앱(apk)|
+|[iap_plugin (zip)](http://dev.onestore.co.kr/devpoc/reference/attach/iap_plugin.zip/TstoreDevCenter/Tools_IAP)|This is the latest In-App SDK library|
+[iap_sample(zip)](http://dev.onestore.co.kr/devpoc/reference/attach/iap_sample_dev.zip/TstoreDevCenter/Tools_IAP)|This is the test App with the latest In-App SDK (apk)|
 
 <br>
 
-## 게임엔진 지원
+## Support Game Engines
 
-ONE 스토어 인앱결제는 Unity3D와 Unreal 엔진을 공식 지원합니다. 
-기본적으로 인앱결제를 구현하는 방법은 동일하나, 부가적인 설정이 필요합니다.
+Unity3D and Unreal engines are officially supported by ONE store IAP (In-App Purchase). The In-App purchase is implemented in the same way by default, however that requires additional settings.
 
-|다운로드|설명|
+|Download|Description|
 |-------|-----|
-|[Unity3D (zip)](http://dev.onestore.co.kr/devpoc/reference/attach/Unity3D.zip/TstoreDevCenter/Tools_IAP)|Unity3D엔진 대응을 위한 `unity_adaptor라이브러리 / 각종파일(cs파일, AndroidManifest.xml) / 테스트앱(apk)` 제공 |
+|[Unity3D (zip)](http://dev.onestore.co.kr/devpoc/reference/attach/Unity3D.zip/TstoreDevCenter/Tools_IAP)|This provides Unity_adaptor library / A range of files, including CS files and AndroidManifest.xml / Test App (apk) to respond to the Unity3D engine |
