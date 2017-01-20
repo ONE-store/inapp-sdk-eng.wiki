@@ -29,5 +29,13 @@
 * 고객 관리하기
   * [개발자 가이드](./CS-Developer-Guide)
   * [레퍼런스](./CS-Reference)
-* 약관 및 법률
+* 약관&법률 및 지적재산권센터
   * [개발자 가이드](./Legal-Developer-Guide)
+  * [소프트웨어 판매약관](./Terms-of-Service-for-the-Sale-of-Software)
+  * [개발자센터 이용약관](./Term-of-Services-for-ONE-store-Developer-Center)
+  * [개인정보 처리방침](./Privacy-Policy)
+  * [개인정보 수집 및 이용안내](./Personal-Information-Collection-and-Usage-Agreement)
+  * [지적재산권보호센터](./Intellectual-Property-Rights-Protection-Center)
+* 약관&법률(작가)
+ * [ONE books 작가서비스 이용약관](./Term-of-Services-for-ONE-books-Writer-Service)
+ * [ONE books 콘텐츠 판매약관](./Terms-of-Service-for-the-Sale-of-ONE-books-Contents)
