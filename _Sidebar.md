@@ -5,21 +5,21 @@
 * 상품 등록하기
   * [개발자 가이드](./Apps-Developer-Guide)
   * [레퍼런스](./Apps-Reference)
-* 인앱 개발하기
-  * [다운로드](./IAP-Download)
-  * [개발자 가이드](./IAP-Developer-Guide)
-  * [게임엔진(Unity) 개발가이드](./IAP-Game-Unity-Developer-Guide)
-  * [게임엔진(UE4) 개발가이드](./IAP-Game-Unreal-Developer-Guide)
-  * [레퍼런스(SDK)](./IAP-SDK-Reference)
-  * [레퍼런스(Server-API)](./IAP-Reference-Server-API)
-  * [레퍼런스(Result-Code)](./IAP-Reference-Result-Code)
-  * [요청 및 응답 예시](./IAP-Sample-Specification)
-* ARM 개발하기
-  * [개발자 가이드](./ARM-Developer-Guide)
-  * [레퍼런스](./ARM-Reference)
-* 연동규격 개발하기
-  * [개발자 가이드](./Tools-Developer-Guide)
-  * [레퍼런스](./Tools-Reference)
+* IAP Download
+  * [IAP Download](./IAP-Download)
+  * [IAP Developer Guide](./IAP-Developer-Guide)
+  * [IAP Game Unity Developer Guide}](./IAP-Game-Unity-Developer-Guide)
+  * [IAP Game Unreal Developer Guide](./IAP-Game-Unreal-Developer-Guide)
+  * [IAP SDK Reference](./IAP-SDK-Reference)
+  * [IAP Reference Server API](./IAP-Reference-Server-API)
+  * [IAP Reference Result Code](./IAP-Reference-Result-Code)
+  * [IAP Sample Specification](./IAP-Sample-Specification)
+* ARM 
+  * [ARM Developer Guide](./ARM-Developer-Guide)
+  * [ARM Reference](./ARM-Reference)
+* Tools
+  * [Tools Developer Guide](./Tools-Developer-Guide)
+  * [Tools Reference](./Tools-Reference)
 * 검증하기
   * [개발자 가이드](./Review-Developer-Guide)
   * [검증 가이드라인](./Review-Guideline)
