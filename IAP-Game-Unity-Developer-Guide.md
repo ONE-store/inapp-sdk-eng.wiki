@@ -6,7 +6,7 @@ All the Unity-related libraries and the test Apps provide source and project, an
 
 > * [unity_adaptor](https://github.com/ONE-store/inapp-sdk/tree/unity_adaptor) : Library project to apply the IAP to Unity
 > * [unity_sample](https://github.com/ONE-store/inapp-sdk/tree/unity_sample) :Unity application project implemented with unity_adaptor
-> 
+
 <br>
 
 #In-App Purchase Model in Unity 3D
