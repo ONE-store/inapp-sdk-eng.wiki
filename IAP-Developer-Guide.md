@@ -198,3 +198,659 @@ allprojects {
 dependencies {
     compile(name:'iap_plugin_[version]_[build date]', ext:'aar')
 }
+
+
+
+## Set up AndroidManifest.xml 
+
+
+IAP version information must be set up in AndroidManifest.xml file for the normal operation of the IAP module. 
+If the information below is not set, normal operation will not work and App uploading will fail.
+From version 16.XX onward, you don’t have to declare permissions related to the IAP SDK in AndroidManifest.xml..
+
+
+> In addition, you will also no longer need to implement runtime permissions for the SDK since the SDK processes response to the runtime permissions.
+
+
+### Set up iap:api_version 
+
+The App must set up all listed meta data. The value of **name** is fixed, however the value of **value** changes according to the API version.
+
+> As for version 16.XX.XX, enter the meta data as seen below.
+
+```{xml}
+<application ...... >
+   <meta-data
+      android:name="iap:api_version" 
+      android:value="4" />
+
+```
+
+### Changes in Orientation
+
+At the time when requests for payment or query (if UI is exposed) are made, Payment Activity with the portrait attribute is shown. 
+
+If the Payment Request Activity has the landscape attribute, the event that fetches changes to the system environment will take place. If there are no special settings, lifecycle functions (ex: onDestroy) can be called. 
+
+If IapPlugin instance and callback instance are regenerated in the Activity, a problem could occur where the callback is not received. 
+
+> You can easily solve the problem by setting the value of configChanges as seen below in the Activity, which uses IapPlugin
+
+```{xml}
+<activity 
+    ...
+    android:configChanges="orientation|screenSize" />
+```
+
+
+<br>
+
+## Package
+
+The IAP SDK provides three main packages. All can be implemented by using the com.skplanet.dodo package alone. 
+com.skplanet.dodo 패키지만을 이용하여, 모든 구현이 가능하다.
+
+In the previous versions, helper and pdu packages were separately provided to help the implementation. API_VERSION 4 does not require the use of these packages. However, the packages with enhanced reliability are included in the SDK to take into account backward compatibility.
+
+|Component |Description |
+|-----|-----|
+|com.skplanet.dodo | This has a class required for implementation 
+|com.skplanet.dodo.helper | This is provided for the previous versions
+|com.skplanet.dodo.pdu | This is provided for the previous versions
+
+
+<br>
+
+## Class
+
+The IAP SDK uses an asynchronous method where requests are made to IapPlugin and results are delivered through listener. 
+
+The developer has to define and implement proper processing depending on the In-App purchase request/callback result.
+
+<br>
+
+### IapPlugin Class 
+
+Requests can be made via this IapPlugin Class. The Class can have duplicate objects, and each object is set up with Development/Release.
+
+>When it is finished, exit() method must be called. If requests are made to IapPlugin after the exit() method is called, runtime exception occurs. 
+
+```{java}
+
+/**
+ * Create IapPlugin objects for requests 
+ */
+IapPlugin getPlugin(Context context, String pluginmMode)
+
+...
+
+// For debug
+//mPlugin = IapPlugin.getPlugin(activity, IapPlugin.DEVELOPMENT_MODE);
+
+// For commercialize
+mPlugin = IapPlugin.getPlugin(activity, IapPlugin.RELEASE_MODE);
+```
+
+
+```{java}
+
+/**
+ * Payment request (recommended)
+ */
+String sendPaymentRequest(IapPlugin.RequestCallback requestCallback, PaymentParams params)
+
+
+/**
+ * Payment request
+ */
+Bundle sendPaymentRequest(String appId, String pId, String productName, String tId, String bpInfo, IapPlugin.RequestCallback requestCallback)
+```
+
+```{java}
+
+/**
+ * Check purchase history
+ * Checking single and multi products is allowed
+ */
+String sendCommandPurchaseHistory(IapPlugin.RequestCallback requestCallback, ProcessType type, String appId, String... productIds)
+```
+
+```{java}
+
+/**
+ * Get title/description
+ */
+String sendCommandProductInfo(IapPlugin.RequestCallback requestCallback, ProcessType type, String appId)
+```
+
+```{java}
+
+/**
+ * Check purchase availability
+ * Checking single and multi products is allowed
+ */
+String sendCommandCheckPurchasability(IapPlugin.RequestCallback requestCallback, ProcessType type, String appId, String... productIds)
+```
+
+```{java}
+
+/**
+ * Change the status of purchased product
+ * Request to cancel subscription and deduct the points of consumable products
+ */
+String sendCommandChangeProductProperties(IapPlugin.RequestCallback requestCallback, ProcessType type, String appId, String action, String... productIds)
+```
+
+```{java}
+
+/**
+ * Function for e-receipt verification
+ */
+void sendReceiptVerificationRequest(String appId, String txId, String signData, ReceiptVerificationTask.RequestCallback callback)
+```
+
+```{java}
+
+/**
+ * Termination function
+ * After that, send(request) is unavailable (IllegalStateException occurs)
+ */
+void exit()
+```
+
+<br>
+
+### IapPlugin.RequestCallback Interface
+
+```{java}
+
+public interface RequestCallback {
+    void onResponse(IapResponse data);
+    void onError(String reqid, String errcode, String errmsg);
+}
+```
+Callback for requests (query/payment) must implement the corresponding interface.
+
+> The use of IapPlugin.AbsRequestCallback is recommended instead of the direct implementation of the interface.
+
+<br>
+
+### IapPlugin.AbsRequestCallback Abstract Class
+
+This abstract class implements IapPlugin.RequestCallback interface and receives request results.
+If the interface is directly implemented, JSON results can be acquired in the full string text, and parsing must be implemented separately. 
+
+If IapPlugin.AbsRequestCallback abstract class is implemented as seen below and passed as parameters at the time of request (query, payment), the request results can be received in the type of Data Class. 
+
+
+> Listener is managed as WeakReference, so a listener must not be created and passed as an anonymous class within method. 
+> (As of SDK v16.03.00 release, the listener is managed as StrongReference. So the mentioned above is not applicable) 
+
+```{java}
+
+private IapPlugin.AbsRequestCallback mAbsRequestCallback = new IapPlugin.AbsRequestCallback() {
+        @Override
+        protected void onResponse(Response response) {
+            // Receive normal responses 
+        }
+
+        @Override
+        public void onError(String reqid, String errcode, String errmsg) {
+            // Error occurs
+        }
+    };
+```
+
+<br>
+Error codes and messages are passed through onError() method in RequestCallback interface.
+
+> Refer to Reference for onError codes and the definition of messages.
+> 
+- reqid : request ID
+- errcode: error code
+- errmsg: error message
+
+<br>
+
+### Response Class
+
+This class has the response to your request. The response result includes object-type values. It is sent as parameters on the onResponse call (callback) of IapPlugin.AbsRequestCallback. 
+This class converts the string-type results received from the server into the type of data class. 
+
+In the previous versions, developers directly convert the results through the helper package in the sample project. However, a modification is made in the version (16.xx.xx) onward to pass the converted results to the developer.
+All the fields allow direct access as public.
+
+> All the fields could be null. If information is not received from the server, the default value will be null. 
+
+```{java}
+
+public class Response {
+    public final String api_version;
+    public final String identifier;
+    public final String method;
+    public final Result result;
+    ...
+}
+```
+
+```{java}
+
+public static class Result {
+    public final String message;
+    public final String code;
+    public final String txid;
+    public final String receipt;
+    public final Integer count;
+    public final List<Product> product;
+    ...
+}
+```
+
+```{java}
+
+public static class Product {
+    public String appid;
+    public String id;
+    public String name;
+    public String type;
+    public String kind;
+    public Integer validity;
+    public Double price;
+    public String startDate;
+    public String endDate;
+    public Boolean purchasability;
+    public Status status;
+    ...
+}
+```
+
+```{java}
+
+public static class Status {
+    public String code;
+    public String message;
+    ...
+}
+```
+
+<br>
+
+### ProcessType Enum 
+
+This enum defines the type of request processing.
+```{java}
+
+public enum ProcessType {
+    BACKGROUND_ONLY,
+    FOREGROUND_IF_NEEDED,
+}
+```
+
+It is recommended to set FOREGROUND_IF_NEEDED by default.
+In some cases, UI exposure is requested in the processing of request. For instance:
+
+
+- Permission request screen
+- ONE store service(OSS) installation request screen
+The cases mentioned above exist. If you want stop the request in these cases and receive error, request BACKGROUND_ONLY.
+
+<br>
+
+## <span id="example_request">Example(Request)</span>
+
+- Initialization
+
+```{java}
+
+// Declare IapPlugin reference
+private IapPlugin mPlugin;
+
+// Declare and create class to receive request results (query/payment)
+private IapPlugin.AbsRequestCallback mAbsRequestCallback = new IapPlugin.AbsRequestCallback() {
+	@Override
+	protected void onResponse(Response response) {
+		// Callback
+	}
+
+	@Override
+	public void onError(String reqid, String errcode, String errmsg) {
+		// Error
+	}
+};
+
+...
+
+// Create object and save reference for requests
+mPlugin = IapPlugin.getPlugin(activity, IapPlugin.RELEASE_MODE);
+
+```
+
+- Payment Request
+
+```{java}
+
+// Create PaymentParams object for payment
+PaymentParams params = new PaymentParams.Builder("OA00123456", "0910012345").build();
+
+...
+
+// Payment request
+mPlugin.sendPaymentRequest(mAbsRequestCallback, params);
+
+```
+
+- Check Purchase History
+
+```{java}
+
+mPlugin.sendCommandPurchaseHistory(mAbsRequestCallback, ProcessType.FOREGROUND_IF_NEEDED, "OA00123456", "0910012345");
+
+```
+
+- Get Title/Description
+
+```{java}
+
+mPlugin.sendCommandProductInfo(mAbsRequestCallback, ProcessType.FOREGROUND_IF_NEEDED, "OA00123456");
+
+```
+
+- Check Purchase Availability
+
+```{java}
+
+mPlugin.sendCommandCheckPurchasability(mAbsRequestCallback, ProcessType.FOREGROUND_IF_NEEDED, "OA00123456", "0910012345");
+
+```
+
+- Change the Status of Purchased Product
+
+```{java}
+
+mPlugin.sendCommandChangeProductProperties(mAbsRequestCallback, ProcessType.FOREGROUND_IF_NEEDED, "OA00123456", Action.cancel_subscription.action(), "0910012345");
+
+```
+
+- Function for e-Receipt Verification
+
+```{java}
+
+//Declare and create class to receive request results (e-receipt verification)
+private ReceiptVerificationTask.AbsRequestCallback mRvRequestCallback = new ReceiptVerificationTask.AbsRequestCallback {
+  
+    @Override
+    protected void onResponse(VerifyReceipt response) {
+    	// Callback
+    }
+
+    @Override
+    public void onError(int code) {
+    	// Error
+    }
+};
+    
+...
+
+// Request e-receipt verification
+mPlugin.sendVerifyReceiptRequest(mRvRequestCallback, response.result.txid, "OA00123456", response.result.receipt);
+
+```
+
+<br>
+
+## <span id="example_response">Example(Callback)</span>
+
+- Payment Callback
+
+```{java}
+
+@Override
+protected void onResponse(Response response) {
+	// Success code
+	final String successCode = "0000";	
+	
+	// Success confirm
+	if (successCode.equals(response.result.code)) {
+		// Payment success
+	}
+}
+
+```
+
+- •	Check Purchase History
+
+```{java}
+
+@Override
+protected void onResponse(Response response) {
+	final String successCode = "0000"; // Check success code
+	if (successCode.equals(response.result.code)) {
+		// Confirm the purchase history of specific product
+		// Get the desired product since there are multiple products in the result
+        for (Response.Product p : response.result.product) {
+            // Check product verification success
+            final String successStatusCode = "PH00";
+            if (successStatusCode.equals(p.status.code)) {
+                //Get the information you want from Product p
+            }
+        }
+	}
+}
+
+```
+
+- •	Get Title/Description
+
+```{java}
+
+@Override
+protected void onResponse(Response response) {
+	final String successCode = "0000"; // Check success code
+	if (successCode.equals(response.result.code)) {
+		// Confirm specific product information
+		// Get the desired product since there are multiple products in the result
+        for (Response.Product p : response.result.product) {
+	        // Get the information you want from Product p
+        }
+	}
+}
+
+```
+
+- Check Purchase Availability
+
+```{java}
+
+@Override
+protected void onResponse(Response response) {
+	final String successCode = "0000"; // Check success code
+	if (successCode.equals(response.result.code)) {
+		if (response.result.product != null && response.result.product.size() > 0) {
+            Response.Product p = response.result.product.get(0);
+			if (p.purchasability) {
+				// Purchase is available
+            }
+        }
+	}
+}
+
+```
+
+- Change the Status of Purchased Product
+
+```{java}
+
+@Override
+protected void onResponse(Response response) {
+	final String successCode = "0000"; // Check success code
+    if (successCode.equals(response.result.code)) {
+        if (response.result.product != null && response.result.product.size() > 0) {
+            Response.Product p = response.result.product.get(0);
+            final String successStatusCode = "CS00"; // Success result code that indicates the product status is changed
+            if (successStatusCode.equals(p.status)) {
+                // Cancel auto renewal subscription
+            }
+        }
+    }
+}
+
+```
+
+```{java}
+
+@Override
+protected void onResponse(Response response) {
+	final String successCode = "0000"; // Check success code
+    if (successCode.equals(response.result.code)) {
+        if (response.result.product != null && response.result.product.size() > 0) {
+            Response.Product p = response.result.product.get(0);
+            final String successStatusCode = "SP00"; // Success result code that indicates the product status is changed
+            if (successStatusCode.equals(p.status)) {
+                // Success in the deduction of the item
+            }
+        }
+    }
+}
+
+```
+
+- Function for e-Receipt Verificaiton
+
+```{java}
+
+@Override
+public void onResponse(final VerifyReceipt verifyReceipt) {
+    // Success code
+    final Integer successStatusCode = 0;
+    final String successDetailCode = "0000";
+    if (successStatusCode == verifyReceipt.status && successDetailCode.equals(verifyReceipt.detail)) {
+        if (verifyReceipt.product != null && verifyReceipt.product.size() > 0) {
+            VerifyReceipt.Product p = verifyReceipt.product.get(0);
+            // Get the information you want from Product p
+        }
+    }
+}
+
+```
+
+<br>
+
+# In-App Purchase Test
+
+Once the IAP SDK is applied to an App, the App must undergo Self Test before a review request for the App is made. Without the billing log and purchase history generated as a result of normal Self Test (developer center), the App cannot go through the inspection procedure and cannot be published. 
+
+> Additional tests on the commercial server have a range of restrictions. 
+> Therefore, once the Self Test is completed, the inspection request can be made after just switching to commercial server settings.
+
+
+## Register Test Device
+
+Select [In-App] tap and click [Test] botton at [My Applications] page
+
+![enter image description here]
+(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest_device_1.png "Self-test for In-app product.png")
+
+
+Once [Test] button is clicked, the Self Test window pops up as seen below. Register information to be used for the Self Test, including the MDN (Mobile Device Number) of the test device, T-store Cash, etc. in [Test] tap. 
+
+The Self Test is available only when the test phone number registered in the test device is used.
+
+
+![enter image description here]
+(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest_device_2.png "Setup information for In-app self-test.png")
+
+
+> **Set Required Self Test** 
+> 
+If you have difficulty in performing the Self Test as a foreign developer or you use the devices that are not supported by ONE store, use “IAP Setting App”, and you can run a normal test. 
+Download the App above, and set up the App following the instructions below.
+>
+<a class="c_btn" id="MDMsetting" style="color:#ffebee;"> [Download IAP Setting App](http://dev.onestore.co.kr/devpoc/reference/attach/iap_mdn_setting.apk/TstoreDevCenter/Tools_IAP)</a>
+>
+>>1. Check "Enable Setting".
+2. Set up "Mobile Operator (Carrier)"and enter "Mobile Phone Number(MDN)".
+3. Click "Save" button and save the setting.
+4. Set "Foreign dev mode" to "true" at "Setup State".
+5. Turn off Settings App and test the App
+
+## Set up In-App Product Test
+
+ [Settgin per In-App] tap in the Self Test pop-up window shows a list of In-App products for an App you want to test. Select any In-App products in the list that you want to test and move to the page to configure the test environment for indicidual In-App products. If you click [In-App Title], you can move to the test configuration page. 
+
+![enter image description here]
+(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_setup_selftest_1.png "List of In-apps registered.png")
+
+You can test various situations in the test configuration page for In-App products. If you choose one of the values shown in [Customized Result] and click [Save] button, you can move to the previous In-App product list. 
+
+Billing can be made only when “Normal” is selected in [Customized Result]. Billing cannot be made when the rest of the values are chosen. 
+
+
+![enter image description here]
+(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_setup_selftest_2.png "Setup In-app self-test environment.png")
+
+## Perform Test
+
+Run a completely-developed App, and then purchase/test an In-App for which Customized Result is already set. Once the payment is successful, the test result of the corresponding In-App product is changed to Y as seen below.
+
+![enter image description here]
+(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest.png "In-app self-test result.png")
+
+## Check Billing
+
+In [Billing Logs] tap in the Self Test pop-up window, you can confirm the test result according to the test configuration, which was set in the previous stage. [Customized Result Billing Test Result] row shows the value of “Customized Result”set in the previous stage and the “Succes” or “Failure” of the billing test.
+
+![enter image description here]
+(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest_billing_1.png "Test result of In-app self-test_success.png")
+
+
+If you want to check the details of billing failure log, please select a billing log, which has a billing test result of “Failure”. You will be moved to the detailed information log tab and can identify the cause of error as seen below.
+
+![enter image description here]
+(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest_billing_2.png "Test result of In-app self-test_failed.png")
+
+## Commercial Test
+
+The status of App determines if the commercial test is available or not. 
+
+* __Draft__ : the test is not available. -1001 error occurs in the process of connecting to the IAP SDK [refer to IAP Reference Result Code ](./IAP-Reference-Result-Code)
+* __In Review__
+	* As for reviewing a new App: the test is not available (no App is published)
+	* As for reviewing an App update: the test is available only for Published App
+* __Published__ : the test is available
+
+<br>
+
+# Request Review
+
+You can distribute and publish Apps after completing the commercial payment test through App Review in ONE store developer center. Once the Self Test is completed, the developer is required to build the App and request review after changing the development server settings applied to the App into the commercial server settings. 
+
+
+> [Request for Review] button is activated only when the test results of ALL In-App products are “Y”. Otherwise, the button is not activated.
+> > For more detail, refer to  [IAP Developer Guide]() 
+
+```{java}
+// For debug
+//mPlugin = IapPlugin.getPlugin(activity, IapPlugin.DEVELOPMENT_MODE);
+
+// For commercialize
+mPlugin = IapPlugin.getPlugin(activity, IapPlugin.RELEASE_MODE);
+```
+
+<br>
+
+# Refund In-App Purchase
+
+
+For the user who requests purchase cancellation for reasons, such as the items not provided in the App that he/she purchased, the cancellation procedure is as follows:
+
+1. The user sends a purchase cancellation request to the developer or ONE store customer center.
+1. The developer identifies the purchase history at the developer center and makes a request to cancel the purchase.
+1. ONE store’s department in charge confirms the request and addresses the cancellation of the purchase.
+
+
+> You can identify the customer’s purchase history as follows: 
+> 
+1. Developer Center > Customer Support > Manage TxID Purchase History
+2. Developer Center > Directly Inquire > Voice of Customer (VOC)> See Details (pop-up)
+
+Fore more detail, refer to  [CS Developer Guide](https://github.com/ONE-store/inapp-sdk/wiki/CS-Developer-Guide)
