@@ -128,8 +128,8 @@ This model unlocks the In-App embedded in and purchased through the App once the
 1. IAP Plug-in sends a payment request to IAP server, and the IAP server processes the request and delivers the payment result.
 1. The IAP Plug-in passes the payment result to the App.
 1. The purchased In-App product is approved to be used
->> [caution]
->> Flows of 3-1 and 3-2 are strongly recommended where the App approves the In-App to be used after receiving the payment result and verifying **TxID (Transaction Identifier) e-Receipt**.
+<br>**[caution]**
+ >> Flows of 3-1 and 3-2 are strongly recommended where the App approves the In-App to be used after receiving the payment result and verifying **TxID (Transaction Identifier) e-Receipt**.
 
 ## Server Model
 
@@ -145,9 +145,9 @@ ONE store provides **TID Purchase History API** and **TxID e-Receipt Verificatio
 > 1. The IAP Plug-in passes the payment result to the App.
 > 1. The App sends a request to the App server to confirm permission to use the purchased In-App
 > 1. The App server confirms the permission. 
-> 1. 6.	The use of the In-App item is approved according to the confirmation made by the App server.
->> [caution]
->> Flow of 5.1 is strongly recommended where the App server approves the use of the In-App product after sending a request to the IAP server to re-confirm the purchase. 
+> 1. The use of the In-App item is approved according to the confirmation made by the App server.
+<br>**[caution]**
+  >> Flow of 5.1 is strongly recommended where the App server approves the use of the In-App product after sending a request to the IAP server to re-confirm the purchase. 
 
 <br>
 
