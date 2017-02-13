@@ -61,3 +61,140 @@ In-App registration takes two forms – Bulk registration & individual registrat
 
 ![enter image description here]
 (https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_inapp_products_csv.png "Registering In-app products by uploading csv file.png")
+
+
+
+#### How to Register In-App Products Individually
+
+Log in to ONE store developer center, go to [Apps] menu, and register an In-App by clicking [Register App].
+
+![enter image description here]
+(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_app.png "Registering Application.png")
+
+- - - 
+
+Register an In-App product at **[In-App]**
+> Before registering an In-App product, you are required to register payment and financial information, including bank account information
+> 
+![enter image description here]
+(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_inapp_product.png "Registering In-app product.png")
+- - - 
+
+Click [Register In-App] to enter In-App information.
+
+* Enter In-App product title in [In-App Title] and select the type of the In-App.
+* The In-App path is used later for review by ONE store developer center. Type in the path where the corresponding product is located.
+* Enter the product price including VAT in [Basic Price] of In-App.
+* When all inputs are complete, click [Save] button.
+
+![enter image description here]
+(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_inapp_information.png "Detailed information for In-app product.png")
+
+- - - 
+Check the registered In-App item, "AID" and "product ID".
+
+![enter image description here]
+(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_product_id.png "How to find the AID and PID.png")
+
+
+## Download ONE store & service App 
+
+ONE store IAP vesion 4 works normally when the latest versions of ONE store App and ONE store service are installed on the user’s mobile device.
+
+Once ONE store app is executed, ONE store service is automatically downloaded.
+
+If the ONE store app is not installed on the Android device for development, you can download the app at: http://m.onestore.co.kr/mobilepoc/etc/downloadGuide.omp
+
+<br>
+
+# In-App Purchase Model
+
+You need to consider model before using IAP SDK. Here, the model means a whole flow taking into account the items below: 
+
+ - Purchase (payment) through the IAP SDK
+ - Authentication for purchase (payment) 
+ - How to get permissions within an App 
+
+## Built-in Model
+
+The built-in model is used to immediately deliver an In-App product through an App alone installed on the Smartphone without connecting to the App server.
+
+This model unlocks the In-App embedded in and purchased through the App once the payment is completed.
+
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/img_builtin_model.png "Built-in Model.png")
+
+**Flow**
+> 1.  An App calls the IAP API to request a payment
+1. IAP Plug-in sends a payment request to IAP server, and the IAP server processes the request and delivers the payment result.
+1. The IAP Plug-in passes the payment result to the App.
+1. The purchased In-App product is approved to be used
+>> [caution]
+> Flows of 3-1 and 3-2 are strongly recommended where the App approves the In-App to be used after receiving the payment result and verifying **TxID (Transaction Identifier) e-Receipt**.
+
+## Server Model
+
+The server model allows an App to connect to the App server after the payment for an In-App purchase is completed. The model is used either to request and receive permission for the use of the In-App product or to download the corresponding product. 
+
+ONE store provides **TID Purchase History API** and **TxID e-Receipt Verification API** for you to identify the permission in the App server in real-time by checking the purchase history in the IAP server in real-time. 
+
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/img_server_model.png  "Server Model.png")
+
+**Flow**
+> 1. An App calls the IAP API to request a payment.
+> 1. IAP Plug-in sends a payment request to IAP server, and the IAP server processes the request and delivers the payment result.
+> 1. The IAP Plug-in passes the payment result to the App.
+> 1. The App sends a request to the App server to confirm permission to use the purchased In-App
+> 1. The App server confirms the permission. 
+> 1. 6.	The use of the In-App item is approved according to the confirmation made by the App server.
+> > [caution]
+> >  Flow of 5.1 is strongly recommended where the App server approves the use of the In-App product after sending a request to the IAP server to re-confirm the purchase. 
+
+<br>
+
+# Implement In-App Purchase (with IAP SDK)
+
+The IAP SDK is a development tool to support ONE store payment feature for an App.  
+Library is provided in two types as seen below (currently, providing ‘. aar’ is under consideration).
+
+
+> * Android Library (.aar)
+> * Java Library (.jar)
+
+The IAP SDK is provided in .jar for Android and structured as follows:
+
+```
+iap_plugin folder
+    L iap_plugin_[version].aar
+    L iap_plugin_[version].jar
+```
+
+> For more detail, refer to  [Reference](./IAP-Reference-SDK) and [Sample Code](https://github.com/ONE-store/inapp-sdk/tree/iap_sample)
+
+<br>
+
+## Set up Library
+Locate the library included in the IAP SDK in a proper position as seen below: 
+
+> ex: [Project folder]/app/libs/
+
+Set up Build Script(ex: app/build.gradle) file to include the library. 
+
+ - Java Library (.jar)
+```{gradle}
+dependencies {
+    compile files('libs/iap_plugin_[version]_[build date].jar')
+}
+```
+ - Android Library (.aar)
+```{gradle}
+allprojects {
+    repositories {
+        flatDir {
+            dirs 'libs'
+        }
+    }
+}
+
+dependencies {
+    compile(name:'iap_plugin_[version]_[build date]', ext:'aar')
+}
