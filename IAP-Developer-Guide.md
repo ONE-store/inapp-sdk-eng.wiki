@@ -54,9 +54,9 @@ In-App registration takes two forms – Bulk registration & individual registrat
  This feature allows you to easily edit and upload in bulk In-App product lists (CSV) that you downloaded from Google Play Developer Console, Naver Appstore Developer Center, etc.
  
 > 1. Download In-App product lists from other developer consoles in the csv format. 
-> 1. Download ONE store developer center’s upload form or click this link. [Refer to ① in the picture](http://dev.onestore.co.kr/devpoc/reference/attach/inapp-excel-sample-kr.xlsx/TstoreDevCenter/FAQ_googlePlay2ONEstore) **(그림 내 ①)**
+> 1. Download ONE store developer center’s upload form or click this [link.](http://dev.onestore.co.kr/devpoc/reference/attach/inapp-excel-sample-kr.xlsx/TstoreDevCenter/FAQ_googlePlay2ONEstore) **(Refer to ① in the picture)**
 > 1. Copy/Paste the csv files that you downloaded from other developer centers in the ONE store developer center’s upload form.
-> 1. Upload the completed file (xls) on ONE store developer center (Refer to ② in the picture). **(그림 내 ②)**
+> 1. Upload the completed file (xls) on ONE store developer center. **(Refer to ② in the picture)**
 > 1. Check the uploaded In-App, AID and product ID.
 
 ![enter image description here]
