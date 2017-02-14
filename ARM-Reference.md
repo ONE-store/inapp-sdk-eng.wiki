@@ -1,7 +1,7 @@
 ## Terminology
 
 |Required Terminology|Description|Remarks|
-|-----|-----|-----|
+|:-----:|-----|-----|
 |P-APK|This is the generic APK file without ARM|Plain APK|
 |S-APK|This is the APK with encrypted ARM|Secure-APK|
 |SS-APK|This is the APK with private key signing to distribute S-APK |Signed Secure-APK|
