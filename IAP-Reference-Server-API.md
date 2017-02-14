@@ -48,7 +48,7 @@ This API checks the purchase history by using as a key the TID, which is generat
 |DATE|8|20161130|This is the product purchase date |
 |APPID|10|OA00012345|This is the Application ID|
 |TIDCNT|2|20|This indicates the number of TIDs used for checking payment information. Up to 20 inquiries can be checked|
-|TID|100|'TIDCNT=2&TID=12313|12324'|This is the payment ID issued by the developer|
+|TID|100|`TIDCNT=2&TID=12313|12324`|개발사가 발급한 결제ID|
 
 > Up to 20 TIDs can be requested according to the number of 'TIDCNT', and the TIDs are differentiated using **‘ | ’**.
 
