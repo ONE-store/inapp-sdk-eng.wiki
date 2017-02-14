@@ -50,7 +50,7 @@ This API checks the purchase history by using as a key the TID, which is generat
 |TIDCNT|2|20|This indicates the number of TIDs used for checking payment information. Up to 20 inquiries can be checked|
 |TID|100|'TIDCNT=2&TID=12313|12324'|This is the payment ID issued by the developer|
 
-> TUp to 20 TIDs can be requested according to the number of 'TIDCNT', and the TIDs are differentiated using **‘ | ’**.
+> Up to 20 TIDs can be requested according to the number of 'TIDCNT', and the TIDs are differentiated using **‘ | ’**.
 
 **Sample**
 
