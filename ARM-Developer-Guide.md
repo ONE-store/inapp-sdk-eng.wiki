@@ -59,7 +59,7 @@ Upload the APK file to be encrypted.
 ![ARM 적용중](https://github.com/ONE-store/inapp-sdk/wiki/images/ARM05.png)
 
 
-**Download SS-APK (Signed Secure APK) or S-APK **
+**Download SS-APK (Signed Secure APK) or S-APK**
 
 Once ARM is applied, you can download the encrypted and signed SS-APK.  
 However, if you have not entered signing information, you could download the unsigned S-APK. 
