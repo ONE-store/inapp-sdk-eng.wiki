@@ -1,5 +1,5 @@
 * [Home](./Home)
-* Join Free Membership
+* Join Membership
   * [Member Developer Guide](./Member-Developer-Guide)
   * [레퍼런스](./Member-Reference)
 * 상품 등록하기
