@@ -4,6 +4,7 @@
 ##AID or PID
 
 |Item|Required or Not|Update Available or Not|Limit|Remarks|
+
 |-----||-----||-----||-----|
 |AID|Required|Non-modifiable|10|`OA00207200`|
 |PID|Required|Non-modifiable|10|`0000207200`|
