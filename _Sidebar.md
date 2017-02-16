@@ -1,10 +1,10 @@
 * [Home](./Home)
 * Join Membership
   * [Member Developer Guide](./Member-Developer-Guide)
-  * [레퍼런스](./Member-Reference)
+  * [Member Reference ](./Member-Reference)
 * 상품 등록하기
-  * [개발자 가이드](./Apps-Developer-Guide)
-  * [레퍼런스](./Apps-Reference)
+  * [Apps Developer Guide](./Apps-Developer-Guide)
+  * [Apps Reference](./Apps-Reference)
 * Develop in-app
   * [IAP Download](./IAP-Download)
   * [IAP Developer Guide](./IAP-Developer-Guide)
