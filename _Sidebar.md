@@ -1,4 +1,4 @@
-* [시작하기](./Home)
+* [Home](./Home)
 * 회원 가입하기
   * [개발자 가이드](./Member-Developer-Guide)
   * [레퍼런스](./Member-Reference)
