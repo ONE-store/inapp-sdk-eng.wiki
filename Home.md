@@ -1,26 +1,25 @@
 
 
-# ONE스토어 인앱결제란?
+# What is ONE store In-App Purchase? 
 
-ONE스토어 인앱결제(이하 IAP)는 ONE스토어 이용자들이 앱 내에서 구입할 수 있는 별도 인앱상품을 구매하기 위한 인증 및 결제 시스템이다. 개발사 앱에 IAP 모듈을 적용하면 인앱상품 이용 권한 및 결제 요청 시 ONE store service 앱에서 해당 상품을 확인하여 결제를 수행한다. 또한 ONE스토어 앱를 통해 인앱상품을 관리하고 결제 내역을 확인할 수 있다.
+ONE store In-App Purchase (hereafter referred to as “IAP”) is an authentification and billing system that allows ONE store users to separately purchase in-app products within an app. If IAP module is applied to developer’s app, ONE store service app identifies the corresponding app and performs the payment process at the time when access to in-app products and payment is requested. ONE store app also allows you to manage the in-app products and check the payment details. 
 
-다음은 원스토어 인앱결제의 서비스 구조를 나타낸 것이다.
+ONE IAP service structure is as follows:
 
 ![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/onestore_inapp_structure.png "ONE store In-app Structure.png")
 
-IAP 모듈은 IAP SDK(In-App Purchase Software Development Kit)라는 java 개발 라이브러리 형태로 제공된다. 개발사 앱에 SDK를 적용한 후 인앱결제 관련 함수를 호출하면 IAP서버로 요청이 전달된다. IAP 서버는 구매 요청에 대한 결과를 JSON 형태의 응답 데이터를 생성하여 개발자 앱으로 전송한다. 
+The IAP module is provided as Java development library, which is called IAP SDK (In-App Purchase Software Development Kit). If the SDK is applied to the developer’s app and functions related to IAP are called, requests are passed to the IAP server. The IAP server generates response data in the JSON format and sends it to the developer’s app. 
 
 
-# 권장 개발 환경
+# Recommended Development Environment
 
-안드로이드용 애플리케이션에 IAP SDK를 적용하려면 다음과 같은 개발 환경이 필요하다.
+The following development environment is required to apply the IAP SDK to application for Android.
 
-* Android 2.3 이상 버전(API 버전 9 이상)
-* [Java SDK 1.6 버전](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-* [Android studio 2.0 이상 버전](https://developer.android.com/studio/index.html)
 
->* Eclipse 에서는 아래 개발환경을 권장합니다.
+* Android version 2.3 and above(API version 9 and above)
+* [Java SDK version 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [Android studio version 2.0 and above](https://developer.android.com/studio/index.html)
+
+>* The following development environment is recommended for Eclipse.
 	* [Eclipse IDE for Java Developers](http://www.eclipse.org/downloads)
-	* [ADT Plug-in for Eclipse 15 버전 이상](http://developer.android.com/sdk/eclipse-adt.html)
-
-
+	* [ADT Plug-in for Eclipse version 15 and above](http://developer.android.com/sdk/eclipse-adt.html)
