@@ -1,49 +1,49 @@
 
-# 개요 
+# Outline 
 
-ONE스토어 개발자센터 회원은 개발자센터를 통해서 상품을 등록하면, 콘텐츠 종류에 관계없이 다양한 상품을 olleh마켓, T스토어, U+스토어 등 ONE store를 통해서 판매를 하실 수 있습니다.
+If the members of ONE store developer center upload their products on the developer center, they can publish a range of products, regardless of the content type, on olleh market, Tstore and U+ store through ONE store. 
 
-# 무료 회원 가입 
+# Join Free Membership
 
-ONE스토어 개발자센터 회원 가입은 무료이며, 별도의 서류 준비없이 본인인증이나 사업자번호 인증으로 쉽게 가입할 수 있습니다. 
+ONE store developer center provides free membership, and you can easily sign up either through self authentication or business number verification without separate documents.
 
-|구분|내용|비고|
+
+|Item|Description|Remarks|
 |-----|-----|-----|
-|Step 01. 약관안내|ONE스토어 개발자센터 약관에 동의합니다. |14세 이상만 가입이 가능합니다.|
-|Step 02. 회원정보 입력|회원 기본 정보를 입력하고 회원의 구분을 선택합니다. |국적 및 회원 구분에 따라 회원 정보가 달라집니다.|
-|Step 03. 이메일 인증|회원 가입 후 가입 인증 메일이 발송되며, 이메일 인증이 완료된 후 ONE스토어 개발자센터 서비스를 이용하실 수 있습니다.|-|
+|Step 01. Terms & Conditions|Consent to the terms and conditions of ONE store developer center. |Those aged over 14 are eligible for signing up.|
+|Step 02. Enter Your Information|Enter default information and select the membership type.|Membership information varies depending on nationality and the membership type.|
+|Step 03. E-mail Verification for Account Creation|Your account verification e-mail is sent once you sign up with the developer center. After the e-mail verification is completed, ONE store developer center services are available to you. |-|
 
-## <span name="bankinfo">정산 정보 입력 및 유료상품 판매</span>
+## Enter Settlement Information & Publish Paid Product
 
-ONE스토어 내 유료 상품 또는 인앱상품의 등록 및 판매를 위해서는 정산정보 등록이 필요하며, 정산정보는 회원 구분에 따라 제공됩니다. 상세내용은 [레퍼런스](./Member-Reference)를 참고합니다.
+You are required to register your settlement information to upload and publish paid apps and in-apps on ONE store, and the required settlement information varies depending on the membership type. For more detail, please refer to Member ** [Reference.](./Member-Reference)**
 
-|국적 |구분 |내용 |
+|Nationality |Category |Required Documents |
 |-----|-----|-----|
-|국내 |개인개발자 |판매금 입금계좌 정보 및 인증<br />범용 공인인증서 인증|
-|국내 |개인/법인사업자 |사업자등록증 사본 1부<br />법인명의 통장사본 1부(개인사업자의 경우 대표자 통장)<br />법인(개인) 인감증명서 원본 1부 <br />통신판매업 신고증 사본 1부|
-|해외 |해외개발자 |Identification<br />Bank Account Statement|
+|Korean |Individual Developer |Verification of deposit account for sales/ the account information <br> Verification through general-purpose accredited certificates|
+|Korean |Individual/Corporate Business |A copy of business registration certificate<br>A copy of bank account statement under the corporate name (this is replaced with the representative’s bank account for Individual Business)<br>An original certificate of corporate (personal) seal <br> A copy of mail-order business license|
+|All Countries except Korea |Overseas Developer |Identification<br />Bank Account Statement|
 
 
-> * 모든 등록서류는 스캔 후 압축하여 업로드해야하며, 최대 2MB까지 첨부가 가능합니다.
-> * 정산정보를 등록하신 후에 운영자의 승인을 받아야 정산정보 수정 및 유료상품 판매가 가능합니다.
+> * You are required to scan, zip and upload all the required documents. You can attach up to 2MB.
+> * You are required to register your settlement information. You can modify your settlement information and publish paid products after getting approval from the operator.
 
 
-## 탈퇴시 정산금 처리 
+## How to Process Amount Owed upon Membership Withdrawal
 
-회원 탈퇴 후에는 정산 내역을 확인하실 수 없습니다. 따라서 **__반드시 탈퇴 시점 이전에 반드시 정산 금액을 확인하시고 정산이 완료된 후에 탈퇴__**하시기를 권장 드립니다. 
-회원 탈퇴 시점 이후에 남은 정산액을 확인 및 지불은 [devhelper@onestore.co.kr](mailto:devhelper@onestore.co.kr)로 문의 주시기 바랍니다. 
+You will not be allowed to check transaction details after you withdraw from the membership. It is strongly recommended that you **must check and settle the amount owed to you before withdrawing from the membership. If you want to check the amounts owed to you and have inquiries for payment after withdrawing from the membership**, please contact us via  **[devhelper@onestore.co.kr](mailto:devhelper@onestore.co.kr)**
 
-# 회원 전환 
+# Change Membership Type
 
-* ONE스토어 개발자센터 회원 가입 후 상품을 판매하시면서 개인사업자, 법인사업자로 전환하실 수 있습니다.(한국 개발자만 제공)
-* 회원 전환 후에는 동일한 아이디와 판매실적을 유지하면서 개인사업자, 법인사업자로 전환하실 수 있습니다. 
-*‘정산정보’를 입력한 회원의 경우, 회원전환 시 변경되는 ‘정산정보’를 다시 입력하신 후 운영자의 승인 과정을 거쳐야 하며, 등록서류가 필요합니다. 
-* 회원전환 후 다시 이전 상태로의 회원 재 전환은 불가능합니다. 
+* You can change your membership type to Individual Business and Corporate Business after signing up with ONE store developer center and publishing your products. (only for Korean developers)
+* You can use the same ID and maintain the sales record after changing to Individual Business and Corporate Business. If you have already entered 
+* `Settlement Information`, you are required to re-enter changed `Settlement Information` at the time of changing your membership type. After that, you are also required to get approval from the operator and upload registration documents.
+* You are not allowed to return to the previous membership type after changing it.
 
-|전환 전 |전환 후 |
+|Before Change |After Change |
 |------|-----|
-|개인개발자 |개인사업자 및 법인사업자로 전환 가능|
-|개인사업자 |법인사업자로 전환가능|
-|법인사업자 |전환불가|
-|해외개발자 |전환불가|
+|Individual Developer |Can change to Individual Business & Corporate Business|
+|Individual Business |Can change to Corporate Business|
+|Corporate Business |Change is not available|
+|Overseas Developer |Change is not available|
 
