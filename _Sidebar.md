@@ -1,6 +1,6 @@
 * [Home](./Home)
-* 회원 가입하기
-  * [개발자 가이드](./Member-Developer-Guide)
+* Join Free Membership
+  * [Member Developer Guide](./Member-Developer-Guide)
   * [레퍼런스](./Member-Reference)
 * 상품 등록하기
   * [개발자 가이드](./Apps-Developer-Guide)
