@@ -2,7 +2,7 @@
 * Join Membership
   * [Member Developer Guide](./Member-Developer-Guide)
   * [Member Reference ](./Member-Reference)
-* 상품 등록하기
+* Register App
   * [Apps Developer Guide](./Apps-Developer-Guide)
   * [Apps Reference](./Apps-Reference)
 * Develop in-app
