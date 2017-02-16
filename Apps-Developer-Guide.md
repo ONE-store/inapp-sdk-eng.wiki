@@ -68,7 +68,7 @@ As for a paid app, you can set the price of the corresponding app and the app di
 ![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/apps009.png)
 
 
-1. You can set price by selecting [Price&Distribution] (① in the image) in [My Applications].
+1. you can set price by selecting [Price & Distribution] ] (① in the image) in {My Applications}.
 2. You can set channels by clicking [Set Channel] button (② in the image).
 3. You can set price per channel in the pricing field (③ in the image).
 
