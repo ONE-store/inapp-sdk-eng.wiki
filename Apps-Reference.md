@@ -4,11 +4,9 @@
 ##AID or PID
 
 |Item|Required or Not|Update Available or Not|Limit|Remarks|
-
-|-----||-----||-----||-----|
+|-----||-----||-----||-----||-----|
 |AID|Required|Non-modifiable|10|`OA00207200`|
 |PID|Required|Non-modifiable|10|`0000207200`|
-
 
 AID means a unique Android App ID starting with `OA`. It is also called Application ID and App ID. PID, a 10-digit numeric ID replacing OA with `00`, is used as well.
 
