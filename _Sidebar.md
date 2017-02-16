@@ -5,7 +5,7 @@
 * 상품 등록하기
   * [개발자 가이드](./Apps-Developer-Guide)
   * [레퍼런스](./Apps-Reference)
-* IAP Download
+* Develop in-app
   * [IAP Download](./IAP-Download)
   * [IAP Developer Guide](./IAP-Developer-Guide)
   * [IAP Game Unity Developer Guide}](./IAP-Game-Unity-Developer-Guide)
