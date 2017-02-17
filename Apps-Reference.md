@@ -178,7 +178,7 @@ Company name is exposed in the app details page and in Naver search as the devel
 **Example**
 
 |App|Company Name|Publisher Name|Remarks|
-|-----|-----|-----|-----|
+|:-----:|:-----:|:-----:|:-----:|
 |HIT|Nexon Korea|Nexon Korea|Publisher – game studio|
 |Syrup Wallet|Syrup Wallet|Syrup Wallet|Company name – brand name|
 
