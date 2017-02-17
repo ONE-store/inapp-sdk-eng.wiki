@@ -354,4 +354,4 @@ As for distribution, cases are divided into two groups: cases that require revie
 |-|If the app has the APK with uploaded/connected ARM | Delete connection information|
 |Published|Removed – changed to unavailable status||
 |Unpublished|Removed – changed to unavailable status||
-|판매금지|현 상태 유지||
+|Prohibited|Maintain the status quo||
