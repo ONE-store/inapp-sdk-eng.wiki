@@ -1,5 +1,6 @@
 
 # App Info
+
 ## AID or PID
 |Item|Required or Not|Update Available or Not|Limit|Remarks|
 |-----|-----|-----|-----|-----|
@@ -8,7 +9,7 @@
 
 AID means a unique Android App ID starting with `OA`. It is also called Application ID and App ID. PID, a 10-digit numeric ID replacing OA with `00`, is used as well.
 
-> Ex.: if AID is `OA00207200`, PID is `0000207200`. The PID is used to create connection specifications such as  [http://onesto.re/**0000207200**](http://onesto.re/0000207200)
+> Ex : if AID is `OA00207200`, PID is `0000207200`. The PID is used to create connection specifications such as  [http://onesto.re/**0000207200**](http://onesto.re/0000207200)
 
 
 ## Title/Description 
