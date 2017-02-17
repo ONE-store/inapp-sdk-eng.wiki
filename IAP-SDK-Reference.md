@@ -1,7 +1,7 @@
 # Terminology
 
 |Required Terminology|Description|
-|-----|-----|
+|:-----:|-----|
 |AID|AID stands for Application Identifier. It is a unique ID value issued for an App once the App is uploaded in ONE store developer center. |
 |PID|PID stands for Product Identifier. It is a unique ID value issued for an In-App product once the In-App product is added to and published for an uploaded App. |
 |MDN|MDN is the abbreviation for Mobile Device Number. It is mobile phone number.|
