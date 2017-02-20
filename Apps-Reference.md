@@ -308,9 +308,8 @@ As for distribution, cases are divided into two groups: cases that require revie
 
 ## On/Off of [Manage Apps] Menu Dependign on Publishing Status
 
-|Status| Case |**Publishing Schedule**|App Info|Price & Distribution|New APK|In-App|**Published APK**|**App Review**|
-
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|Status|Case|**Publishing Schedule**|App Info|Price & Distribution|New APK|In-App|**Published APK**|**App Review**|
+|----|----|----|----|----|----|----|----|----|
 |Draft|Before review is requested|X|O|O|O|O|X|X|
 |-|The review is completed or rejected|X|O|O|O|O|X|O|
 |Ready to Publish|If app publishing information is set|O|O|O|O|O|X|O|
