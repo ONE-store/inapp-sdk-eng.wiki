@@ -109,7 +109,7 @@ System R
 > Do you want to purchase 10,000 credits? 3,000 won will be charged. (Yes / No)
 
 * If the in-app purchasable products (extinctive, permanent, temporary, etc.) are not fit for the purpose and attract excessive charging, they cannot be provided.
-> Download and Relevant Guide:[IAP Developer Guide](./IAP-Developer-Guide)
+> Download and Relevant Guide: **[IAP Developer Guide](./IAP-Developer-Guide)**
 
 ### 4-10. Is there any malignant code or virus in the application?
 
