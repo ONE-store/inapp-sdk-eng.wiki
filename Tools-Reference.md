@@ -86,7 +86,7 @@ onestore://uplusstore/product/{product PID}?view_type={view_type}
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |product id|String|M|10 digit number|`0000252337`|This is the Product PID (numerical ID)|
 
-### 업데이트 요청 규격 참고사항
+### Note for Update Request Specification 
  1. Update takes place in Background, and progress is shown through Noti.
  2. Requests are ignored if the latest version has already been installed.
  3. It operates only when the user has a ONE store membership since it works based on the membership. 
