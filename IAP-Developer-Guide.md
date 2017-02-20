@@ -10,8 +10,8 @@ You can find the guide on the website, and such guide file is not distributed se
 The sample code is shared at GitHub, and such code is not distributed separately.
 
 
-> * [Sample Code](https://github.com/ONE-store/inapp-sdk)
-> * Clone URL : https://github.com/ONE-store/inapp-sdk.git
+> * [Sample Code](https://github.com/ONE-store/inapp-sdk-eng)
+> * Clone URL : https://github.com/ONE-store/inapp-sdk-eng.git
 
 Sample codes are divided into the branches of the GitHub*. The branch details are as follows;
 > * [master](https://github.com/ONE-store/inapp-sdk/tree/master) : Basic description
