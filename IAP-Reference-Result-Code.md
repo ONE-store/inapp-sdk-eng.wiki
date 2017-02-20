@@ -376,7 +376,7 @@ This defines the result code and message passed by the IAP server. If the SDK oc
 **change_product_properties - subtract_points Method**
 
 |Result Code|Result Message|Remarks|
-|-----|-----|-----|
+|:-----:|-----|-----|
 |SP00|The deduction of the item is successfully requested.|Success|
 |SP01|The remaining number of products is 0|Failure|
 |SP02|The item purchase history does not exist.|Failure|
