@@ -23,7 +23,7 @@
 * Review
   * [Review Developer Guide](./Review-Developer-Guide)
   * [Review Guideline](./Review-Guideline)
-* Statistics/ Payments and Financial Report
+* Statistics/ Payments and Financial
   * [Payout Developer Guide](./Payout-Developer-Guide)
   * [Payout Reference](./Payout-Reference)
 * Customer Service
