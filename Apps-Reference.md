@@ -321,7 +321,7 @@ As for distribution, cases are divided into two groups: cases that require revie
 # Information Automatically Imported When Google/Naver Product Information Is Fetched with ONE Click 
 
 |1depth|2depth|M/O|type|File Format|Remarks|If Product Information Is Imported from Other Stores|
-|-----|-----|-----|-----|-----|-----|-----|
+|:-----:|:-----:|:-----:|:-----:|:-----:|-----|-----|
 |Default Information|Title|M|Input Box | - |Up to 50characters|The maximum characters per field are imported.|
 ||Summary|M|Input Box| - |Up to 100 characters|The maximum characters per field are imported.|
 ||Publisher’s Description|M|Text Box| - |Up to 1,300 characters|The maximum characters per field are imported.|
