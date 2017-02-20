@@ -168,7 +168,7 @@ iap_plugin folder
     L iap_plugin_[version].jar
 ```
 
-> For more detail, refer to  [Reference](./IAP-Reference-SDK) and [Sample Code](https://github.com/ONE-store/inapp-sdk/tree/iap_sample)
+> For more detail, refer to  [Reference](./IAP-SDK-Reference) and [Sample Code](./IAP-Reference-Result-Code)
 
 <br>
 
