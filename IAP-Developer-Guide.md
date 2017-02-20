@@ -200,9 +200,7 @@ dependencies {
 }
 
 
-
 ## Set up AndroidManifest.xml 
-
 
 IAP version information must be set up in AndroidManifest.xml file for the normal operation of the IAP module. 
 If the information below is not set, normal operation will not work and App uploading will fail.
