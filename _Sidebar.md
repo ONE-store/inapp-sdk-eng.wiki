@@ -23,12 +23,12 @@
 * Review
   * [Review Developer Guide](./Review-Developer-Guide)
   * [Review Guideline](./Review-Guideline)
-* 통계 및 정산하기
-  * [개발자 가이드](./Payout-Developer-Guide)
-  * [레퍼런스](./Payout-Reference)
-* 고객 관리하기
-  * [개발자 가이드](./CS-Developer-Guide)
-  * [레퍼런스](./CS-Reference)
+* Statistics/ Payments and Financial Report
+  * [Payout Developer Guide](./Payout-Developer-Guide)
+  * [Payout Reference](./Payout-Reference)
+* Customer Service
+  * [CS Developer Guide](./CS-Developer-Guide)
+  * [CS Reference](./CS-Reference)
 * 약관&법률 및 지적재산권센터
   * [개발자 가이드](./Legal-Developer-Guide)
   * [소프트웨어 판매약관](./Terms-of-Service-for-the-Sale-of-Software)
