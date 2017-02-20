@@ -200,7 +200,8 @@ dependencies {
 }
 
 
-## Set up AndroidManifest.xml 
+
+## Set up AndroidManifest.xml
 
 IAP version information must be set up in AndroidManifest.xml file for the normal operation of the IAP module. 
 If the information below is not set, normal operation will not work and App uploading will fail.
@@ -210,7 +211,9 @@ From version 16.XX onward, you don’t have to declare permissions related to th
 > In addition, you will also no longer need to implement runtime permissions for the SDK since the SDK processes response to the runtime permissions.
 
 
-### Set up iap:api_version 
+
+
+### Set up iap:api_version
 
 The App must set up all listed meta data. The value of **name** is fixed, however the value of **value** changes according to the API version.
 
