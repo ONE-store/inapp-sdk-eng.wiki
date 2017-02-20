@@ -211,8 +211,6 @@ From version 16.XX onward, you don’t have to declare permissions related to th
 > In addition, you will also no longer need to implement runtime permissions for the SDK since the SDK processes response to the runtime permissions.
 
 
-
-
 ### Set up iap:api_version
 
 The App must set up all listed meta data. The value of **name** is fixed, however the value of **value** changes according to the API version.
@@ -224,7 +222,6 @@ The App must set up all listed meta data. The value of **name** is fixed, howeve
    <meta-data
       android:name="iap:api_version" 
       android:value="4" />
-
 ```
 
 ### Changes in Orientation
