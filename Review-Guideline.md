@@ -1,7 +1,6 @@
 #1. At a Glance
 
 We're happy that you want to invest your talents and time to develop Android applications for ONE store. We totally want to help you get a rewarding experience in ONE store and Korean app market place. We have published our ONE store Review Guidelines in the hope that they will help you steer clear of issues as you develop your App and speed you through the approval process when you submit it. Please keep in mind the contents below:
-System R
 
 #2. System Review
 
