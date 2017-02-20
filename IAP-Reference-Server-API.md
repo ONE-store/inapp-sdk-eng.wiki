@@ -2,11 +2,11 @@
 ONE store provides two types of the server API to allow you to check if the user has legitimately purchased the items.
 
 
-**TID Purchase History API**
+### TID Purchase History API
 
 This API intends to check the In-App purchase history of the user by using the TID issued at the time of purchase request by the developer.
 
-**e-Receipt Verification API**
+### e-Receipt Verification API
 
 This API allows you to verity if TxID and receipt is issued in the IAP server via the verification server and to identify if the purchase history exists by using the TxID and receipt issued at the time of purchase completion by ONE store. 
 (This feature is provided in the SDK, however a serer-to-server call is recommended if there is a separate developer server.)
