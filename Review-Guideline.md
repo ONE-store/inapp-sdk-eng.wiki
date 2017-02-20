@@ -77,7 +77,7 @@ System R
 ### 4-6. Has the ARM function been applied in the application properly?
 
 * In the case that the products was build with ARM plugin, the latest version of ARM plugin must be applied.
-> * Download and Relevant Guide: **[ARM2.x Library and Guide](./ARM-Developer-Guide)**
+> Download and Relevant Guide: **[ARM2.x Library and Guide](./ARM-Developer-Guide)**
 
 * ONE store registration information (whether ARM is used) must be matched with the information about the application ARM applied.
 
