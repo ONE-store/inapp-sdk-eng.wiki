@@ -430,7 +430,7 @@ Bundle sendPaymentRequest(String appId, String pId, String productName, String t
 _appId, pId, productName, tId, bpInfo_
 
 |Parameter|Type|Mandatory|Limit |sample|Description|	
-|-----|-----|-----|-----|-----|-----|
+|:-----:|:-----:|:-----:|:-----:|-----|-----|
 |appid|String|M|10|appid=`OA12345678`|This is the Application ID(AID) and has 10 alphanumeric characters, including English letters of O, A and numbers.| 
 |pId|String|M|10|product_id=`0000000011`|This is the Product ID (PID, In-App ID) and has 10- figure number.|
 |productName|String|O|50|product_name=custom in-app product name|This is the In-App product name|
@@ -464,7 +464,7 @@ The IAP server creates and sends the result of the purchase request in the JSON-
 > For the result and error code, refer to **[IAP Reference Result Code](./IAP-Reference-Result-Code)**
 
 |Parameter|Type|Mandatory|Limit |sample|Description|	
-|-----|-----|-----|-----|-----|-----|
+|:-----:|:-----:|:-----:|:-----:|-----|-----|
 |api_version|String|M|1|4|This is the IAP API version|
 |identifier|String|M|10|`1234567890`|This is the request identifier|
 |method|String|M|-|`purchase`|This is the request method.<br>The method for purchase request is always ‘ purchase’|
@@ -488,7 +488,7 @@ The IAP server creates and sends the result of the purchase request in the JSON-
 >**[Sample TxID for Each Mobile Operator]**
 >
 |Mobile Operator|Form|Remarks|
-|-----|-----|-----|
+|:-----:|-----|-----|
 |SKT|TSTOREXXXX_20150515102510XXXXXXXXXXXXXXX|TSTORE+ a four-figure identifier|
 |KT|KTXXXXXXXX_20150515102510XXXXXXXXXXXXXXX|KT+ an eight-figure identifier|
 |LG|LGXXXXXXXX_20150515102510XXXXXXXXXXXXXXX|LG+ an eight- figure identifier|
@@ -558,9 +558,9 @@ Information, including request identifier (RequestId), is returned on normal req
 #####Additional descrition of param (json)
 
 |Parameter|Type|Mandatory|Limit |sample|Description|	
-|-----|-----|-----|-----|-----|-----|
-|method 	|String 	|M|-|`request_purchase_history`|This is the defined function (method) name|
-|param 	|Object 	|M|-||method to request parameter information|
+|:-----:|:-----:|:-----:|-----|-----|-----|
+|method |String |M|-|`request_purchase_history`|This is the defined function (method) name|
+|param 	|Object |M|-||method to request parameter information|
 |appid|String|M|10|`"appid" : "OA12345678",`|This is the Application ID(AID)|
 |product_id|Array|O|-|`"product_id" : ["0000000020", "0000000021"] }`| This is the In-App product ID. The registration of multiple IDs is available with Array|
 |action|String|O|-|`cancel_subscription` OR `subtract_points`|This is the sub-action of the change_product_properties method|
@@ -585,7 +585,7 @@ Information, including request identifier (RequestId), is returned on normal req
 > 
 > |Method|Description|Req Parameters|
 |-----|-----|-----|
-|auth_item	|This makes a request to check purchased single/multi products|appid, product_id|
+|auth_item|This makes a request to check purchased single/multi products|appid, product_id|
 |whole_auth_item |This makes a request to check purchased all products	|appid|
 |monthly_withdraw |This makes a request to withdraw from monthly auto renewable subscription |appid, product_id|
 |item_use |This makes a request to subtract points from consumable products|appid, product_id|
@@ -752,7 +752,7 @@ private IapPlugin.AbsRequestCallback mAbsRequestCallback = new IapPlugin.AbsRequ
 AbsRequestCallback provides methods as follows:
 
 |Methods|Description|
-|------|------|
+|:------:|:------:|
 |onError|This callback function is called when request processing failed.|
 |onResponse|This callback function is called when request processing succeeded.|
 
@@ -898,7 +898,7 @@ The callback is set by passing RequestCallback instance. RequestCallback instanc
 RequestCallback provides methods as below:
 
 |Methods|Description|
-|------|------|
+|:------:|------|
 |onError|This callback function is called when request processing failed|
 |onResponse|This callback function is called when request processing succeeded|
 
