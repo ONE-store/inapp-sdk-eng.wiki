@@ -14,10 +14,10 @@ The sample code is shared at GitHub, and such code is not distributed separately
 > * Clone URL : https://github.com/ONE-store/inapp-sdk-eng.git
 
 Sample codes are divided into the branches of the GitHub*. The branch details are as follows;
-> * [master](https://github.com/ONE-store/inapp-sdk/tree/master) : Basic description
-> * [iap_sample_dev](https://github.com/ONE-store/inapp-sdk/tree/iap_sample_dev) : Application project implemented with IAP
-> * [unity_adaptor](https://github.com/ONE-store/inapp-sdk/tree/unity_adaptor) : Library project for the implementation of IAP in the Unity environment
-> * [unity_sample](https://github.com/ONE-store/inapp-sdk/tree/unity_sample) : Unity Application project implemented with unity_adaptor
+> * [master](https://github.com/ONE-store/inapp-sdk-eng/tree/master) : Basic description
+> * [iap_sample_dev](https://github.com/ONE-store/inapp-sdk-eng/tree/iap_sample_dev) : Application project implemented with IAP
+> * [unity_adaptor](https://github.com/ONE-store/inapp-sdk-eng/tree/unity_adaptor) : Library project for the implementation of IAP in the Unity environment
+> * [unity_sample](https://github.com/ONE-store/inapp-sdk-eng/tree/unity_sample) : Unity Application project implemented with unity_adaptor
 
 
 *GitHub is the name of the program (website) that provides the guide. 
