@@ -43,7 +43,7 @@ This API checks the purchase history by using as a key the TID, which is generat
 **Reference**
 
 |Parameter|Limit |sample|Description|	
-|-----|-----|-----|-----|
+|:-----:|:-----:|-----|-----|
 |DATE|8|20161130|This is the product purchase date |
 |APPID|10|OA00012345|This is the Application ID|
 |TIDCNT|2|20|This indicates the number of TIDs used for checking payment information. Up to 20 inquiries can be checked|
