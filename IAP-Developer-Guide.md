@@ -103,7 +103,7 @@ ONE store IAP vesion 4 works normally when the latest versions of ONE store App 
 
 Once ONE store app is executed, ONE store service is automatically downloaded.
 
-If the ONE store app is not installed on the Android device for development, you can download the app at: http://m.onestore.co.kr/mobilepoc/etc/downloadGuide.omp
+If the ONE store app is not installed on the Android device for development, you can download the app at: http://m.onestore.co.kr/mobilepoc/main/main.omp
 
 <br>
 
