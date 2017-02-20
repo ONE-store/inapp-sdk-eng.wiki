@@ -70,7 +70,7 @@ http://iap.tstore.co.kr:8090/billIntf/billinglog/billloginquiry.action?DATE=2016
 **Reference** 
 
 |Parameter|Limit|sample|Description|	
-|-----|-----|-----|-----|
+|:-----:|:-----:|-----|-----|
 |type||`BillingLog`|This is fixed to `BillingLog` value|
 |result|-||This is the tag for the payment information group|
 |status|4|`<status>0</status>`|This is the code for the payment information inquiry result|
@@ -92,14 +92,14 @@ http://iap.tstore.co.kr:8090/billIntf/billinglog/billloginquiry.action?DATE=2016
 **Status**
 
 |Code|Description|
-|-----|-----|
+|:-----:|-----|
 |0|Success|
 |9|‘No inquiry result’ or ‘Error in parameter and system’ |
 
 **Detail**
 
 |Code|Description|
-|-----|-----|
+|:-----:|-----|
 |0000|Success|
 |1000|Error in required parameters|
 |2000|Undefined request|
@@ -154,7 +154,7 @@ The request data has the JSON format, and detailed specifications are as follows
 **Reference**
 
 |Parameter|Type|Mandatory|Limit|sample|Description|	
-|-----|-----|-----|-----|-----|-----|
+|:-----:|:-----:|:-----:|-----|-----|-----|
 |txid|String|M|40|`TSTOREXXXX_20150515102510XXXXXXXXXXXXXXX` |This is the receipt number|
 |appid|String|M|10|`OA00012345`|This is the AID|
 |signdata|String|M|~5kb|-|This is the e-Receipt data|
@@ -177,7 +177,7 @@ The IAP server verifies the e-receipt included in the request protocol, converts
 **Reference**
 
 |Parameter|Type|Mandatory|Limit|sample|Description|	
-|-----|-----|-----|-----|-----|-----|
+|:-----:|:-----:|:-----:|:-----:|-----|-----|
 |status|Number|M|1|`0`|This is the return code for verification result|
 |detail|String|M|4|`0000`|This is the detailed code for verification result|
 |message|String|M|-|`Successfully verified`| This is the message of verification result|
@@ -187,7 +187,7 @@ The IAP server verifies the e-receipt included in the request protocol, converts
 **Product**
 
 |Parameter|Type|Mandatory|Limit|sample|Description|	
-|-----|-----|-----|-----|-----|-----|
+|:-----:|:-----:|:-----:|:-----:|-----|-----|
 |log_time|String|M|14|`20160321154451` 	|This is the purchase history time (YYYYMMDDHHMMSS)|
 |appid|String|M|10|`OA00012345` |This is the AID|
 |product_id|String|M|10|`0000044056` |This is the In-App product ID|
@@ -201,14 +201,14 @@ The IAP server verifies the e-receipt included in the request protocol, converts
 **Status**
 
 |Code|Description|
-|-----|-----|
+|:-----:|-----|
 |0|Success|
 |9|‘No inquiry result’ or ‘Error in parameter and system’|
 
 **Detail**
 
 |Code|Description|Note|
-|-----|-----|-----|
+|:-----:|-----|-----|
 |0000|Success||
 |1000|The required parameters are insufficient.|This code is generated when TXID, APPID and signdata parameters are insufficient at the request of inquiry|
 |9100|No payment information inquiry result|If there is no purchase history using signdata|
