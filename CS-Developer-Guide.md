@@ -40,7 +40,7 @@ If you click [Request Refund] button at the bottom in [Customer Services], a win
 ![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/VOC0104.png)
 
 
-> **Check TxID / TID **
+> **Check TxID / TID**
 > You can check the TID or TxID through [View Details] in the purchase history.
 > 
 > ![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/VOC0105.png)
