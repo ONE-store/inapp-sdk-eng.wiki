@@ -86,9 +86,9 @@ If you need to refund over 100 products at a time, please register you inquiry v
 ![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/VOC0114.png)
 
 
-# Strongly Recommended
+# **Strongly Recommended**
 
 1. It is strongly recommended to use TID or TxID that does not contain personal information to respond to the customer inquiry
-1. If the developer members fail to respond to the customer inquiry within 3 days, ONE store developer center operations team will initiate the refund process for fast response.
+1. **If the developer members fail to respond to the customer inquiry within *3 days*, ONE store developer center operations team will initiate the refund process for fast response.**
 1. As for the paid products in particular, it is strongly recommended to quickly reply to inquiries made by the user members because the post-sales management plays a crucial in the product life. 
 
