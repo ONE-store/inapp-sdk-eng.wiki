@@ -19,8 +19,8 @@ The membership type is divided into Individual Developer, Individual Business / 
 |Bank Account Statement under the Company Name |If you are Corporate Business, scan a copy of bank account statement under the company name and upload the scanned file. <br> If you are Individual Business, scan a copy of bank account statement under the representative name and upload the scanned file. |
 
 > **Exempted from mail-order business registration**
-> <br> 1) If the frequency of sale of goods, etc. made through the mail-order means is less than 10 over the last 6 months.
-> <br> 2) If the total amount of sale of goods, etc. made through the mail-order means is less than KRW6 million over the last 6 months.
+> <br> 1) If the frequency of sale of goods, etc. made through the mail-order means is less than 20 over the last 6 months.
+> <br> 2) If the total amount of sale of goods, etc. made through the mail-order means is less than KRW12 million over the last 6 months.
 
 
 ## Overseas Member’s Detailed Settlement Information
