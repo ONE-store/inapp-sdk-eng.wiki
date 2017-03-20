@@ -344,6 +344,7 @@ public native void nativeOnPaymentError(String reqId, String errCode, String err
 ```
 
 <br>
+
 #### Query Processing
 ---
 
@@ -410,10 +411,12 @@ public native void nativeOnCommandError(String reqId, String errCode, String err
 
 
 <br>
+
 #### e-Receipt Verification Processing
 ---
 This feature verifies the receipt of the payment result. The use of this feature is recommended only when there is no separate development server. If possible, it is recommended to make a call via server API in the development server 
-<br> **Reference : [IAP Reference Server API](./IAP-Reference-Server-API)**
+<br> 
+**Reference : [IAP Reference Server API](./IAP-Reference-Server-API)**
 
 ```{java}
 public void AndroidThunkJava_OnestoreIapReceiptVerify(final String appId, final String txId, final String receiptSignData)
