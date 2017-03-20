@@ -257,7 +257,7 @@ You can perform update in [New APK] menu. If you need to update binary files, pl
 **How to Update**
 
 * Select New APK menu (① in the image), and choose [Update Binary] (② in the image) in the uploaded binary.
-* 
+
 ![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/apps021.png)
 
 
