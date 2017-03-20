@@ -1,7 +1,7 @@
 This instruction guide is to help you apply the IAP SDK to an Android App, which uses Unreal. To this end, OnestoreIapHelper (hereafter referred to as “OIAPhelper”) is provided. 
 <br>
 
-###1.About OIAPhelper 
+### 1.About OIAPhelper 
 ----
 OIAPhelper is a **sample guide code** that calls methods related to payment within the IAP SDK and sends response results to the native level. Since the response results are passed through the native methods defined in the OIAPhelper, **such methods MUST be implemented in the engine stage (or otherwise in the native level).** 
 <br>
@@ -11,7 +11,7 @@ OIAPhelper is a **sample guide code** that calls methods related to payment with
 |UE4/src|OnestoreIapHelper.java|This is a sample guide code to connect to IAP SDK’s payment API <br><br> This code passes the results of calling via native methods
 
 
-###2. How to Apply OIAPhelper 
+### 2. How to Apply OIAPhelper 
 ---
 
 You are required to connect OIAPhelper to the engine to use the API provided in the IAP SDK (.jar)
@@ -298,8 +298,8 @@ Example manifest file for Android In-App Billing Service
 </manifest>
 ```
 
-###3. Implement In-App Purchase
-####Initialization
+### 3. Implement In-App Purchase
+#### Initialization
 -----
 ```{java}
 // Onestore manager objects
@@ -315,7 +315,7 @@ public void AndroidThunkJava_OnestoreIapSetupService(boolean isDebugMode) {
 }
 ```
 <br>
-####Payment Processing
+#### Payment Processing
 ---
 ```{java}
 public void AndroidThunkJava_OnestoreIapRequestPurchase(final String appId, final String pId, final String pName, final String tId, final String bpInfo)	{
@@ -333,7 +333,7 @@ public native void nativeOnPaymentError(String reqId, String errCode, String err
 ```
 
 <br>
-####Query Processing
+#### Query Processing
 ---
 ```{java}
 public void AndroidThunkJava_OnestoreIapCmdPurchaseHistory(final String appId, final String pId)
@@ -397,7 +397,7 @@ public native void nativeOnCommandError(String reqId, String errCode, String err
 ```
 
 <br>
-####e-Receipt Verification Processing
+#### e-Receipt Verification Processing
 ---
 This feature verifies the receipt of the payment result. The use of this feature is recommended only when there is no separate development server. If possible, it is recommended to make a call via server API in the development server 
 <br> **Reference : [IAP Reference Server API](./IAP-Reference-Server-API)**
