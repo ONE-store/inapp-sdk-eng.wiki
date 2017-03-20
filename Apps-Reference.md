@@ -19,8 +19,8 @@ AID means a unique Android App ID starting with `OA`. It is also called Applicat
 |App Title|App Title|Frequently modifiable|50 characters||
 |Summary|App Title|**Modifiable after review**|100 characters|It is available to fetch with ONE Click|
 |Publisher's Description|App Title|Frequently modifiable|1,300 characters|It is available to fetch with ONE Click|
-|Publisher's Description Image|Optional|Frequently modifiable|1024x500, jpg, png||
-|Youtube URL|Optional|Frequently modifiable|URL|It is available to use Youtube, tvcast, etc.|
+|Publisher's Description Image|Optional|Frequently modifiable|1024x500, jpg, png| |
+|Youtube URL|Optional|Frequently modifiable|URL|It  is available to use Youtube, tvcast, etc.|
 
 * **App Title** (title, app name, mother app name):
 app title displayed on ONE store.
@@ -57,34 +57,34 @@ It is recommended to use 1280x720 or 720x1280 resolution for a preview image. Le
 
 |Main Category|Sub Category|Detailed Category Code|
 |:-----:|:-----:|:-----:|
-|Game|- |Puzzle/Board Game|
-||-|Simulation|
-||-|Arcade|
-||-|RPG|
-||-|Action|
-||-|Sports|
-||-|Others|
-||-|Shooting|
+|Game| - |Puzzle/Board Game|
+| |-|Simulation|
+| |-|Arcade|
+| |-|RPG|
+| |-|Action|
+| |-|Sports|
+| |-|Others|
+| |-|Shooting|
 |App|FUN|FUN|
-||-|SNS|
-||-|Fortune/Psychological Test|
-||-|Phone Theme/Launcher|
-||-|TV/Movie/Pictorial|
-||-|Comic|
-||-|Photo/Camera|
-||-|Music/Audio|
+| |-|SNS|
+| |-|Fortune/Psychological Test|
+| |-|Phone Theme/Launcher|
+| |-|TV/Movie/Pictorial|
+| |-|Comic|
+| |-|Photo/Camera|
+| |-|Music/Audio|
 |App|Lifestyle/Location|Information/Audio|
-||-|Information/Audio|
-||-|Lifestyle|
-||-|Productivity|
-||-|Travel/Region/Traffic|
-||-|Shopping|
-||-|Business/Finance|
+| |-|Information/Audio|
+| |-|Lifestyle|
+| |-|Productivity|
+| |-|Travel/Region/Traffic|
+| |-|Shopping|
+| |-|Business/Finance|
 |App|Language/Education|English|
-||-|Chinese/Japanese|
-||-|Kids|
-||-|Education|
-||-|App Book/Audio Book|
+| |-|Chinese/Japanese|
+| |-|Kids|
+| |-|Education|
+| |-|App Book/Audio Book|
 
 
 ### Content Ratings
