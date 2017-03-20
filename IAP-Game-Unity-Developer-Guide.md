@@ -9,16 +9,16 @@ All the Unity-related libraries and the test Apps provide source and project, an
 
 <br>
 
-#In-App Purchase Model in Unity 3D
+# In-App Purchase Model in Unity 3D
 
-##Relations with IAP SDK
+## Relations with IAP SDK
 You can use the library provided for In-App purchase (iap_plugin) without modification. Additional library (unity_adaptor) is generated to allow you to use this in the Unity3D layer. You can directly use this in the script file (IapSample.cs).
 
 ![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/unity01.png)
 
 <br>
 
-##Description of Library 
+## Description of Library 
 |File Provided |Description|Remarks|
 |-----|-----|-----|
 |libs/iap_plugin_[version]_[build date].jar|This is the IAP library||
@@ -31,18 +31,18 @@ You can use the library provided for In-App purchase (iap_plugin) without modifi
 
 <br>
 
-#Implement In-App Purchase
+# Implement In-App Purchase
 The description below is based on unity_sample project and IapSample.cs
 
 
-##Add Library to Unity3D Project
+## Add Library to Unity3D Project
 
 >Place AndroidManifest.xml and library in /Assets /Plugins /Android
 
 ![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/unity02.png)
 
 
-##Initialization
+## Initialization
 
 ```{c#}
 	//-----------------
@@ -64,7 +64,7 @@ The description below is based on unity_sample project and IapSample.cs
 	}
 ```
 
-##Query Processing
+## Query Processing
 
 >Requests are made using iapRequestAdapter, and callbacks are received in common.
 
@@ -176,7 +176,7 @@ The description below is based on unity_sample project and IapSample.cs
 ```
 
 
-##Payment Processing
+## Payment Processing
 
 ```{c#}
 	//------------------------------------------------
@@ -224,7 +224,7 @@ The description below is based on unity_sample project and IapSample.cs
 	}
 ```
 
-##e-Receipt Verification Processing
+## e-Receipt Verification Processing
 
 ```{c#}
 	//------------------------------------------------
@@ -268,14 +268,14 @@ The description below is based on unity_sample project and IapSample.cs
 ```
 
 
-##Termination Processing
+## Termination Processing
 
 ```{c#}
 iapRequestAdapter.Call ("exit");
 ```
 
 
-##Parsing of Passed Results
+## Parsing of Passed Results
 
 All the results passed to Unity layer are delivered in JSON-format string. 
 
@@ -289,7 +289,7 @@ In addition, the resulting data classes can be provided as a file(C#) to assist 
 >
 >If the Unity version is lower than 5.0, you can parse the results using the existing JSON Parser. 
 
-###Response Example (Payment)
+### Response Example (Payment)
 
 In case of SUCCESS, the result is the same as the outcome passed from the IAP SDK, and you can check it at **[IAP Sample Specification](./IAP-Sample-Specification)**
 
@@ -309,7 +309,7 @@ In case of SUCCESS, the result is the same as the outcome passed from the IAP SD
 }
 ```
 
-###Error Example (Payment)
+### Error Example (Payment)
 
 In case of ERROR, the result is selectively passed, using the following values as a key. 
 
@@ -331,14 +331,14 @@ In case of ERROR, the result is selectively passed, using the following values a
 
 <br>
 
-#When Modification IS Needed
+# When Modification IS Needed
 
 >In some cases, the developer’s environment requires you to modify unity_adaptor library.
 >
 >In that case, you can generate unity_adaptor library by modifying **[Project](https://github.com/ONE-store/inapp-sdk/tree/unity_adaptor)**
 >
 
-##Project Configuration
+## Project Configuration
 
 ```{java}
 ├── build.gradle
@@ -374,13 +374,13 @@ In case of ERROR, the result is selectively passed, using the following values a
 ```
 
 
-##Description of Main File
+## Description of Main File
 |File|Description|Remarks|
 |-----|-----|-----|
 |RequestCallbackAdapter.java|This file receives requests from Unity layer and defines callback methods||
 
 
-##How to Build Library
+## How to Build Library
 >You can perform gradle build, using the following command in the project:
 >
 >./gradlew buildUnityAdaptorJar
