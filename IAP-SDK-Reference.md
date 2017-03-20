@@ -68,7 +68,7 @@ The IAP SDK provides 7 Java classes(or interfaces).
 __Main Functions Are Described as Below :__
 
 |column name|Description|
-|-----|-----|-----|
+|-----|-----|
 |Description |This describes a function|
 |Syntax|This is the function code signature |
 |Parameters|This describes the parameters used in the function|
@@ -78,7 +78,7 @@ __Main Functions Are Described as Below :__
 
 ## IapPlugin Class
 
-###Default
+### Default
 
 |Methods |Return |Note|
 |-------|-------|-------|
@@ -143,7 +143,7 @@ void exit()
 
 <br>
 
-###How to Call Explicit
+### How to Call Explicit
 
 >When the functions are called, requests are made by sending values to parameters. 
 
@@ -394,7 +394,7 @@ _callback_
 
 <br>
 
-###How to Request Implicit 
+### How to Request Implicit 
 
 Unlike explicit call (Request Explicit), parameter values, which are required for payment requests, must be delivered in the JSON format. If not for backward compatibility, explicit call is recommended.
 
@@ -555,7 +555,7 @@ Information, including request identifier (RequestId), is returned on normal req
  - req.resmsg : result message for request
 
 
-#####Additional descrition of param (json)
+##### Additional descrition of param (json)
 
 |Parameter|Type|Mandatory|Limit |sample|Description|	
 |:-----:|:-----:|:-----:|-----|-----|-----|
@@ -591,7 +591,7 @@ Information, including request identifier (RequestId), is returned on normal req
 |item_use |This makes a request to subtract points from consumable products|appid, product_id|
 
 
-#####Example(param)
+##### Example(param)
 ```json
 {
 	"method" : "(method name)", 
