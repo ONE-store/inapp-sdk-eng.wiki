@@ -16,7 +16,7 @@ ONE store developer center provides free membership, and you can easily sign up 
 
 ## Enter Settlement Information & Publish Paid Product
 
-You are required to register your settlement information to upload and publish paid apps and in-apps on ONE store, and the required settlement information varies depending on the membership type. For more detail, please refer to Member ** [Reference.](./Member-Reference)**
+You are required to register your settlement information to upload and publish paid apps and in-apps on ONE store, and the required settlement information varies depending on the membership type. For more detail, please refer to Member **[Reference.](./Member-Reference)**
 
 |Nationality |Category |Required Documents |
 |-----|-----|-----|
