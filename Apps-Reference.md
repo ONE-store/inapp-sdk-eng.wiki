@@ -323,24 +323,24 @@ As for distribution, cases are divided into two groups: cases that require revie
 |1depth|2depth|M/O|type|File Format|Remarks|If Product Information Is Imported from Other Stores|
 |:-----:|:-----:|:-----:|:-----:|:-----:|-----|-----|
 |Default Information|Title|M|Input Box | - |Up to 50characters|The maximum characters per field are imported.|
-||Summary|M|Input Box| - |Up to 100 characters|The maximum characters per field are imported.|
-||Publisher’s Description|M|Text Box| - |Up to 1,300 characters|The maximum characters per field are imported.|
-||Publisher’s Description Image|M|File upload|JPG, PNG|Resolution: 1024 x 500 px * The same size  / format as the graphic image of other markets|Not Applicable|
-||Youtube|O|Input Box| URL|| | 
+| |Summary|M|Input Box| - |Up to 100 characters|The maximum characters per field are imported.|
+| |Publisher’s Description|M|Text Box| - |Up to 1,300 characters|The maximum characters per field are imported.|
+| |Publisher’s Description Image|M|File upload|JPG, PNG|Resolution: 1024 x 500 px * The same size  / format as the graphic image of other markets|Not Applicable|
+| |Youtube|O|Input Box| URL|| | 
 |App Image|Icon|M|File upload|JPG, PNG, GIF|Resolution: 512 x 512 px|The image is automatically resized when it exceeds the maximum resolution.|
-||Screenshots |M|File upload|JPG, PNG, GIF|Required to upload at least more than 2 and up to 8 screenshots <br><br>  Resolution:1300 x 1300 px or less. <br><br>  Size is less than 1MB |The image is automatically resized when it exceeds the maximum resolution. <br> If the file is in other formats, convert the format to JPG.|
+| |Screenshots |M|File upload|JPG, PNG, GIF|Required to upload at least more than 2 and up to 8 screenshots <br><br>  Resolution:1300 x 1300 px or less. <br><br>  Size is less than 1MB |The image is automatically resized when it exceeds the maximum resolution. <br> If the file is in other formats, convert the format to JPG.|
 |Category|Step01. App Type|M|Select Box| - | - |Not Applicable|
-||Step02. Content Ratings|M|Select Box| - | - |Not Applicable|
+| |Step02. Content Ratings|M|Select Box| - | - |Not Applicable|
 |SEO Information||Title for Search|M|Input Box| - | - |
-||Tag (Developer)|O|Input Box| tag text|Up to 10 tags|Not Applicable|
-||Package Name|O|Input Box|text|Google Play Package Name|If the package name is imported from Google, the field is automatically filled.|
+| |Tag (Developer)|O|Input Box| tag text|Up to 10 tags|Not Applicable|
+| |Package Name|O|Input Box|text|Google Play Package Name|If the package name is imported from Google, the field is automatically filled.|
 |Collected Information & Intellectual Property Right|Location Information|M|Radio Button|- | - |Not Applicable|
-||Personal Information|M|Radio Button <br />Input Box| - | - |Not Applicable|
-||Intellectual Property Right|M|Radio Button| - | - |Not Applicable|
+| |Personal Information|M|Radio Button <br />Input Box| - | - |Not Applicable|
+| |Intellectual Property Right|M|Radio Button| - | - |Not Applicable|
 |Customer Support Contact Information|Company Name|M|Input Box|text|The field can be filled without restrictions. <br>(If the information is related to developer member information, it is called and exposed.)|Not Applicable|
-||E-mail|M|Input Box|text| - | Not Applicable|
-||Phone Number|O|Input Box|text| - | Not Applicable|
-||Website|O|Input Box|url| - | Not Applicable|       
+| |E-mail|M|Input Box|text| - | Not Applicable|
+| |Phone Number|O|Input Box|text| - | Not Applicable|
+| |Website|O|Input Box|url| - | Not Applicable|       
 
 
 ## Changes in App Status When Membership Is Withdrawn 
