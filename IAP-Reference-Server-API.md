@@ -17,7 +17,7 @@ This API allows you to verity if TxID and receipt is issued in the IAP server vi
 
 This API checks the purchase history by using as a key the TID, which is generated at the time of purchase request (sendPaymentRequest) and sent by the developer.
 
-###API Conntection Flow
+### API Conntection Flow
 
 ![alt text](https://github.com/ONE-store/inapp-sdk/wiki/images/img_tid_api_flow.png)
 
@@ -170,7 +170,7 @@ The request data has the JSON format, and detailed specifications are as follows
 ```
 <br>
 
-###e-Receipt Verification Response
+### e-Receipt Verification Response
 
 The IAP server verifies the e-receipt included in the request protocol, converts result values into the JSON data and passes the JSON data to those who made the verification request.
 
