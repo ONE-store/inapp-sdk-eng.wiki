@@ -21,5 +21,5 @@ The following development environment is required to apply the IAP SDK to applic
 * [Android studio version 2.0 and above](https://developer.android.com/studio/index.html)
 
 >* The following development environment is recommended for Eclipse.
-	* [Eclipse IDE for Java Developers](http://www.eclipse.org/downloads)
-	* [ADT Plug-in for Eclipse version 15 and above](http://developer.android.com/sdk/eclipse-adt.html)
+	<br>* [Eclipse IDE for Java Developers](http://www.eclipse.org/downloads)
+	<br>* [ADT Plug-in for Eclipse version 15 and above](http://developer.android.com/sdk/eclipse-adt.html)
