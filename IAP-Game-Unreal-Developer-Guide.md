@@ -1,7 +1,7 @@
 This instruction guide is to help you apply the IAP SDK to an Android App, which uses Unreal. To this end, OnestoreIapHelper (hereafter referred to as “OIAPhelper”) is provided. 
 <br>
 
-### 1.About OIAPhelper 
+### 1. About OIAPhelper 
 ----
 OIAPhelper is a **sample guide code** that calls methods related to payment within the IAP SDK and sends response results to the native level. Since the response results are passed through the native methods defined in the OIAPhelper, **such methods MUST be implemented in the engine stage (or otherwise in the native level).** 
 <br>
@@ -25,11 +25,13 @@ You are required to connect OIAPhelper to the engine to use the API provided in 
 3) Edit GameActivity.java 
   
   Declare import 
+
   ```{java}
   import com.epicgames.ue4.OnestoreIapHelper;
   ```
   <br>
   Add methods related to OIAPhelper
+
   ```{java}
     // Onestore manager objects
    private OnestoreIapHelper mOnestoreIapHelper = null;
@@ -158,6 +160,7 @@ These files are located in the paths below (based on UE4 4.12):
 > \Engine\Source\Runtime\Launch\Public\Android\AndroidJNI.h
 
  < AndroidJNI.h >
+
  ```{java}
    class FJavaWrapper{
     public:
@@ -180,9 +183,11 @@ These files are located in the paths below (based on UE4 4.12):
     static jmethodID AndroidThunkJava_OnestoreIapCmdChangeProduct_descentPoints_bg;
 	...
  ```
+
  
 <br>
  < Android.cpp >
+
 ```{java}
 //Declare all the static members of the class defs 
 
@@ -206,6 +211,7 @@ jmethodID FJavaWrapper::AndroidThunkJava_OnestoreIapCmdChangeProduct_withDrawSub
 jmethodID FJavaWrapper::AndroidThunkJava_OnestoreIapCmdChangeProduct_descentPoints_bg;
 ```
 <br>
+
 ```{java}
 void FJavaWrapper::FindClassesAndMethods(JNIEnv* Env)
 {
@@ -229,8 +235,11 @@ void FJavaWrapper::FindClassesAndMethods(JNIEnv* Env)
     AndroidThunkJava_OnestoreIapCmdChangeProduct_withDrawSubscription_bg = FindMethod(Env, GameActivityClassID, "AndroidThunkJava_OnestoreIapCmdChangeProduct_withDrawSubscription_bg", "(Ljava/lang/String;Ljava/lang/String;)V",bIsOptional);
     AndroidThunkJava_OnestoreIapCmdChangeProduct_descentPoints_bg = FindMethod(Env, GameActivityClassID, "AndroidThunkJava_OnestoreIapCmdChangeProduct_descentPoints_bg", "(Ljava/lang/String;Ljava/lang/String;)V",bIsOptional);
 ```
+
 Through the actions above, you can access the methods written in GameActivity in the Native area via FindClassesAndMethods, which is a member function of JavaWrapper class, and you can call and use when payment is needed. <br><br>
+
 5) Callback for payment request is passed via the native methods defined in OnestoreIapHelper.java. Therefore, the corresponding methods must be implemted in the Native area. In general, the logic is implemented, including verifying e-receipt information (servet to server) based on the payment request and providing items accordingly.<br><br>
+
 6) The Android Manifest must be set to allow normal connections to the IAP SDK in Android settings. The setup can be made as seen below in the project settings menu of the Unreal engine. 
 
 ![enter image description here](https://raw.githubusercontent.com/wiki/ONE-store/inapp-sdk/images/unreal01_setup.png)
@@ -255,9 +264,9 @@ Meta-data settings are added to 'Extra Settings for section..' and permission se
 <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
 ```
 
-
 <br>
 Example manifest file for Android In-App Billing Service
+
 ```{java}
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
@@ -301,6 +310,7 @@ Example manifest file for Android In-App Billing Service
 ### 3. Implement In-App Purchase
 #### Initialization
 -----
+
 ```{java}
 // Onestore manager objects
 private OnestoreIapHelper mOnestoreIapHelper = null;
@@ -317,6 +327,7 @@ public void AndroidThunkJava_OnestoreIapSetupService(boolean isDebugMode) {
 <br>
 #### Payment Processing
 ---
+
 ```{java}
 public void AndroidThunkJava_OnestoreIapRequestPurchase(final String appId, final String pId, final String pName, final String tId, final String bpInfo)	{
 		if (mOnestoreIapHelper == null) {
@@ -335,6 +346,7 @@ public native void nativeOnPaymentError(String reqId, String errCode, String err
 <br>
 #### Query Processing
 ---
+
 ```{java}
 public void AndroidThunkJava_OnestoreIapCmdPurchaseHistory(final String appId, final String pId)
 {
@@ -396,11 +408,13 @@ public native void nativeOnCommandComplete(String resultString);
 public native void nativeOnCommandError(String reqId, String errCode, String errMsg);
 ```
 
+
 <br>
 #### e-Receipt Verification Processing
 ---
 This feature verifies the receipt of the payment result. The use of this feature is recommended only when there is no separate development server. If possible, it is recommended to make a call via server API in the development server 
 <br> **Reference : [IAP Reference Server API](./IAP-Reference-Server-API)**
+
 ```{java}
 public void AndroidThunkJava_OnestoreIapReceiptVerify(final String appId, final String txId, final String receiptSignData)
 {
