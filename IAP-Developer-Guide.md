@@ -59,8 +59,7 @@ In-App registration takes two forms – Bulk registration & individual registrat
 > 1. Upload the completed file (xls) on ONE store developer center. **(Refer to ② in the picture)**
 > 1. Check the uploaded In-App, AID and product ID.
 
-![enter image description here]
-(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_inapp_products_csv.png "Registering In-app products by uploading csv file.png")
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_inapp_products_csv.png "Registering In-app products by uploading csv file.png")
 
 
 
@@ -68,16 +67,14 @@ In-App registration takes two forms – Bulk registration & individual registrat
 
 Log in to ONE store developer center, go to [Apps] menu, and register an In-App by clicking [Register App].
 
-![enter image description here]
-(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_app.png "Registering Application.png")
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_app.png "Registering Application.png")
 
 - - - 
 
 Register an In-App product at **[In-App]**
 > Before registering an In-App product, you are required to register payment and financial information, including bank account information
 > 
-![enter image description here]
-(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_inapp_product.png "Registering In-app product.png")
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_inapp_product.png "Registering In-app product.png")
 - - - 
 
 Click [Register In-App] to enter In-App information.
@@ -87,14 +84,12 @@ Click [Register In-App] to enter In-App information.
 * Enter the product price including VAT in [Basic Price] of In-App.
 * When all inputs are complete, click [Save] button.
 
-![enter image description here]
-(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_inapp_information.png "Detailed information for In-app product.png")
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_inapp_information.png "Detailed information for In-app product.png")
 
 - - - 
 Check the registered In-App item, "AID" and "product ID".
 
-![enter image description here]
-(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_product_id.png "How to find the AID and PID.png")
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_product_id.png "How to find the AID and PID.png")
 
 
 ## Download ONE store & service App 
@@ -743,8 +738,7 @@ Once the IAP SDK is applied to an App, the App must undergo Self Test before a r
 
 Select [In-App] tap and click [Test] botton at [My Applications] page
 
-![enter image description here]
-(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest_device_1.png "Self-test for In-app product.png")
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest_device_1.png "Self-test for In-app product.png")
 
 
 Once [Test] button is clicked, the Self Test window pops up as seen below. Register information to be used for the Self Test, including the MDN (Mobile Device Number) of the test device, T-store Cash, etc. in [Test] tap. 
@@ -752,8 +746,7 @@ Once [Test] button is clicked, the Self Test window pops up as seen below. Regis
 The Self Test is available only when the test phone number registered in the test device is used.
 
 
-![enter image description here]
-(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest_device_2.png "Setup information for In-app self-test.png")
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest_device_2.png "Setup information for In-app self-test.png")
 
 
 > **Set Required Self Test** 
@@ -773,36 +766,31 @@ Download the App above, and set up the App following the instructions below.
 
  [Settgin per In-App] tap in the Self Test pop-up window shows a list of In-App products for an App you want to test. Select any In-App products in the list that you want to test and move to the page to configure the test environment for indicidual In-App products. If you click [In-App Title], you can move to the test configuration page. 
 
-![enter image description here]
-(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_setup_selftest_1.png "List of In-apps registered.png")
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_setup_selftest_1.png "List of In-apps registered.png")
 
 You can test various situations in the test configuration page for In-App products. If you choose one of the values shown in [Customized Result] and click [Save] button, you can move to the previous In-App product list. 
 
 Billing can be made only when “Normal” is selected in [Customized Result]. Billing cannot be made when the rest of the values are chosen. 
 
 
-![enter image description here]
-(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_setup_selftest_2.png "Setup In-app self-test environment.png")
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_setup_selftest_2.png "Setup In-app self-test environment.png")
 
 ## Perform Test
 
 Run a completely-developed App, and then purchase/test an In-App for which Customized Result is already set. Once the payment is successful, the test result of the corresponding In-App product is changed to Y as seen below.
 
-![enter image description here]
-(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest.png "In-app self-test result.png")
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest.png "In-app self-test result.png")
 
 ## Check Billing
 
 In [Billing Logs] tap in the Self Test pop-up window, you can confirm the test result according to the test configuration, which was set in the previous stage. [Customized Result Billing Test Result] row shows the value of “Customized Result”set in the previous stage and the “Succes” or “Failure” of the billing test.
 
-![enter image description here]
-(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest_billing_1.png "Test result of In-app self-test_success.png")
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest_billing_1.png "Test result of In-app self-test_success.png")
 
 
 If you want to check the details of billing failure log, please select a billing log, which has a billing test result of “Failure”. You will be moved to the detailed information log tab and can identify the cause of error as seen below.
 
-![enter image description here]
-(https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest_billing_2.png "Test result of In-app self-test_failed.png")
+![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_selftest_billing_2.png "Test result of In-app self-test_failed.png")
 
 ## Commercial Test
 
