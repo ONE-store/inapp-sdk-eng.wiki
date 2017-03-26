@@ -239,7 +239,7 @@ If IapPlugin instance and callback instance are regenerated in the Activity, a p
 ## Package
 
 The IAP SDK provides three main packages. All can be implemented by using the com.skplanet.dodo package alone. 
-com.skplanet.dodo 패키지만을 이용하여, 모든 구현이 가능하다.
+
 
 In the previous versions, helper and pdu packages were separately provided to help the implementation. API_VERSION 4 does not require the use of these packages. However, the packages with enhanced reliability are included in the SDK to take into account backward compatibility.
 
