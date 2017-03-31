@@ -41,7 +41,7 @@ video link for app description
 
 |Item|Required or Not|Update Available or Not|Limit|Remarks|
 |:-----:|:-----:|:-----:|-----|-----|
-|Icon|Required|Frequently modifiable|512X512 PNG, JPG, GIF|It is available to fetch with ONE Click|
+|Icon|Required|Frequently modifiable|512X512 PNG, JPG |It is available to fetch with ONE Click|
 |스크린 샷|Required|Frequently modifiable|PNG, JPG  with size less than 1Mb<br>(Up to 8 shots)|It is available to fetch with ONE Click|
 
 
@@ -327,8 +327,8 @@ As for distribution, cases are divided into two groups: cases that require revie
 | |Publisher’s Description|M|Text Box| - |Up to 1,300 characters|The maximum characters per field are imported.|
 | |Publisher’s Description Image|M|File upload|JPG, PNG|Resolution: 1024 x 500 px * The same size  / format as the graphic image of other markets|Not Applicable|
 | |Youtube|O|Input Box| URL|| | 
-|App Image|Icon|M|File upload|JPG, PNG, GIF|Resolution: 512 x 512 px|The image is automatically resized when it exceeds the maximum resolution.|
-| |Screenshots |M|File upload|JPG, PNG, GIF|Required to upload at least more than 2 and up to 8 screenshots <br><br>  Resolution:1300 x 1300 px or less. <br><br>  Size is less than 1MB |The image is automatically resized when it exceeds the maximum resolution. <br> If the file is in other formats, convert the format to JPG.|
+|App Image|Icon|M|File upload|JPG, PNG|Resolution: 512 x 512 px|The image is automatically resized when it exceeds the maximum resolution.|
+| |Screenshots |M|File upload|JPG, PNG|Required to upload at least more than 2 and up to 8 screenshots <br><br>  Resolution:1300 x 1300 px or less. <br><br>  Size is less than 1MB |The image is automatically resized when it exceeds the maximum resolution. <br> If the file is in other formats, convert the format to JPG.|
 |Category|Step01. App Type|M|Select Box| - | - |Not Applicable|
 | |Step02. Content Ratings|M|Select Box| - | - |Not Applicable|
 |SEO Information||Title for Search|M|Input Box| - | - |
