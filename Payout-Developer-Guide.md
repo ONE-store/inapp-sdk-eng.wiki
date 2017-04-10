@@ -180,12 +180,12 @@ As for the sales made from the first day to the end day of the month, the settle
 
 #### Overseas Developers
 
-Until 26th of the following month, the overseas developers check their invoice for the sales made from the first day to the end day of the month. If the developer’s payment request is completed, a bulk payment is made at the end of the corresponding month.
+Until 25th of the following month, the overseas developers check their invoice for the sales made from the first day to the end day of the month. If the developer’s payment request is completed, a bulk payment is made at the end of the corresponding month.
 
 |Category |Details |
 |:-----:|-----|
 |20th of M+1 |The amount owed is closed and shown in [Sales] / [Payments and Financial Reports]. |
-|From 20th to 26th of M+1 |If the amount is over KRW100K, the invoice is issued and the payment request is made.|
+|From 15th to 25th of M+1 |If the amount is over KRW100K, the invoice is issued and the payment request is made.|
 |Early M+2|As for the completed payment request, a bulk payment is made overseas at the end of the corresponding month. |
 
 > As for overseas payment, the payment would be delayed for about 10 days depending on the bank’s work process. It is recommended to check the date when payment is made to you in the 1st week of the month.
