@@ -173,7 +173,7 @@ In principle, the sales are settled in the next month, and the payment is made a
 
 #### Developers in Korea
 
-As for the sales made from the first day to the end day of the month, the settlement is completed by the developers in Korea from 18th to 20th (based on working days) of the following month. The payment net of commission is made to the bank account at the end of the following month as seen below in the image.
+As for the sales made from the first day to the end day of the month, the settlement is completed by the developers in Korea from 15th(based on working days) of the following month. The payment net of commission is made to the bank account at the end of the following month as seen below in the image.
 
 ![alt text](https://github.com/ONE-store/inapp-sdk/wiki/images/payment02.gif)
 
