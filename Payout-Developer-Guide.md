@@ -94,7 +94,7 @@ To provide a more efficient service, ONE store developer center allows you to vi
 
 ### Payments and Financial Report: Overview 
 
-Developers can view the amount owed to them at a glance in [Payments and Financial Report]. Transaction details will be provided after the 20th of the month, and you can check the details as seen below in the image.
+Developers can view the amount owed to them at a glance in [Payments and Financial Report]. Transaction details will be provided after the 15th of the month, and you can check the details as seen below in the image.
 
 ![alt text](https://github.com/ONE-store/inapp-sdk/wiki/images/request_download.png)
 
@@ -153,7 +153,7 @@ Developers are allowed to view the payment result report depending on the develo
 * Overseas Developer: the invoice is issued for the developers in the rest of the countries, except Korea.
 
 * The status of tax bill issuance is divided into **Issued/ Carryover Requested/ Automatically Carried Over/ Cancellation Requested/Manually Issued.**
-* If you manually issue the tax invoice, you are obliged to issue and transmit the sales tax bill in which SK Planet is recorded as a buyer to the National Tax Service of Korea. You must send the tax invoice to SK Planet, the buyer.
+* If you manually issue the tax invoice, you are obliged to issue and transmit the sales tax bill in which ONE store is recorded as a buyer to the National Tax Service of Korea. You must send the tax invoice to ONE store, the buyer.
 * Invoice carryover and cancellation is available only when the receipt issuance status is [Not Approved].
 
 ### Payment
@@ -184,7 +184,7 @@ Until 25th of the following month, the overseas developers check their invoice f
 
 |Category |Details |
 |:-----:|-----|
-|20th of M+1 |The amount owed is closed and shown in [Sales] / [Payments and Financial Reports]. |
+|15th of M+1 |The amount owed is closed and shown in [Sales] / [Payments and Financial Reports]. |
 |From 15th to 25th of M+1 |If the amount is over KRW100K, the invoice is issued and the payment request is made.|
 |Early M+2|As for the completed payment request, a bulk payment is made overseas at the end of the corresponding month. |
 
