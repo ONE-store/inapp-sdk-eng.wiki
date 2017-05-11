@@ -809,8 +809,8 @@ The status of App determines if the commercial test is available or not.
 You can distribute and publish Apps after completing the commercial payment test through App Review in ONE store developer center. Once the Self Test is completed, the developer is required to build the App and request review after changing the development server settings applied to the App into the commercial server settings. 
 
 
-> [Request for Review] button is activated only when the test results of ALL In-App products are “Y”. Otherwise, the button is not activated.
-> > For more detail, refer to  [IAP Developer Guide]() 
+ [Request for Review] button is activated only when the test results of ALL In-App products are “Y”. Otherwise, the button is not activated.
+ > For more detail, refer to  [IAP Developer Guide]() 
 
 ```{java}
 // For debug
@@ -833,7 +833,7 @@ For the user who requests purchase cancellation for reasons, such as the items n
 
 
 > You can identify the customer’s purchase history as follows: 
-> 
+ 
 1. Developer Center > Customer Support > Manage TxID Purchase History
 2. Developer Center > Directly Inquire > Voice of Customer (VOC)> See Details (pop-up)
 
