@@ -4,20 +4,20 @@
 
 You can download Library/ Source Code / Test APK, which are provided by ONE store
 
-> * [Download](./IAP-Download)
+ * [Download](./IAP-Download)
 
 You can find the guide on the website, and such guide file is not distributed separately.
 The sample code is shared at GitHub, and such code is not distributed separately.
 
 
-> * [Sample Code](https://github.com/ONE-store/inapp-sdk-eng)
-> * Clone URL : https://github.com/ONE-store/inapp-sdk-eng.git
+ * [Sample Code](https://github.com/ONE-store/inapp-sdk-eng)
+ * Clone URL : https://github.com/ONE-store/inapp-sdk-eng.git
 
 Sample codes are divided into the branches of the GitHub*. The branch details are as follows;
-> * [master](https://github.com/ONE-store/inapp-sdk-eng/tree/master) : Basic description
-> * [iap_sample_dev](https://github.com/ONE-store/inapp-sdk-eng/tree/iap_sample_dev) : Application project implemented with IAP
-> * [unity_adaptor](https://github.com/ONE-store/inapp-sdk-eng/tree/unity_adaptor) : Library project for the implementation of IAP in the Unity environment
-> * [unity_sample](https://github.com/ONE-store/inapp-sdk-eng/tree/unity_sample) : Unity Application project implemented with unity_adaptor
+ * [master](https://github.com/ONE-store/inapp-sdk-eng/tree/master) : Basic description
+ * [iap_sample_dev](https://github.com/ONE-store/inapp-sdk-eng/tree/iap_sample_dev) : Application project implemented with IAP
+ * [unity_adaptor](https://github.com/ONE-store/inapp-sdk-eng/tree/unity_adaptor) : Library project for the implementation of IAP in the Unity environment
+ * [unity_sample](https://github.com/ONE-store/inapp-sdk-eng/tree/unity_sample) : Unity Application project implemented with unity_adaptor
 
 
 *GitHub is the name of the program (website) that provides the guide. 
@@ -53,11 +53,11 @@ In-App registration takes two forms – Bulk registration & individual registrat
  
  This feature allows you to easily edit and upload in bulk In-App product lists (CSV) that you downloaded from Google Play Developer Console, Naver Appstore Developer Center, etc.
  
-> 1. Download In-App product lists from other developer consoles in the csv format. 
-> 1. Download ONE store developer center’s upload form or click this [link.](http://dev.onestore.co.kr/devpoc/reference/attach/inapp-excel-sample-kr.xlsx/TstoreDevCenter/FAQ_googlePlay2ONEstore) **(Refer to ① in the picture)**
-> 1. Copy/Paste the csv files that you downloaded from other developer centers in the ONE store developer center’s upload form.
-> 1. Upload the completed file (xls) on ONE store developer center. **(Refer to ② in the picture)**
-> 1. Check the uploaded In-App, AID and product ID.
+ 1. Download In-App product lists from other developer consoles in the csv format. 
+ 1. Download ONE store developer center’s upload form or click this [link.](http://dev.onestore.co.kr/devpoc/reference/attach/inapp-excel-sample-kr.xlsx/TstoreDevCenter/FAQ_googlePlay2ONEstore) **(Refer to ① in the picture)**
+ 1. Copy/Paste the csv files that you downloaded from other developer centers in the ONE store developer center’s upload form.
+ 1. Upload the completed file (xls) on ONE store developer center. **(Refer to ② in the picture)**
+ 1. Check the uploaded In-App, AID and product ID.
 
 ![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/inapp_dev_guide_regist_inapp_products_csv.png "Registering In-app products by uploading csv file.png")
 
@@ -119,12 +119,12 @@ This model unlocks the In-App embedded in and purchased through the App once the
 ![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/img_builtin_model.png "Built-in Model.png")
 
 **Flow**
-> 1.  An App calls the IAP API to request a payment
+1. An App calls the IAP API to request a payment
 1. IAP Plug-in sends a payment request to IAP server, and the IAP server processes the request and delivers the payment result.
 1. The IAP Plug-in passes the payment result to the App.
 1. The purchased In-App product is approved to be used
 <br>**[caution]**
- >> Flows of 3-1 and 3-2 are strongly recommended where the App approves the In-App to be used after receiving the payment result and verifying **TxID (Transaction Identifier) e-Receipt**.
+ > Flows of 3-1 and 3-2 are strongly recommended where the App approves the In-App to be used after receiving the payment result and verifying **TxID (Transaction Identifier) e-Receipt**.
 
 ## Server Model
 
@@ -135,14 +135,14 @@ ONE store provides **TID Purchase History API** and **TxID e-Receipt Verificatio
 ![enter image description here](https://github.com/ONE-store/inapp-sdk/wiki/images/img_server_model.png  "Server Model.png")
 
 **Flow**
-> 1. An App calls the IAP API to request a payment.
-> 1. IAP Plug-in sends a payment request to IAP server, and the IAP server processes the request and delivers the payment result.
-> 1. The IAP Plug-in passes the payment result to the App.
-> 1. The App sends a request to the App server to confirm permission to use the purchased In-App
-> 1. The App server confirms the permission. 
-> 1. The use of the In-App item is approved according to the confirmation made by the App server.
+ 1. An App calls the IAP API to request a payment.
+ 1. IAP Plug-in sends a payment request to IAP server, and the IAP server processes the request and delivers the payment result.
+ 1. The IAP Plug-in passes the payment result to the App.
+ 1. The App sends a request to the App server to confirm permission to use the purchased In-App
+ 1. The App server confirms the permission. 
+ 1. The use of the In-App item is approved according to the confirmation made by the App server.
 <br>**[caution]**
-  >> Flow of 5.1 is strongly recommended where the App server approves the use of the In-App product after sending a request to the IAP server to re-confirm the purchase. 
+  > Flow of 5.1 is strongly recommended where the App server approves the use of the In-App product after sending a request to the IAP server to re-confirm the purchase. 
 
 <br>
 
