@@ -30,10 +30,10 @@
 * Customer Service
   * [CS Developer Guide](./CS-Developer-Guide)
   * [CS Reference](./CS-Reference)
-* 약관&법률 및 지적재산권센터
-  * [개발자 가이드](./Legal-Developer-Guide)
-  * [소프트웨어 판매약관](./Terms-of-Service-for-the-Sale-of-Software)
-  * [개발자센터 이용약관](./Term-of-Services-for-ONE-store-Developer-Center)
-  * [개인정보 처리방침](./Privacy-Policy)
-  * [개인정보 수집 및 이용안내](./Personal-Information-Collection-and-Usage-Agreement)
-  * [지적재산권보호센터](./Intellectual-Property-Rights-Protection-Center)
+* Terms and Conditions & Policy
+  * [Legal-Developer-Guide](./Legal-Developer-Guide)
+  * [Terms-of-Service-for-the-Sale-of-Software](./Terms-of-Service-for-the-Sale-of-Software)
+  * [Term-of-Services-for-ONE-store-Developer-Center](./Term-of-Services-for-ONE-store-Developer-Center)
+  * [Privacy-Policy](./Privacy-Policy)
+  * [Personal-Information-Collection-and-Usage-Agreement](./Personal-Information-Collection-and-Usage-Agreement)
+  * [Intellectual-Property-Rights-Protection-Center](./Intellectual-Property-Rights-Protection-Center)
