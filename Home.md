@@ -31,6 +31,7 @@ The following development environment is required to apply the IAP SDK to applic
 
 The IAP Library does not work normally on the device not registered to Korean Carrier. However, if “IAP Setting App” is installed, it is available to use IAP Library for development. So you can do test related to IAP on your apps before distribution. This app is used to create a fake device information needed for using API. You can download this app in the following link.
 
+![IAP Setting App’s Icon & Main Screen](http://tstore.rbipt.com/dev3.0/img/temp/ex-github20170622.png)
 
 After installing and launching “IAP Setting App”, You can see the screen like the [Figure]. 
 To use a fake device information on the In-app Purchase,
