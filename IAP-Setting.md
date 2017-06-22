@@ -2,7 +2,7 @@
 
 The IAP Library does not work normally on the device not registered to Korean Carrier. However, if “IAP Setting App” is installed, it is available to use IAP Library for development. So you can do test related to IAP on your apps before distribution. This app is used to create a fake device information needed for using API. You can download this app in the following link.
 
-* [MDN Setting App | APK](http://dev.onestore.co.kr/devpoc/reference/attach/iap_mdn_setting.apk/TstoreDevCenter/Tools_IAP)
+* [Download : MDN Setting App | APK](http://dev.onestore.co.kr/devpoc/reference/attach/iap_mdn_setting.apk/TstoreDevCenter/Tools_IAP)
 
 After installing and launching “IAP Setting App”, You can see the screen like below.
 
