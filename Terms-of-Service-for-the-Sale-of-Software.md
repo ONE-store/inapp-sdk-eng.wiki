@@ -1,34 +1,34 @@
-# 제1조 (목적) 
+# Article 1 (Purpose)
 
-본 약관은 원스토어(주), (주)엘지유플러스, (주)케이티 (이하 “회사”라 함)가 공동으로 운영하는 ONE스토어 개발자센터 웹사이트(http://dev.onestore.co.kr이하 “웹사이트”라고 함)에 회원으로 가입하여 전자상거래 관련 서비스 및 기타 서비스(이하 “서비스”라 함)를 이용하는 자 간의 권리, 의무를 확정하고 이를 이행함으로써 상호 발전을 도모하는 것을 그 목적으로 합니다.
+These Terms of Service (the “TOS”) is provided to set forth the rights and obligations of those who subscribe as Members via the website ( http://dev.onestore.co.kr ) (hereinafter, referred to as the “Website”) operated by One store Co., Ltd.[alias], LG Uplus Corp. and KT Corp.(hereinafter, referred to as the “Company”) and use the e-commerce related service and other services (hereinafter, referred to as the “Service”) provided jointly to the Members at the Website, and to enforce such rights and obligations, with a view to promoting their mutual development.
 
-# 제2조 (약관의 효력 및 변경) 
+# Article 2 (Effect and Amendments to the TOS)
 
- 1. 본 약관은 서비스를 이용하고자 하는 모든 회원에 대하여 그 효력이 발생합니다.
- 2. 본 약관의 내용은 서비스 화면에 게시하거나 기타의 방법으로 회사가 회원에게 공지하고, 회원이 이에 동의를 함으로써 효력이 발생합니다.
- 3. 회사는 필요하다고 인정되는 경우 본 약관을 변경할 수 있으며, 회사가 약관을 변경할 경우에는 적용일자 및 변경사유를 명시하여, 본 조 제2항과 같은 방법으로 그 적용일자 7일 전부터 공지합니다. 다만, 회원에게 불리한 약관의 변경인 경우에는 그 적용일자 30일 전부터 공지하며, E-mail, SMS 등으로 회원에게 개별 통지합니다. (회원의 연락처 미기재, 변경 등으로 인하여 개별 통지가 어려운 경우에 한하여 웹페이지에 변경 약관을 공지함으로써 개별 통지한 것으로 간주합니다.)
- 4. 회사가 본 조 제3항에 따라 변경 약관을 공지 또는 통지하면서, 회원이 약관 변경 적용일 까지 거부의사를 표시하지 아니할 경우 약관의 변경에 동의한 것으로 간주한다는 내용을 공지 또는 통지하였음에도 회원이 명시적으로 변경된 약관의 효력 발생일까지 약관 변경에 대한 거부의사를 표시하지 아니하면 회원이 변경 약관에 동의한 것으로 간주합니다. 회원은 변경된 약관에 동의하지 않을 경우 서비스 이용을 중단하고 이용계약을 해지할 수 있습니다.
- 5. 본 약관에 동의하는 것은 웹사이트를 정기적으로 방문하여 약관의 변경사항을 확인하는 것에 동의함을 의미합니다. 변경된 약관에 대한 정보를 알지 못하여 발생하는 회원의 피해에 대하여 회사는 책임을 지지 않습니다.
+1. The TOS shall be effective for all Members who intend to use the Service. 
+2. The TOS shall become effective when the Member consents to the TOS either posted by the Company on the service screen, or notified to the Member.
+3. The Company may amend the TOS if it deems necessary, and in such case Members will be notified of the effective date and reason for amendment, in such manner as prescribed by Section 2 of this Article at least seven (7) days prior to such amendment taking effect. Notwithstanding the foregoing, any amendments to the TOS that prejudice the Members will be notified, or a separate notification will be sent to the Members at least thirty (30) days prior to their taking effect, by e-mail, or SMS, or otherwise. (In the event that it is difficult to give individual notice to a Member because the Company has not been informed of the contact information of the Member or a change of the same, posting the amendment to the TOS on its Website will be deemed as providing an individual notice to such Member.) 
+4. If the Member fails to expressly refuse the amendment by the effective date thereof, despite the notification or announcement made under Section 3 of this Article by the Company regarding assumed consent by the Member unless the Member’s refusal is otherwise expressed prior to the effective date, the Member will be considered to have provided consent to the amendment. The Member may cease to use the Service and terminate the Use Contract if the Member does not consent to the amended TOS.
+5. Consent to the TOS means consent to the confirmation of any amendment to the TOS through regular visits to the Website. The Company shall not be liable for any damages suffered by the Members arising from their failure to be aware of the amendment or the amended TOS.
 
-# 제3조 (약관 외 준칙) 
+# Article 3 (Rules other than TOS)
 
-본 약관에 명시되지 않은 사항에 대해서는 전기통신기본법, 전기통신사업법, 정보통신망 이용촉진 및 정보보호 등에 관한 법률(이하 “정보통신망법”이라 함), 전자상거래 등에서의 소비자보호에 관한 법률(이하 “전소법”이라 함) 등의 관계법령 및  ONE스토어 개발자센터 이용약관, Olleh 셀러오피스 약관, U+개발자센터 약관 등을 비롯한 회사가 정한 서비스의 세부이용정책 등의 규정에 의합니다.
+Any matters not stipulated in the TOS shall be governed in accordance with applicable laws and regulations – including without limitation the Framework Act on Telecommunications, the Telecommunications Business Act, the Act on the Promotion of Information and Communications Network Utilization and Information Protection, etc. (the “IC Network Act”), the Act on Consumer Protection in Electronic Commerce Transactions (the “e-Commerce Act”) – and rules prescribed by the Company, including Terms of Service for ONEstore Developer Center, Terms of Service for olleh Seller Office, Terms of Service for U+ Developer Center, etc. and its detailed guideline for the use of the Service.
 
 
-# 제4조 (용어의 정의) 
+# Article 4 (Definitions) 
 
- 1. 본 약관에서 사용하는 용어의 정의는 다음 각 호와 같습니다.
-   1) 서비스: 회원이 제공하는 디지털 콘텐츠 등 상품 또는 서비스를 본 약관에 제시된 조건에 따라 회사가 각각 운영하는 전자상거래 서비스인  olleh Market, T store, U+ store(이하 "스토어"라함) 또는 회사가 지정하는 상거래 서비스 등에서 구매자가 구매할 수 있도록 회사에 서 제공하는 통신판매 중개 서비스 및 관련 정보 제공•유통 서비스
-   2) 상품 등: 회사에서 공동으로 제공하는 양식에 맞추어 회원이 판매 또는 전송을 위하여 웹사이트 또는 스토어에 등록한 컴퓨터프로그램저작물 또는 디지털콘텐츠 등 상품 또는 그와 관련된 서비스
-   3) 회원: 웹페이지에 접속하여 본 약관에 동의하고, ID(고유번호)와 PASSWORD(비밀번호)를 발급 받아 서비스를 이용할 수 있는 개인이나 법인 고객
-   4) ID(고유번호) : 회원 식별과 회원의 서비스 이용을 위하여 회원이 선정하고 회사가 승인하는 영문자와 숫자의 조합. 
-   5) PASSWORD(비밀번호): 회원의 정보 보호를 위해 회원 자신이 설정한 문자와 숫자의 조합 
-   6) 운영자: 서비스의 전반적인 관리와 원활한 운영을 위하여 회사가 선정한 자
-   7) 게시물: 회원이 서비스를 이용함에 있어, 서비스상에 게시한 부호ㆍ문자ㆍ소리ㆍ화상ㆍ동영상 기타 정보 형태의 글, 사진 및 각종 파일과 링크 
-   8) SMS 인증: 이동전화로 SMS 난수를 발송, 고객이 해당 번호를 웹사이트에 등록하도록 함으로써 인증을 시도하는 자가 가입한 이동통신사를 확인하는 절차
-   9) 본인 인증 : 회원의 이름과 본인임을 확인할 수 있는 정보(사업자회원은 상호명과 사업자등록번호)의 일치 여부를 확인하는 절차
-   10) 서비스 이용료 : 본 서비스를 통한 회원의 상품 등을 구매한 구매자에게 관련 정보 제공•검증•유통한 서비스 이용에 대한 대가로 회사가 회원으로부터 수령하는 금원
- 2. 본 약관에서 사용하는 용어의 정의는 본 조 제1항에서 정하는 것을 제외하고는 관계 법령 및 서비스 별 안내에서 정하는 바에 의합니다.
+ 1. The capitalized terms used in this TOS shall have the following meanings respectively ascribed thereto:
+   1) "Service”: The mail order sales mediation services or related information provision/distribution services rendered by the Company so that the user can purchase the product or service such as digital contents in accordance with this TOS on olleh market, T store and U+store, the e-commerce transaction services each operated by the Company(hereinafter, “the Store”) or commercial transaction service, etc. designated by the Company.
+   2) "Product, etc": The product or any related service such as computer program works or digital contents registered by the Member on Website or the Store for sales or transmission in accordance with the form commonly provided by the Company.
+   3) "Member": A natural person or legal entity that has consented to the TOS by accessing the Website and obtaining an ID (unique number) and Password in order to gain use of the Service.
+   4) "ID (Unique Number)": A combination of letters (in the English alphabet) and numbers selected by the Member and approved by the Company for the identification of the Member and the use of the Service.
+   5) "Password": A combination of letters and numbers set up by the Member to protect the information of the Member.
+   6) "Operator": A person appointed by the Company to support the overall management and smooth operation of the Service.
+   7) "Postings": Any sign, letter, sound, image, moving image, writing or other type of information including pictures, other files, and links posted in the Service by the Members in connection with the Member’s use of the Service.
+   8) "SMS Authentication": Verifying the mobile operator that the customer trying an authentication signed up for by sending a SMS with a random set of numbers to the customer’s mobile phone, and having the customer register the said numbers on the Website.
+   9) "Identity Authentication": Confirming whether the name and information with which the identity can be certified (or a company name and business registration number for a Member that is a business-operator) of the Member coincide.
+   10) "Service Fee": The fee charged on the Member by the Company in return for the use of the Service providing, verifying and distributing related information to the Purchaser who purchased the Product, etc. through the Service.
+ 2. The capitalized terms used herein are subject to the laws and regulations and the respective Service guidelines, unless otherwise specified under Section 1 of this Article.
 
 # 제5조 (효력) 
 
