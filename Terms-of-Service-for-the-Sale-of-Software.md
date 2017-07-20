@@ -40,30 +40,33 @@ Any matters not stipulated in the TOS shall be governed in accordance with appli
 1. The Use Contract will become effective upon the Company’s approval of an application by a person that wishes to use the Service provided by the Company (hereinafter, referred to as “Applicant”). The Company will post its approval on the applicable service screen, or notify the Applicant via e-mail or by other means. 
 2. Only an individual over 14 or a business entity (i.e., business operator that is a natural person or a legal entity) may subscribe as a Member, and the Applicant shall apply for subscription in the Applicant’s real name. For this purpose, the Company may request verification of real name or certification of identity through a specialized institution. If the Applicant uses the name of another person or a stolen identity, the use of the Service may be restricted or the Applicant may be subject to punishment in accordance with applicable laws and regulations. 
 3. A. The Applicant will consent to the TOS, and fill out the following information, such as personal information, in the application form provided by the Company:
-Mandatory items for an individual Member
-Name 
-ID (unique number) and Password 
-Mobile phone number 
-SMS Authentication number 
-E-mail address 
-Payment account information 
-Other items that the Company may deem necessary (Ex: Collection of resident registration numbers by laws) 
-Mandatory items for a Member that is a business entity
-Campany Name and Representative Name
-ID (unique number) and Password 
-Mobile phone number 
-SMS Authentication number
-E-mail address
-Payment account number 
-Business registration number
-Business’s telephone number and fax number
-Other items that the Company may deem necessary
-The Company may withhold or suspend its approval of the service application in any of the following circumstances:
-If it is found in the process for verifying the validity of the real name that the Applicant has applied for the Service using the name of another person;
-If the Applicant re-applies for the Service within two (2) months of the termination of the Use Contract by the Company; 
-When the Applicant whose membership was suspended by the Company re-applies for the Use Contract after voluntarily terminating the Use Contract during such suspension period;
-If the Company lacks sufficient equipment/facilities to provide the Service or if there is a technical difficulty; or
-If it is discovered that the application for use breaches the TOS or is illegal or undue, or if the Company, at its reasonable discretion, considers such withholding or suspension of approval to be necessary.
+
+1. Mandatory items for an individual Member
+* Name 
+* ID (unique number) and Password 
+*Mobile phone number 
+* SMS Authentication number 
+* E-mail address 
+* Payment account information 
+* Other items that the Company may deem necessary (Ex: Collection of resident registration numbers by laws) 
+
+2. Mandatory items for a Member that is a business entity
+* Campany Name and Representative Name
+* ID (unique number) and Password 
+* Mobile phone number 
+* SMS Authentication number
+* E-mail address
+* Payment account number 
+* Business registration number
+* Business’s telephone number and fax number
+* Other items that the Company may deem necessary
+
+3. The Company may withhold or suspend its approval of the service application in any of the following circumstances:
+* If it is found in the process for verifying the validity of the real name that the Applicant has applied for the Service using the name of another person;
+* If the Applicant re-applies for the Service within two (2) months of the termination of the Use Contract by the Company; 
+* When the Applicant whose membership was suspended by the Company re-applies for the Use Contract after voluntarily terminating the Use Contract during such suspension period;
+* If the Company lacks sufficient equipment/facilities to provide the Service or if there is a technical difficulty; or
+* If it is discovered that the application for use breaches the TOS or is illegal or undue, or if the Company, at its reasonable discretion, considers such withholding or suspension of approval to be necessary.
 
 4. In the event that the Company withholds or suspends its approval of the application for subscription in accordance with the previous Section, the Company will notify the Applicant of such fact.
 5. The Use Contract shall become effective upon the Company’s declaration of completion of subscription in the process of subscription to membership.
@@ -110,12 +113,13 @@ The Company shall be responsible only for system operation and management for ef
 # Article 11 (Nonconforming Product for sale)
 
 1. Nonconforming Product for sale that fall under any of the following categories shall not be sold, and the Member who registers such nonconforming Product for sale shall take all related responsibilities:
-Products with false or exaggerated advertisement; 
-Products that infringe a third party’s rights, such as intellectual property rights, trademark, etc; 
-Obscene or pornographic materials that are prohibited from being distributed under applicable laws and regulations, including the Criminal Law and the IC Network Act; 
-Unauthorized or illegally reproduced videos, records, games, etc; 
-Products classified as nonconforming Products for sale in accordance with a separate ‘ONEstore review guideline’; or 
-Products violating any other applicable laws and regulations. 
+
+1. Products with false or exaggerated advertisement; 
+2. Products that infringe a third party’s rights, such as intellectual property rights, trademark, etc; 
+3. Obscene or pornographic materials that are prohibited from being distributed under applicable laws and regulations, including the Criminal Law and the IC Network Act; 
+4. Unauthorized or illegally reproduced videos, records, games, etc; 
+5. Products classified as nonconforming Products for sale in accordance with a separate ‘ONEstore review guideline’; or 
+6. Products violating any other applicable laws and regulations. 
 
 2. In the event that any nonconforming Product for sale is found, the Company may delete information on the applicable Product or suspend their sale, and furthermore, may cancel any completed transaction if the applicable Product have been already sold. In such case, any Commission paid by the Member for the cancelled transaction shall not be refunded.
 3. The Company may suspend the membership of the Member who has registered nonconforming Product for sale, or withdraw such Member from the Service. The Company may claim against the Member for any and all damages arising out of or in connection with nonconforming Product for sale.
