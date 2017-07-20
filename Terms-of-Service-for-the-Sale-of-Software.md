@@ -217,6 +217,5 @@ The Member shall not transfer, assign or provide as a security his/her/its right
 The parties hereto acknowledge that this TOS is originally written in the Korean language and this is an English translation of such Korean TOS, provided for your convenience only. If any discrepancy exists between the Korean and English versions, the Korean version will control.
 
 
-[Supplementary Provision]
-
+**[Supplementary Provision]**
 (Date of Enforcement) These TOS shall be effective as of june 01, 2011.
