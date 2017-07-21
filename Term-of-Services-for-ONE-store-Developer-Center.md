@@ -30,91 +30,92 @@ These Terms of Service (the “TOS”) are provided to set forth the terms and c
 * “Withdrawal”: Termination of the Use Contract by the Company or the Member subsequent to subscription to membership for the Service.
 * “Postings”: Any sign, letter, sound, image, moving image, writing or other type of information, including pictures or other files and links, posted in this Service in connection with the Member’s use of the Service.
 
-2.The terms used herein shall follow applicable laws and regulations and the guidelines for each Service, unless otherwise specified under Section 1 of this Article.
+2. The terms used herein shall follow applicable laws and regulations and the guidelines for each Service, unless otherwise specified under Section 1 of this Article.
 
-## 제5조 서비스 회원 가입 
+## Article 5 (Coming into force of Service Membership)
 
- 1. 서비스 이용 계약은 회사가 본 약관 제2조 제1항의 방법에 의하여 회원이 되고자 하는 자에게 본 약관을 고지하고 회원이 되고자 하는자의 회원 가입 신청에 대하여 회사가 이를 승낙한 경우 성립하며, 이 경우 회사는 회원 ID와 기타 회사가 필요하다고 인정하는 내용을 회원에게 통지합니다. 
- 2. 회사는 다음 각 호에 해당하는 회원 가입 신청에 대하여는 이를 승낙하지 아니 합니다.
-   * 다른 사람의 명의를 사용하여 신청하였을 때
-   * 본인의 실명으로 신청하지 않았을 때
-   * 회원 가입 신청 시 회원 정보를 허위로 기재하였을 때
-   * 사회의 안녕과 질서 혹은 미풍양속을 저해할 목적으로 신청하였을 때
-   * 기타 회사가 정한 이용신청요건이 미비 되었을 때
+1. A Service Use Contract will become effective once the Company makes an announcement or notification under Section 1 of Article 2 to the person that wishes to become a Member and approves such person’s application for membership of the Member. In the event, the Company will notify the Member of his/her Member ID and other details, as it deems necessary. 
+2. The Company may refuse to approve the application in any of the following cases:
+* Application for membership is made using the name of another person;
+* Application for membership is made using a false name;
+* Application for membership includes a false statement in the Member’s information;
+* Application for membership disrupts social stability, order or social norms; or 
+* Application for membership fails to meet the requirements stipulated by the Company.
 
-## 제6조 서비스 이용 및 제한 
+## Article 6 (Use and Restriction of Service)
 
- 1. 회사가 제공하는 서비스는 회원의 자격에 따라 차등 제공 받을 수 있습니다. 
- 2. 서비스 이용은 회사의 업무상 또는 기술상 특별한 지장이 없는 한 연중무휴, 1일 24시간을 원칙으로 합니다. 
- 3. 전 항의 서비스 이용시간은 시스템 정기점검 등 회사가 필요에 의하여 정한 날 또는 시간의 경우 회원에게 사전 통지한 후, 제한할 수 있습니다. 
- 4. 회사는 본 서비스를 변경하여 제공할 수 있습니다. 이 경우 회사는 변경될 서비스의 내용 및 제공일자를 제10조에서 정한 방법으로 회원에게 공지 또는 통지합니다.  
- 5. 회사는 다음 각 호에 해당하는 경우 서비스의 전부 또는 일부를 제한하거나 중단할 수 있습니다.
-   * 서비스용 설비의 보수 등 공사로 인한 부득이한 경우
-   * 전기통신사업법에 규정된 기간통신사업자가 전기통신서비스를 중지했을 경우
-   * 회원이 회사의 영업활동을 방해하는 경우
-   * 정전, 제반 설비의 장애 또는 이용량의 폭주 등으로 정상적인 서비스 이용에 지장이 있는 경우
-   * 서비스 제공업자와의 계약 종료 등과 같은 회사의 제반 사정으로 서비스를 유지할 수 없는 경우
-   * 기타 천재지변, 국가비상사태 등 불가항력적 사유가 있는 경우
- 6. 제5항에 의한 서비스 중단의 경우에는 회사가 제10조에서 정한 방법으로 회원에게 사전 통지합니다. 다만, 회사가 통제할 수 없는 사유로 인한 서비스의 중단(운영자의 고의 과실, 과실이 없는 디스크 장애, 시스템 다운 등)으로 인하여 사전 통지가 불가능한 경우에는 사후에 지체 없이 통지합니다.
- 7. 회사는 본 서비스의 변경, 중단으로 발생하는 문제에 대해서 회사에 고의, 과실이 없는 한 어떠한 책임도 지지 않습니다
+1. The Service provided by the Company may be differentiated depending on the qualification of the Member.
+2. Unless there is any particular operational or technical encumbrance, the Service is available for 24 hours a day, 7 days a week. 
+3. In the event that the Company needs to perform regular inspection of system or other actions on a specific date or at a specific time, the aforementioned available time for the Service may be restricted, with prior notice given to the Member. 
+4. The Company may change the Service. In such case, the Company will notify the Member of the details and available date of the changed Service in the manner set forth in Article 10.  
+5. The Company may restrict or suspend the Service, in whole or in part, in any of the following circumstances:
+* When it is inevitable due to construction, such as repair of equipment/facilities for Service; or
+* When any common carrier provided in the Telecommunications Business Act ceases to provide communications service
+* When the Member interrupts the business activities of the Company;
+* When normal use of the Service is interrupted due to power failure, breakdown of equipment/facilities, congestion of usage, etc.;
+* When it is impossible to maintain the Service due to various conditions of the Company, such as expiration of the contract with a service provider; or
+* In case of force majeure events, including Acts of God, national emergency.
+6. In the event that the Company suspends the Service under Section 5 of this Article, the Company shall notify the Member of such event in the manner set forth in Article 10; however if for any reason the requirement to provide prior notice cannot be fulfilled due to suspension of the Service caused by reasons beyond the control of the Company (including disc malfunction, system down, etc., not attributable to the Operator’s willful misconduct or negligence), the Company will notify without delay after the situation has been fixed.
+7. The Company shall not be liable for any matters that occur due to change or suspension of the Service without the Company’s willful misconduct or negligence.
 
-## 제7조 회원 정보의 변경 
+## Article 7 (Change of Member Information)
 
-회원은 회원 가입 신청 시 기재한 정보가 변경되었을 경우에는, 즉시 온라인으로 수정을 하여야 하며 이용 신청 시 기재한 사항 중 변경 사항을 수정하지 않아 발생되는 손해에 대한 책임은 회원에게 있습니다. 
+When there is any change in the information inputted when applying for membership, the Member shall immediately update such information online, and shall be liable for any pecuniary loss and issues arising out of or in connection with a failure to update the items inputted when applying for membership. 
 
 
-# 제3장 의무 
+# Chapter 3. Obligations
 
-## 제8조 회사의 의무 
+## Article 8 (Obligations of Company)
 
- 1. 회사는 특별한 사정이 없는 한 회원이 신청한 서비스 제공 개시일에 서비스를 이용할 수 있도록 합니다. 
- 2. 회사는 본 약관에서 정한 바에 따라 계속적, 안정적으로 서비스를 제공할 의무가 있습니다. 
- 3. 회사는 회원으로부터 제기되는 의견에 대해서는 적절한 절차를 거처 처리하며, 일정 기간 내에 처리가 불가한 경우 회원에게 그 사유와 처리 일정을 알려주어야 합니다. 
- 4. 회사는 회원의 정보에 대하여 철저한 보안을 유지하며, 양질의 서비스를 운영하거나 개선하기 위한 목적으로만 사용하고, 관계법령에 근거가 있는 경우 를 제외하고는 다른 목적으로 회원의 사전 동의 없이 타 기관 및 개인에게 양도하지 않습니다.
+1. Absent special circumstances, the Company shall make the service available on the date specified by the Member for commencement of service. 
+2. The Company shall have an obligation to continuously provide the service in accordance with the TOS. 
+3. The Company shall handle Member’s complaints/opinion in accordance with appropriate procedures; provided, however, that if it cannot do so within a certain period of time, the Company shall notify the Member of the reason and an expected schedule of handling such complaints/opinion. 
+4. The Company shall thoroughly maintain the security of Member information, and shall use such information only for the purposes of operating and improving a high-quality service. In addition, the Company shall neither assign nor provide such information to other individuals or entities without the Member’s prior consent for any other purposes, except where there is a basis for doing so in the applicable laws. 
 
-## 제9조 회원의 의무 
+## Article 9 (Obligations of Member) 
 
- 1. 회원은 관계법령, 본 약관의 규정, 이용안내 및 주의사항 등 회사가 통지하는 사항을 준수하여야 하며, 기타 회사의 업무에 방해되는 행위를 하여서는 안됩니다.
- 2. 회원은 웹사이트를 이용하여 얻은 정보를 회사의 사전 승낙 없이 복사, 복제, 변경, 번역, 출판, 방송 기타의 방법으로 사용하거나 이를 타인에게 제공할 수 없습니다. 
- 3. 회원은 가입 신청서의 기재내용 중 변경된 내용이 있는 경우 웹사이트를 통하여 그 내용을 회사에 통지하여야 합니다. 
- 4. 회원은 웹사이트 이용과 관련하여 다음 각 호의 행위를 하여서는 안되며, 다음 각 호의 행위를 하는 경우 회사는 해당 회원에 대하여 서비스 이용을 중지하거나 이용계약을 해지할 수 있습니다.
-   * 다른 회원의 아이디(ID)를 부정 사용하는 행위
-   * 범죄행위를 목적으로 하거나 기타 범죄행위와 관련된 행위 
-   * 타인의 지적재산권 등의 권리를 침해하는 행위
-   * 해킹행위 또는 컴퓨터바이러스의 유포행위
-   * 웹사이트의 안전적인 운영에 지장을 주거나 줄 우려가 있는 일체의 행위
-   * 기타 관계법령에 위배되는 행위 
-   * 게시판 등 커뮤니티를 통한 회사가 허용하지 않은 상업적 광고홍보 또는 상거래 행위
-   * 회원은 자신이 등록 또는 판매하는 상품 또는 서비스(이하 “상품 등”이라 함)가 본래 목적을 벗어나 이용되거나 불법행위에 악용될 수 있음을 고려하여 회사가 제공하는 검증가이드라인을 반드시 준수합니다.
+1. The Member shall comply with applicable laws and regulations, any items announced/notified by the Company, including the provisions of the TOS, the guidebook and the instructions, and shall not commit any act that may interrupt the business of the Company.
+2. The Member shall neither copy, reproduce, modify, translate, publish, use, broadcast nor otherwise provide to others any information obtained during the use of the Website without the prior approval of the Company. 
+3. The Member shall through the Website notify the Company of any change in the information provided via the application form. 
+4. The Member shall not conduct any of the following acts with respect to the use of the Website, and acknowledges that the Company may suspend the Member’s use of the Service or terminate the Use Contract:
+* Illegal use of another Member’s ID; 
+* Act purported to commit or connected with criminal activities; 
+* Infringement of another’s rights such as intellectual property right;
+* Hacking or distribution of computer virus; 
+* Any behavior that has interrupted or may interrupt the stable operations of the Website; 
+* Any other acts that violate applicable laws and regulations; or 
+* Commercial advertisement or trading in the community such as bulletin board, which are not permitted by the Company.
+* The Member shall comply with review guidelines supplied by the Company, considering the possibility of the product or service that have been registered or sold by the Member
+(hereinafter, referred to as the “Product, etc.”) being utilized for purpose other than the originally intended purpose or being misused for illegal activities. 
 
-## 제10조 (회원에 대한 통지) 
+## Article 10 (Notification to the Member)
 
- 1. 회원에 대한 통지를 하는 경우 회사는 회원이 등록한 E-mail 주소 또는 SMS 등으로 할 수 있습니다.
- 2. 회사는 회원의 연락처 미기재, 변경 등으로 인하여 개별 통지가 어렵거나 불특정 다수 회원에 대한 통지를 하는 경우 웹사이트의 게시판 등에 게시함으로써 개별 통지에 갈음할 수 있습니다. 
+1. The Company may give notice to the Member via an e-mail address, SMS or otherwise registered by the Member.
+2. If it is difficult to give an individual notice because the Company has not been informed the contact information of a Member, or a change of the same, or notification to many and unspecified Members is required, the Company’s posting of a notice on the bulletin board of the Website may be deemed as a separate notice to each of them.
 
-# 제4장 서비스 탈퇴 및 서비스 이용 제한 
+# Chapter 4. Withdrawal of Service and Restriction on the Service Use
 
-## 제11조 서비스 탈퇴 및 이용 제한 
+## Article 11 (Termination of Service and Restriction on Use)
 
- 1. 회원은 다음 각 호에서 정한 바에 따라 이용계약을 해지할 수 있습니다.
-   * 회원은 언제든지 온라인을 통해 서비스 탈퇴 신청을 하는 방법으로 이용계약을 해지할 수 있습니다 . 회원이 서비스를 이용하여 회사가 운영하는 전자상거래 서비스인 olleh market, T store, U+ store(이하 "스토어"라함) 에 회원이 통신판매업자로서 스토어에 상품 또는 서비스(이하 "상품 등"이라 함)를 등록하여 판매한 상품 등은 이용계약의 해지 이후에는 더 이상 스토어에서 등록, 판매되지 않음을 원칙으로 합니다.
-   * 전 항의 규정에도 불구하고, 이용계약 해지 이후에도 기존에 회원이 서비스를 통해 등록하여 스토어에서 판매한 상품 등을 구매한 구매자에 대한 상품 등의 제공은 중단되지 않으며, 회원의 해당 상품 등에 대한 제공 또는 지원 의무는 변동되지 않습니다. 이러한 중단되지 않는 상품 등 제공 또는 지원의 범위에는 해당 상품 등이 구매 후 재다운로드, 재설치 등을 허용하는 경우 재다운로드, 재설치 등이 가능하도록 운영하는 것을 포함합니다. 
-   * 회원은 이용계약을 해지하려는 경우 회원이 스토어에 등록, 판매한 해당 상품 등에 관하여 해지의사를 통지하기 전에 현재 진행 중인 모든 상품 등의 거래를 완료하거나 철회 또는 취소하여야 합니다. 또한 거래의 철회 또는 취소로 인한 불이익은 회원 본인이 부담하여야 합니다.
-   * 서비스 탈퇴로 인해 발생한 불이익 및 이용계약 종료 이전에 발생한 거래에 대한 책임은 회원 본인이 져야 하며, 이용계약이 종료되면 회사는 회원에게 부가적으로 제공한 각종 혜택을 회수할 수 있습니다.
-   * 회원이 임의 해지, 재가입 등을 반복적으로 행함으로써 회사가 제공하는 할인쿠폰, 이벤트 혜택 등의 경제상의 이익을 불•편법으로 수취하거나 이 과정에서 타인의 명의를 도용하는 등의 불•편법 행위를 차단하기 위하여 회사는 회원의 서비스 탈퇴 후 3개월 동안 해당 회원의 ID, 성명, 탈퇴일자, 탈퇴사유 등 개인정보를 보관합니다. 
-   * 회사는 회원과의 이용계약이 종료된 이후에도 국세기본법, 전자상거래 등에서의 소비자보호에 관한 법률(이하 "전소법"이라 함) 등 관계 법령에서 정한 기간까지 회원 및 상품과 관련된 정보를 보관합니다. 
- 2. 회사는 회원이 다음 각 호에 해당하는 행위를 하였을 경우, 7일의 말미를 두어 행위의 중단을 요구하고, 그 기간 내에 중단하지 않을 경우 E-mail, 전화, 기타 방법에 의한 통지로 이용계약을 해지하거나 또는 기간을 정하여 서비스 이용을 중지할 수 있습니다. 다만, 다음 사항에 해당하는 행위로서 회원이 연락이 두절되거나 긴급을 요하는 경우에는 우선 이용계약을 해지하거나 서비스 이용을 제한하고 사후에 통지할 수 있습니다.
-   * 회사의 명예를 훼손하거나 영업을 방해한 경우
-   * 공공 질서 또는 미풍 양속에 반하는 경우
-   * 범죄적 행위에 관련되는 경우
-   * 국익 또는 사회적 공익을 저해할 목적으로 서비스 이용을 계획 또는 실행할 경우
-   * 타인의 ID 및 비밀번호를 도용한 경우
-   * 타인의 명예를 손상시키거나 불이익을 주는 경우
-   * 서비스에 위해를 가하는 등 건전한 이용을 저해하는 경우
-   * 회사, 다른 회원 또는 제 3자의 지적재산권을 침해하는 경우
-   * 회사의 서비스 정보를 이용하여 얻은 정보를 회사의 사전 승낙 없이 복제 또는 유통시키거나 상업적으로 이용하는 경우
-   * 기타 관련 법령이나 약관, 회사가 정한 이용조건에 위배되는 경우
-3. 이용계약의 해지 또는 서비스 이용의 제한은 회사의 손해배상청구에 영향을 주지 아니합니다.
+1. The Member may terminate the Use Contract in accordance with the following:
+* The Member may terminate the Use Contract at any time  by applying for the withdrawal from the Service online. As a general rule, the product or service (hereinafter, the “Product, etc.”) that have been registered and sold using the Service by the Member, as a mail order business provider on olleh market, T store and U+store, e-commerce services operated by the Company  (hereinafter “the Store”), are no longer registered and sold at the Store after the termination of the Use Contract.
+* Notwithstanding the previous case, even if the Member’s Use Contract is terminated, the provision of the Product, etc. that the Member previously registered and sold on the Store through the Service to the purchasers who purchased the Product, etc. shall not be stopped.  The Member’s obligations to provide and support the applicable Product, etc. shall not be changed. Such provision and support includes re-downloading, re-installing of the applicable Product, etc. 
+* In the event that the Member intends to terminate its Use Contract, the Member shall complete, revoke, or cancel all pending transactions of the Product, etc. prior to the notice of such termination. Any disadvantage due to the revocation or cancellation of the transaction shall be borne by the Member concerned.
+* The Member shall be liable for any disadvantages arising out of, or in connection with, the withdrawal from the Service. The Company may opt to collect the various benefits additionally provided to the Member;
+* For the purpose of preventing unlawful acts or act through an expedient such as the illegal receipt or receipt through an expedient, of economic benefits including discount coupons, event benefits and so on provided by the Company, through repeated voluntary withdrawal/termination and re-application, or any illegal acts in relation thereto such as the illegal use of another’s name, the Company may keep the personal information, such as ID, name, date of and reason for withdrawal/termination, etc., for three (3) months from the withdrawal/termination date of the Service. 
+* The Company keeps the information related to the Member and its products until the period determined by the related laws in 'Framework Act on National Taxes' and 'Enforcement Decree of the Act on the Consumer Protection in Electronic Commerce, etc.' even after its Use Contract is terminated.
+2. In the event that the Member commits any of cases in the  Section below, the Company is possible to terminate the Use Contract or suspend the Member’s use of the Service for a specific term; if the Member doesn't mend matters after the Company shall notify the Member of the reason and details through e-mail, or SMS, or otherwise in advance. If the Member is out of contact or there is an urgent situation due to any of the following, the Company may notify the Member after the termination of the Use Contract or suspension of the Service.
+* Defamation and obstruction of business;
+* Violation of public order or social norms;
+* Involvement in criminal activities; 
+* Using the Service for the purpose of hindering the national or the public interest, or planning the same; 
+*Theft of the ID and Password of another; 
+* Slandering others or prejudicing others; 
+* Interrupting the sound use of the Service, such as doing harm to the Service; 
+* Infringing the intellectual property right of the Company, another Member or a third party; 
+* Reproduction/distribution or commercial use of information obtained from the Service information of the Company without the prior approval of the Company; or
+* Any violation of applicable laws and regulations and the terms and condition of use provided by the Company. 
+3. Terminating the Use Contract or suspending the Member’s use of the Service have no effect on  its claim for damages from the Company.
 
 ## 제12조 회원의 게시물 관리 
 
