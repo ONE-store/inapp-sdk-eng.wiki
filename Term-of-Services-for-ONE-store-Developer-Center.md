@@ -1,37 +1,36 @@
-# 제1장 총칙 
+# Chapter 1 General Provisions
 
-## 제1조 목적 
+## Article 1 (Purpose) 
 
- 
+These Terms of Service (the “TOS”) are provided to set forth the terms and conditions, procedures and other necessary matters governing the Member’s use of the service jointly provided by One store Co., Ltd.[alias], LG Uplus Corp. and KT corp. (hereinafter, referred to as the “Company”) supports the download of the SDK (Software Development Kit) and other development of the mobile application (hereinafter, referred to as the “Service”) and the site related to the Service ( http://dev.onestore.co.kr , hereinafter, referred to as the “Website”). 
 
-이 약관은 원스토어(주), (주)엘지유플러스, (주)케이티 (이하 "회사"라 한다)가 공동으로 제공하는 ONE스토어 개발자센터[SDK(Software Development kit) 다운로드 및 기타 모바일 어플리케이션 개발 지원 서비스(이하 "서비스"라 함)를 제공하는 웹사이트(http://dev.onestore.co.kr, 이하 "웹사이트"라 함)]를 회원이 이용하기 위한 조건 및 절차에 관한 사항과 기타 필요한 사항을 규정함을 목적으로 합니다. 
+## Article 2 (Effect and Change)
 
-## 제2조 효력과 변경 
+1.  The TOS shall become effective when the Company posts the TOS on the Website, other web page related to the Service or otherwise notifies the Member of the TOS.
+2. The Company may amend the TOS when it deems it is necessary for commercial reasons or in the case of other change of conditions, and in such case Members will be notified of such amendments to the TOS in such manner as prescribed by Section 1 of this Article at least seven (7) days prior to such amendment taking effect. Notwithstanding the foregoing, any amendments to the TOS that prejudice the Members will be notified or a separate notification will be sent to the Members at least thirty (30) days prior to their taking effect by e-mail, or SMS, or otherwise. 
+3. If the Member fails to expressly refuse the amendment by the effective date thereof, despite the notification or announcement made under Section 2 of this Article by the Company regarding assumed consent by the Member unless the Member’s refusal is otherwise expressed prior to the effective date, the Member will be considered to have provided consent to the amendment. The Member may cease to use the Service and terminate the Use Contract if the Member does not consent to the amended TOS. 
+4. Unless otherwise expressly specified, any new service shall be provided in accordance with the TOS. 
 
- 1. 본 약관은 회원에게  웹사이트, 기타  서비스 관련 웹페이지 등을 통해 공지하거나 기타의 방법으로 회원에게 공지함으로써 효력을 발생합니다.
- 2. 회사는 영업상 필요 또는 기타 사정 변경이 있을 때 약관을 변경할 수 있으며, 그 내용을 본 조 제1항과 같은 방법으로 그 적용일자 7일 전부터 공지합니다. 다만, 회원에게 불리한 약관의 변경인 경우에는 그 적용일자 30일 전부터 공지하며, 관련 내용을 E-mail 또는 SMS 등으로 회원에게 개별 통지합니다. (다만, 회원의 연락처 미기재, 변경 등으로 개별통지가 어려울 때에는 홈페이지에 변경 약관을 공지함으로써 개별적으로 통지한 것으로 간주합니다.)
- 3. 회사가 본 조 제2항에 따라 변경 약관을 공지 또는 통지하면서, 회원이 약관 변경 적용일 까지 거부의사를 표시하지 아니하는 경우 약관의 변경에 동의한 것으로 간주한다는 내용을 공지 또는 통지하였음에도 회원이 명시적으로 변경된 약관의 효력 발생일까지 약관 변경에 대한  거부의 의사표시를 하지 않는 경우 회원은 변경된 약관에 동의한 것으로 간주됩니다. 회원은 변경된 약관에 동의하지 않을 경우 본 서비스 이용을 중단하고 이용계약을 해지할 수 있습니다. 
- 4. 새로운 서비스가 개설될 경우 별도의 명시된 설명이 없는 한, 본 약관에 따라 제공합니다. 
+## Article 3 (Rules other than TOS) 
 
-## 제3조 약관 외 준칙 
+ 1.  Any matters not stipulated in the TOS shall be governed by applicable laws and regulations – including without limitation the Framework Act on Telecommunications, the Telecommunications Business Act, the Act on the Promotion of Information and Communications Network Utilization and Information Protection, etc., the Act on Consumer Protection in Electronic Commerce Transactions – and rules prescribed by the Company, including Terms of Service for the Sale of Software, Terms of Service for olleh Seller Office, Terms of Service for U+ Developer Center and its detailed guideline for the use of the Service. 
+2. The Company may provide the details applicable to the specific service (hereinafter, referred to as “Individual Terms of Service”) and notify the Members of the same in the manner specified in Section 1 of Article 2, if necessary. 
+3. The Company may provide the detailed use guideline related to the use of this Service and notify the Members of the same in the manner specified in Section 1 of Article 2, if necessary. 
+4. Any announcement or notification made by the Company with respect to the TOS via public notice, bulletin board on its Website or otherwise regarding the change of its policy, the enactment or revision of applicable laws and regulations, notification or guideline by a public institution, shall be integrated into and constitute an integral part of the Use Contract.
 
- 1. 본 약관에 명시되지 않은 사항은  전기통신기본법, 전기통신사업법, 정보통신망 이용촉진 및 정보보호 등에 관한 법률, 전자상거래 등에서의 소비자보호에 관한 법률 등 관계 법령, 소프트웨어 판매 약관 및 olleh 셀러오피스, U+개발자 센터의 약관을 비롯한  회사가 정한  서비스 관련 세부 이용 지침 등에 규정되어 있을 경우에는 그 규정에 따릅니다. 
- 2. 회사는 필요한 경우 특정 서비스에 관하여 적용될 사항(이하 “개별약관”이라 함)을 정하여 이를 제2조 제2항의 방법에 의하여 공지할 수 있습니다. 
- 3. 회사는 필요한 경우  서비스 이용과 관련된 세부이용지침을 정하여 이를 제2조 제2항의 방법에 의하여 공지할 수 있습니다. 
- 4. 본 약관과 관련하여 회사의 정책변경, 법령의 제•개정 또는 공공기관의 고시나 지침 등에 의하여 회사가 웹사이트의 공지사항 게시판 등을 통해 공지하는 내용도 이용계약의 일부를 구성합니다.
+# Chapter 2. Membership and Use of Service
 
-# 제2장 회원 가입과 서비스 이용 
+## Article 4 (Definition)
 
-## 제4조 정의 
+1. The capitalized terms used in the TOS shall have the following meanings respectively ascribed there to.
+* “Member”: A person or entity that has entered into the Use Contract for Service with the Company.
+* “ID”: A combination of letters and numbers selected by the Member and approved by the Company for the identification of the Member and the use of this service.
+* “Password”: A combination of letters and numbers set up by the Member to protect the confidential information of the Member for the identification of the Member and the use of this service.
+* “Operator”: A person appointed by the Company to support the overall management and smooth operation of this Service.
+* “Withdrawal”: Termination of the Use Contract by the Company or the Member subsequent to subscription to membership for the Service.
+* “Postings”: Any sign, letter, sound, image, moving image, writing or other type of information, including pictures or other files and links, posted in this Service in connection with the Member’s use of the Service.
 
- 1. 본 약관에서 사용하는 용어의 정의는 다음과 같습니다.
-   * 회원 : 회사와 본 서비스 이용계약을 체결한 자 
-   * 아이디(ID) : 회원 식별과 회원의 본 서비스 이용을 위하여 회원이 선정하고 회사가 승인하는 문자와 숫자의 조합 
-   * 비밀번호 : 회원의 비밀 보호를 위해 회원 자신이 설정한 문자와 숫자의 조합 
-   * 운영자 : 본 서비스의 전반적인 관리와 원활한 운영을 위하여 회사에서 선정한 사람 
-   * 탈퇴 : 회사 또는 회원이 본 서비스 가입 후 이용 계약을 해약하는 것
-   * 게시물: 회원이 본 서비스를 이용함에 있어, 본 서비스상에 게시한 부호ㆍ문자ㆍ소리ㆍ화상ㆍ동영상 기타 정보 형태의 글, 사진 및 각종 파일과 링크
- 2. 본 약관에서 사용하는 용어의 정의는 본 조 제1항에서 정하는 것을 제외하고는 관계 법령 및 서비스 별 안내에서 정하는 바에 의합니다.
+2.The terms used herein shall follow applicable laws and regulations and the guidelines for each Service, unless otherwise specified under Section 1 of this Article.
 
 ## 제5조 서비스 회원 가입 
 
