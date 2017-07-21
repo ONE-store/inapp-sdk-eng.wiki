@@ -142,8 +142,8 @@ When there is any change in the information inputted when applying for membershi
 1. The Company shall not be liable for any failure to provide this Service due to an act of God or any force majeure event. 
 2. The Company shall not liable for any interruption of the use of this Service due to a reason attributable to the Member. 
 3. The Company has no liability to any damages arising from the member's negligence in keeping his or her ID and password confidential.
-4. In no event shall the Company be held liable to the Member for any loss of expected profit from the use of the Service. 5. In addition, the Company shall not guarantee or be liable for the accuracy of material provided by the Company through its Service and not liable for any damages related therefrom.
-The Company shall not be liable for the reliability or accuracy of any information, material or facts provided by the Company.
+4. In no event shall the Company be held liable to the Member for any loss of expected profit from the use of the Service. In addition, the Company shall not guarantee or be liable for the accuracy of material provided by the Company through its Service and not liable for any damages related therefrom.
+5. The Company shall not be liable for the reliability or accuracy of any information, material or facts provided by the Company.
 
 ## Article 15 (Jurisdiction) 
 
