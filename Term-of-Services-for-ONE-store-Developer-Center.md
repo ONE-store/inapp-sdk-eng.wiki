@@ -117,37 +117,43 @@ When there is any change in the information inputted when applying for membershi
 * Any violation of applicable laws and regulations and the terms and condition of use provided by the Company. 
 3. Terminating the Use Contract or suspending the Member’s use of the Service have no effect on  its claim for damages from the Company.
 
-## 제12조 회원의 게시물 관리 
+## Article 12 (Management of Postings by the Member)
 
- 1. 게시물에 대한 저작권을 포함한 모든 권리 및 책임은 이를 게시한 회원에게 있으며 회사는 서비스 활성화를 위하여 회원의 게시물을  서비스 이용 목적 범위 내에서 게시, 기타 활용할 수 있는 권리를 가집니다. 
- 2. 회사는 회원이 게시한 자료, 사실 기타 모든 정보의 신뢰도, 정확성에 대하여 책임을 지지 않으며 회원이 서비스와 관련하여 웹사이트, 스토어 등에 게시한 게시물이 타인의 저작권 등 지적재산권 기타 권리를 침해하더라도 이에 대한 민, 형사상의 책임을 부담하지 않습니다. 만일, 회원이 타인의 저작권 등 지적재산권을 침해하였음으로 이유로 회사가 타인으로부터 민, 형사상의 청구 등 이의제기를 받은 경우 회원은 회사의 면책시켜야 하며, 회사가 면책되지 못한 경우 회원은 그로 인해 회사에 발생한 손해를 부담하여야 합니다.
- 3. 회사는 회원이 게시하거나 등록한 게시물이 다음 사항에 해당된다고 판단되는 경우에 사전 통지 없이 삭제할 수 있으며, 회사는 이로 인한 손해에 대해 책임을 지지 않습니다.
-   * 회사, 다른 회원 또는 제 3자를 비방하거나 중상 모략하여 명예 또는 신용을 손상시키는 내용인 경우
-   * 공공 질서 또는 미풍 양속에 위반되는 내용인 경우
-   * 범죄적 행위에 부합된다고 인정되는 내용인 경우
-   * 회사 또는 제 3자의 저작권 등 기타의 권리를 침해하는 내용인 경우
-   * 서비스의 안정적 운영에 방해 될 정도로 많은 양의 정보를 등록하거나 회사가 허용하지 않은 광고성 정보를 게시하는 경우
-   * 기타 관계 법령이나 회사에서 정한 규정에 위배되는 내용인 경우
-   * 회원이 이용계약을 해지하고 서비스를 탈퇴하거나 본 약관에서 규정한 사유로 이용계약이 해지된 경우 
- 4. 회원이 서비스를 이용하여 얻은 회사 또는 제3자의 정보를 가공, 판매하는 행위 등 서비스와 관련된 웹페이지, 스토어 등에 게재된 자료를 영리목적으로 이용하거나 제3자에게 이용하게 할 수 없으며, 게시물에 대한 저작권 등 지적재산권 등의 침해는 관계 법령의 적용을 받습니다.
+1. The Member shall hold all rights and liabilities, including copyright to the Postings, and the Company has the right to display or use otherwise the Postings posted by the Member for the purpose of actively providing the Service.  
+2. The Company shall not be liable for the reliability and accuracy of information, materials and facts posted by the Member. The Company shall have no civil or criminal liability for any infringement of intellectual property right caused by such Postings on the Website, the Store, etc., posted by the Member with respect to the Service. In the event that any claim is brought against the Company for damage for a Member’s infringement of intellectual property right, such as copyright, the Member shall endeavor to defend and hold harmless the Company, and shall otherwise indemnify the Company for any and all damages.
+3. In the event that the Company deems that any Posting posted or registered by the Member falls under any of the following, the Company is not liable for damage resulting from them and may delete such Posting without prior notice:
+* Any Posting that slanders or defames the Company, another Member or any third party through slandering; 
+* Any Posting that distributes contents violating public order or social norms;
+* Any Posting that involves criminal activities;
+* Any Posting that infringes any copyright or the other rights of the Company or a third party;
+* Any Posting that registers a huge amount of information that may interrupt the stable operation of the Service or posts advertising information that is not permitted by the Company; or
+* Any Posting that violates any applicable laws and regulations of Republic of Korea or the Company’s policy.
+* If the Member withdraws from the Service after it terminates the Use Contract or the Use Contract is terminated due to any terms in this TOS.  
+4. The Member shall not use any materials posted in the Website, the Store, etc. for commercial purposes, such as processing or sale of information obtained from the use of this Service, nor shall the Member cause any third party to use such materials. Any infringement of the intellectual property right including copyright to Postings shall be governed by applicable laws and regulations.
 
-## 제13조 손해배상 
 
- 1. 본 약관상의 의무를 위반하거나 본 약관과 관련하여 상대방 또는 제3자에게 손해를 입힌 유책당사자는 그 손해를 배상하여야 합니다.
- 2. 회원이 본 서비스를 이용함에 있어 행한 불법행위나 본 약관 위반행위로 인하여 회사가 제 3 자로부터 손해배상청구 또는 소송을 비롯한 각종 이의제기를 받는 경우 회원은 자신의 책임과 비용으로 회사를 면책시켜야 하며, 회사가 면책되지 못할 경우 회원은 그로 인하여 회사에 발생한 모든 손해를 배상하여야 합니다.
+## Article 13 (Indemnification)
 
-## 제14조 면책조항 
+1. A party hereto that breaches obligations under this contract, or that damages to the other party hereto or a third party in relation to this contract, shall be liable for the damages.  
+2. In cases of actions for damages or complaints legally brought due to any tort and/or actions in violations of this terms of agreement committed by the Member in the course of using this service, the Member shall release the Company of any liability arising therefrom. If the Company was not released of liability, the Member shall indemnify all damages incurred by the Company.
 
- 1. 회사는 천재지변 또는 이에 준하는 불가항력으로 인하여 서비스를 제공할 수 없는 경우에는 서비스 제공에 관한 책임이 면제됩니다.
- 2. 회사는 회원의 귀책사유로 인한 서비스 이용의 장애에 대하여 책임을 지지 않습니다.
- 3. 회사는 회원이 자신의 ID 또는 비밀번호 등의 관리 소홀로 인해 입은 손해에 대하여 책임을 지지 않습니다. 
- 4. 회사는 회원이 서비스를 이용하여 기대하는 수익을 상실한 것에 대하여 책임을 지지 않습니다. 또한 회사는 서비스를 통하여 제공하는 자료의 정확성을 보장하지 아니하며 이로 인한 손해에 관하여 책임을 지지 않습니다.
- 5. 회사는 회사가 제공하는 자료, 사실 기타 모든 정보의 신뢰도, 정확성에 대하여 책임을 지지 않습니다.
+## Article 14 (Limitation of Liability) 
 
-## 제15조 관할법원 
+1. The Company shall not be liable for any failure to provide this Service due to an act of God or any force majeure event. 
+2. The Company shall not liable for any interruption of the use of this Service due to a reason attributable to the Member. 
+3. The Company has no liability to any damages arising from the member's negligence in keeping his or her ID and password confidential.
+4. In no event shall the Company be held liable to the Member for any loss of expected profit from the use of the Service. 5. In addition, the Company shall not guarantee or be liable for the accuracy of material provided by the Company through its Service and not liable for any damages related therefrom.
+The Company shall not be liable for the reliability or accuracy of any information, material or facts provided by the Company.
 
- 1. 회사와 회원은 서비스와 관련하여 발생한 분쟁을 원만하게 해결하기 위하여 필요한 모든 노력을 하여야 합니다.
- 2. 서비스 이용에 관하여 발생한 분쟁에 대해 소송이 제기될 경우 민사소송법 등 관련 법령에 따른 관할법원을 1심 관할법원으로 합니다.
+## Article 15 (Jurisdiction) 
 
-[부칙]
-본 약관은 2016년 12월 12일부터 적용됩니다.
+1. The Company and the Member shall make every effort to amicably resolve any dispute arising out of or in connection with the Service. 
+2. Any lawsuit or legal proceeding arising out of a dispute related to the use of this Service shall be submitted to the jurisdiction of and resolved before the competent court as the court of first instance pursuant to the laws and regulations such as the Civil Procedure Code.
+
+## Article 16 (Language)
+
+The parties hereto acknowledge that this TOS is originally written in the Korean language and this is an English translation of such Korean TOS, provided for your convenience only. If any discrepancy exists between the Korean and English versions, the Korean version will control.
+
+
+**[Supplementary Provision]**
+These Terms of Service shall be effective as of December 12, 2016.
