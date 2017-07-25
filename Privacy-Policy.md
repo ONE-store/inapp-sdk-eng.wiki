@@ -158,23 +158,23 @@ The Company takes the following technical measures in order to protect the Membe
 * The Company utilizes security architectures (SSL or SET) in order to support the safe transmission of Personal Information over the network using encryption algorithms.
 * The Company makes every effort to strengthen security by using a firewall system and a system for analyzing the weaknesses of each server to prepare for intrusions such as hacking.
 
-2. 관리적 대책
-    * 회사는 개인정보의 안전한 보호를 위하여 주요 시스템 및 설비에 대하여 외부 전문기관으로부터 정보보호관리체계 인증 등 객관적인 인증을 받아 운영되고 있습니다.
-    * 회사는 고객의 개인정보에 대한 접근 및 관리에 필요한 절차 등을 마련하여 소속 직원으로 하여금 이를 숙지하고 준수하도록 하고 있습니다.
-    * 회사는 회원의 개인정보에 대한 접근권한을 최소한의 인원으로 제한하고 있습니다. 그 최소한의 인원에 해당하는 자는 다음과 같습니다.
-       - 이용자를 직접 상대로 하여 마케팅 업무를 수행하는 자
-       - 개인정보보호책임자 및 담당자 등 개인정보관리업무를 수행하는 자
-       - 기타 업무상 개인정보의 처리이 불가피한 자 
-    * 회사는 회원의 개인정보에 대한 접근 및 관리에 필요한 절차 등을 마련하여 소속 직원으로 하여금 이를 숙지하고 준수하도록 하고 있으며, 개인정보를 처리하는 직원을 대상으로 새로운 보안 기술 습득 및 개인정보보호 의무 등에 관해 정기적인 사내 교육 및 외부 위탁교육을 실시하고 있습니다.
-    * 개인정보 관련 처리자의 업무 인수인계는 보안이 유지된 상태에서 철저하게 이뤄지고 있으며 입사 및 퇴사 후 개인정보 사고에 대한 책임을 명확히 하고 있습니다.
-    * 전산실 및 자료 보관실 등을 특별 보호구역으로 설정하여 물리적 논리적으로 접근을 통제하고 있습니다.
-    * 회사는 컴퓨터를 이용하여 회원의 개인정보를 처리하는 경우 개인정보에 대한 접근권한을 가진 담당자를 지정하여 ID 및 PASSWORD를 부여하고, 해당 비밀번호를 정기적으로 갱신하고 있습니다.
-    * 회사는 신규직원 채용 시 정보보호서약서 또는 개인정보보호서약서에 서명함으로 직원에 의한 정보유출을 사전에 방지하고 개인정보처리방침에 대한 이행사항 및 직원의 준수여부를 감사하기 위한 내부절차를 마련하여 지속적으로 시행하고 있습니다.
-    * 회사는 직원 퇴직 시 비밀유지서약서에 서명함으로 회원의 개인정보를 처리하였던 자가 직무상 알게 된 개인정보를 훼손/ 침해 또는 누설하지 않도록 하고 있습니다.
-    * 회사는 서비스이용계약체결 또는 서비스제공을 위하여 회원의 신용카드번호, 은행결제계좌 등 정산에 관한 정보를 수집하거나 회원께 제공하는 경우 당해 회원이 본인임을 확인하기 위하여 필요한 조치를 취하고 있습니다.
-    * 회사는 회원 개인의 실수나 기본적인 인터넷의 위험성 때문에 일어나는 일들에 대해 책임을 지지 않습니다. 회원의 경우 개개인이 본인의 개인정보를 보호하기 위해서 자신의 ID 와 패스워드를 적절하게 관리하고 여기에 대한 책임을 져야 합니다. 또한, 다른 사람이 추측할 수 있는 쉬운 PASSWORD는 사용을 피하시기를 권장하며, 정기적으로 PASSWORD를 변경하시는 것이 바람직합니다.
-    * 공동으로 사용하는 PC에서 저희 홈페이지를 접속하여 로그인 한 상태에서 다른 사이트로 이동하는 경우, 서비스 이용을 종료하는 경우에는 반드시 로그아웃 처리 후 해당 홈페이지를 종료하시기 바랍니다. 그렇지 않을 경우, 해당 브라우저를 통해 ID, PASSWORD 등 회원의 정보가 타인에게 쉽게 유출될 위험이 있습니다.
-    * 그 외 내부 관리자의 실수나 기술관리 상의 사고로 인해 개인정보의 상실, 유출, 변조, 훼손이 유발될 경우 회사는 지체 없이 회원께 사실을 알리고 적절한 대책과 보상을 강구할 것입니다.
+2. Administrative Measures<br>
+* For the sound protection of Personal Information, the Company operates its major systems and equipment after obtaining certifications from external professional establishments regarding its system for information protection and management.
+* The Company establishes the necessary procedures for accessing and managing the Members’ Personal Information, and requires that its employees understand and comply with such procedures.
+* The Company limits the number of personnel authorized to access the Members’ Personal Information to a minimum. Such limited personnel are as follows:
+**Persons who conduct marketing operations directed at Members
+**Persons who carry out the management of the Personal Information such as Personal Information Managers and officers
+**Persons who inevitably need to handle the Personal Information due to other job duties
+* The Company establishes the procedures necessary for accessing and managing the Members’ Personal Information, and requires that its employees understand and comply with said procedures; internal and outsourced education is provided on a regular basis to employees who handle Personal Information, in order to support the acquisition of new security technology and knowledge on Personal Information protection.
+* Hand-over procedures for those handling Personal Information are thoroughly conducted in a security-enhanced environment, and individual responsibility for the infringement of Personal Information upon entering or leaving the Company is clearly set out.
+* Computer and data storage rooms, etc., are designated as restricted areas and physical/logical access thereto is restricted.
+* In the event that the Company processes the Members’ Personal Information using computers, a person who has authority to access Personal Information shall be designated, and shall be assigned an ID and password. The applicable password shall be renewed on a regular basis.
+* When a new employee is hired, the Company requests that the employee signs an information protection pledge or privacy protection pledge, in order to prevent leakage of information (including Personal Information) by employees. The Company has established and continuously enforces internal procedures that supervise employee enforcement of and compliance with the Privacy Policy.
+* The Company requires employees who have handled Personal Information to sign a nondisclosure agreement when leaving the Company in order to prevent damages, infringements, or disclosures of Personal Information that the employee may have become aware of on the job.
+* The Company undergoes appropriate measures to confirm the identity of the Member when collecting or providing payment information, such as bank accounts or credit card numbers, necessary for the execution of the Service Use Agreement or the provision of this Service.
+* The Company shall not be liable for any incidents caused by mistakes on the Member’s part or the inherent risks of the Internet. Each Member shall be responsible for the management of his/her own ID and password to protect his/her Personal Information. It is requested that predictable and obvious passwords are not used, and that the passwords are changed on a regular basis.
+* In the event a public computer is used to access the Service Homepage and the Member intends to move to another site while he/she is still logged in, or if the Member wishes to end the session of the Service, the Member must log out of the Service and shut down the applicable Homepage to appropriately end his or her session. If not, the Member’s Personal Information, such as ID or password, may be easily leaked to a third party through the browser.
+* In the event a Member’s Personal Information is lost, leaked, falsified, or damaged due to any other mistake made by an internal manager or mismanagement of technology, the Company shall immediately notify the Members of such a mistake, and take the appropriate measures and provide necessary compensation.
 
 # 의견수렴 및 불만 처리 
 
