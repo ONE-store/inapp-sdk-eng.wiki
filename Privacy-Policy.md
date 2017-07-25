@@ -141,23 +141,22 @@ Personal Information recorded on paper shall be disposed of by shredding using a
 3. The Member has the right to choose whether or not to install cookies. By accessing [Internet Options] > [Privacy] > [Settings] in the [Tools] menu at the top of the web browser, the Member can choose to accept all cookies, to receive a notice whenever cookies are installed, or to refuse the installation of all cookies. Blocking cookies may cause inconveniences or interferences to the use of the Service.
 4. Cookies expire when the browser is shut down or after logging out.
 
-# 개인정보처리방침의 고지 또는 통지방법 
+# Announcement or Notification Method of the Privacy Policy
 
- 1. 회사가 회원이 동의한 범위를 넘어 회원의 개인정보를 이용하거나 제3자에게 제공하기 위해 회원의 추가적인 동의를 얻고자 하는 때에는 미리 회원께 개별적으로 서면, E-mail, 전화, 인터넷 홈페이지 등에 개재하는 등으로 해당사항을 통지하고 이에 대한 동의를 얻습니다.
- 1. 타인에게 회원의 개인정보의 수집, 보관, 처리, 이용, 제공, 관리, 파기 등을 위탁하는 경우에는 홈페이지의 개인정보처리방침 등을 통하여 인터넷 홈페이지에 공개합니다.
- 1. 회사가 영업의 전부 또는 일부를 양도하거나 합병, 상속 등으로 그 권리, 의무를 이전하는 경우 서면, E-mail 등을 통하여 회원께 개별적으로 통지합니다. 다만, 서면, E-mail 기타의 방법에 의한 통지는 과실 없이 회원의 연락처를 알지 못하는 경우에는 인터넷 홈페이지에 30일 이전에 게시하고, 천재, 지변 그 밖에 정당한 사유로 위 홈페이지 게시가 곤란한 경우에는 2곳 이상의 일반일간신문(회원의 대부분이 특정 지역에 거주하는 경우에는 그 지역을 보급구역으로 하는 일반일간신문으로 할 수 있습니다)에 1회 이상 공고하는 것으로 갈음합니다.
+1. In the event that the Company intends to obtain additional consent from the Members in order to use the Personal Information and provide such Personal Information to a third party beyond the previously approved scope, the Company shall obtain prior consent by making a notification via writing, email, phone, or the Internet Homepage to the Member.
+2. In the event that the collection, retention, handling, use, provision, management, disposal, etc. of the Member’s Personal Information is outsourced to a third party, the Company shall notify the Member of such a fact through the Privacy Policy on the Internet Homepage.
+3. Members shall be individually notified in writing, by email, or through other means, in the event the Company’s rights and obligations are transferred as a result of a complete or partial transfer, merger, or inheritance of the business. However, if the Members’ contact information is unavailable without fault of the written notification, email, or other means, such notification shall be made on the Internet Homepage at least thirty (30) days before the transfer of the Company’s rights and obligations. If, for any natural or uncontrolled event, or for any other legitimate reason, such a notification cannot be made on the Homepage, the notification shall be placed in two (2) major daily newspapers at least once (if most Members reside in a specific area, the notification may be made in major daily newspapers whose distribution area includes the said area).
 
-# 개인정보보호를 위한 기술 및 관리적 대책 
+# Technical and Administrative Measures for Personal Information Protection 
 
-본 서비스에서는 회원의 개인정보를 보호하기 위해 기술적 대책과 관리적 대책을 마련하고 있으며, 이를 적용하고 있습니다.
+This Service prepares and applies technical and administrative measures to protect the Personal Information of the Members.
 
-1. 기술적 대책<br> 
-
-   회사는 회원의 개인정보를 처리함에 있어 개인정보가 분실, 도난, 유출, 변조 또는 훼손되지 않도록 안전성 확보를 위하여 다음과 같은 기술적 대책을 강구하고 있습니다. 
-    * 회원의 개인정보는 비밀번호에 의해 보호되며 파일 및 전송데이터를 암호화하거나 파일 잠금기능 (Lock)을 사용하여 중요한 데이터는 별도의 보안기능을 통해 보호되고 있습니다.
-    * 회사는 백신프로그램을 이용하여 컴퓨터 바이러스에 의한 피해를 방지하기 위한 조치를 취하고 있습니다. 백신프로그램은 주기적으로 업데이트되며 갑작스런 바이러스가 출현할 경우 백신이 나오는 즉시 이를 제공함으로써 개인정보가 침해되는 것을 방지하고 있습니다.
-    * 회사는 암호알고리즘을 이용하여 네트워크 상의 개인정보를 안전하게 전송할 수 있는 보안장치(SSL 또는 SET)를 채택하고 있습니다.
-    * 회사는 해킹 등 외부침입에 대비하여 각 서버마다 침입차단시스템 및 취약점 분석시스템 등을 이용하여 보안에 만전을 기하고 있습니다. 
+1. Technical Measures<br>
+The Company takes the following technical measures in order to protect the Member’s Personal Information from being lost, stolen, leaked, falsified or damaged:
+* The Member’s Personal Information is protected using a password and an ID-based password authentication scheme. Important data is protected by additional security functions, such as file/transmission encryption or file locking.
+* The Company utilizes an anti-virus program in order to prevent damages caused by computer viruses. The anti-virus program is updated on a regular basis. In the event of an unexpected emergence of a new type of virus, the Service shall adopt a new anti-virus program, as soon as one is available, to protect Personal Information.
+* The Company utilizes security architectures (SSL or SET) in order to support the safe transmission of Personal Information over the network using encryption algorithms.
+* The Company makes every effort to strengthen security by using a firewall system and a system for analyzing the weaknesses of each server to prepare for intrusions such as hacking.
 
 2. 관리적 대책
     * 회사는 개인정보의 안전한 보호를 위하여 주요 시스템 및 설비에 대하여 외부 전문기관으로부터 정보보호관리체계 인증 등 객관적인 인증을 받아 운영되고 있습니다.
