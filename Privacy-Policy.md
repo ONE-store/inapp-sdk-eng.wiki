@@ -101,44 +101,45 @@ In the event of a partial or complete transfer, merger, or inheritance resulting
 |(c) Moiba|Handling customer complaints by customers / development companies
 |SK planet(c)|Infra service for issuing receipts 
 
-2. 회사는 위탁업무계약서 등을 통하여 개인정보보호 관련 법규의 준수, 개인정보에 관한 비밀유지, 제3자 제공에 대한 금지, 사고시의 책임 부담, 위탁기간, 처리 종료 후의 개인정보의 반환 또는 파기의무 등을 규정하고, 이를 준수하도록 관리하고 있습니다.
+2. The Company complies to laws and regulations related to Personal Information protection in outsourcing contracts, and requires that the outsourced service providers comply with applicable laws and regulations related to Personal Information protection, maintain confidentiality, prohibit the transfer/disclosure of Personal Information to third parties, maintain liability for damages, and return or destroy the Personal Information immediately after the termination or expiration of the applicable outsourcing period.
 
-# 개인정보의 열람 및 정정 
+# Access to and Correction of Personal Information
 
- 1. 회원은 언제든지 등록되어 있는 회원의 개인정보를 열람하거나 정정하실 수 있습니다. 개인정보 열람 및 정정을 하고자 할 경우에는 『회원정보관리 -> 개인정보변경』을 클릭하여 직접 열람 또는 정정하거나, 개인정보보호책임자 및 담당자에게 서면, 전화 또는 E-mail로 연락하시면 지체 없이 조치하겠습니다.
- 2. 회원께서 개인정보의 오류에 대한 정정을 요청한 경우, 정정을 완료하기 전까지 당해 개인 정보를 이용 또는 제공하지 않습니다.
- 3. 잘못된 개인정보를 제3자에게 이미 제공한 경우에는 정정 처리결과를 제3자에게 지체없이 통지하여 정정하도록 조치하겠습니다.
+ 1. The Member may at any time request to view or correct his or her Personal Information registered with the Company. In the event a Member wishes to view or correct the registered Personal Information, the Member may personally do so by clicking on [Manage your information] and subsequently [Change Member Information], or may make a notification via writing, email, or phone to the Personal Information Manager or officer in charge. In which case, the Manager or officer shall take the appropriate measures without delay.
+2. In the event that the Member requests a correction of error(s) in the Personal Information, the inaccurate information stored heretofore shall not be used or provided until a correction has been made.
+3. If, however, such inaccurate Personal Information has already been provided to a third party, the third party shall be immediately notified of the correction.
 
-# 개인정보의 수집, 이용, 제공에 대한 동의 철회 
+# Withdrawal of Consent to the Collection/Use/Provision of Personal Information
 
- 1. 회원가입 등을 통해 개인정보의 수집, 이용, 제공에 대해 회원께서 동의하신 내용을 회원께서는 언제든지 철회하실 수 있습니다. 동의 철회는 홈페이지 첫 화면의 회원정보관리 -> 개인정보변경』에서 "회원탈퇴"를 클릭하거나 개인정보보호책임자에게 서면, 전화, E-mail등으로 연락하시면 지체 없이 회원탈퇴를 위해 필요한 조치를 취합니다. 동의 철회를 하고 개인정보를 파기하는 등의 조치를 취한 경우에는 그 사실을 회원께 지체 없이 통지하도록 하겠습니다.
- 2. 회사는 개인정보의 수집에 대한 동의철회(회원탈퇴)를 회원가입 방법보다 쉽게 할 수 있도록 필요한 조치를 취합니다.
+1. The Member may at any time withdraw his/her consent to the collection, use, and provision of Personal Information that was provided during member subscription. Consent can be withdrawn by clicking “Withdrawal from Membership” in the “Manage your information” menu on the initial page of the Homepage, or the Member may make a notification via writing, email, or phone to the Personal Information Manager or officer in charge. In which case, the Manager or officer shall take the necessary measures without delay, and in the event the Personal Information is destroyed, the Member shall be immediately notified of such an action.
+2. The Company shall take the necessary measures to ensure that the procedure for withdrawal of consent to the collection of Personal Information (membership withdrawal) is easier than the procedure for the collection of Personal Information.
 
-# 개인정보 파기 절차 및 방법
+# Personal Information Destruction Procedure and Method
 
-회사는 수집한 개인정보의 이용목적이 달성된 후에는 보관기간 및 이용기간에 따라 해당 정보를 지체 없이 파기합니다. 파기절차, 방법, 시점은 다음과 같습니다.
+The Company shall destroy, in accordance with the retention and usage periods, the applicable Personal Information without delay after the purpose of collection and use of the Personal Information has been fulfilled. The procedure, method, and point of time of destruction are as follows:
 
- 1. 파기절차 및 시점<br>
- 회원이 서비스 가입 등을 위해 기재한 개인정보는 서비스 해지 등 이용목적이 달성된 후 내부 방침 및 기타 관련 법령에 의한 정보보호 사유(위 개인정보의 보유 및 이용기간 참조)에 따른 보유기간이 경과한 후에 삭제되거나 파기합니다. 일반적으로 잔존하는 채권,채무 관계가 없는 경우 본 서비스 회원가입 시 수집되어 전자적 파일형태로 관리하는 개인정보는 회원 탈퇴 시점에 바로 삭제 됩니다. 단, 고객응대 및 불법적 사용자에 대한 관련 수사기관 협조를 위하여 탈퇴 후 6개월간 회원 정보 데이터를 보관하며 12개월 이후에는 회원의 모든 데이터를 삭제합니다. 
- 2. 파기방법<br>
- 종이에 출력된 개인정보는 분쇄기로 분쇄 또는 소각하거나 화학약품 처리를 하여 용해하여 파기하고, 전자적 파일형태로 저장된 개인정보는 기록을 재생할 수 없는 기술적 방법을 사용하여 삭제합니다.
+1. Procedure and Point of Time of Destruction<br>
+Upon the accomplishment of the purposes, such as at the termination of the Service, any information that was provided by the Member for subscription to the Service, or for any other reason, shall be disposed of after the retention period of the applicable internal policies and regulations (please refer to the above “Retention/Use Period of Personal Information”). If there are no remaining claim-obligation relationships, the Personal Information collected and electronically managed at the time of Service subscription shall be immediately deleted upon the point of withdrawal of membership.
+However, for Member response and cooperation with investigative authorities regarding delinquent users, the Personal Information shall be kept for twelve (12) months after the termination of the membership, and shall be completely deleted thenceforth.
+2. Method of Destruction<br>
+Personal Information recorded on paper shall be disposed of by shredding using a shredder, burning, and melting using chemicals, while Personal information recorded on electronic files shall be unrecoverable destroyed using appropriate technological means.
 
-# 이용자의 권리와 의무 
+# User Rights and Obligations
 
- 1. 회사는 회원의 의견을 매우 소중하게 생각하며, 회원은 의문사항으로부터 언제나 성실한 답변을 받을 권리가 있습니다.
- 2. 회원의 개인정보를 최신의 상태로 정확하게 입력하여 불의의 사고를 예방해 주시기 바랍니다. 입력한 부정확한 정보로 인해 발생하는 사고의 책임은 회원께 있으며 타인 정보의 도용 등 허위정보를 입력할 경우 회원자격이 상실될 수 있습니다.
- 3. 회원은 개인정보를 보호받을 권리와 함께 회원 자신의 개인정보를 보호하고 타인의 정보를 침해하지 않을 의무도 가지고 있습니다. PASSWORD를 포함한 회원의 개인정보가 유출되지 않도록 조심하시고 게시물을 포함한 타인의 개인정보를 훼손하지 않도록 유의해 주십시오. 만약 이 같은 책임을 다하지 못하고 타인의 정보를 훼손할 시에는 정보통신망법등에 의해 처벌받을 수 있습니다.
+1. This Service values the Member’s opinion, and the Members have the right to receive a sincere response to any inquiry at all times.
+2. The Member is advised to accurately input up-to-date Personal Information in order to prevent any unexpected problems. The Member shall be responsible for any problems arising from the inaccuracy of his/her provided Personal Information, and may lose membership due to the provision of false information.
+3. Aside from the right to the protection of his or her Personal Information, the Member has the obligation to not violate the Personal Information of others. It is advised that the Member prevents the leakage of Personal Information, including passwords, and that the Member does not violate or damage the postings and Personal Information of others. If the Member fails to fulfil such an obligation and violates the Personal Information of others, the Member may be subject to criminal punishment in accordance with the Act on Information and Communications Network.
 
-# 개인정보 자동 수집 장치의 설치/운영 및 그 거부에 대한 사항 
+# Installation/Operation of Automatic Personal Information Collector and Refusal Thereof
 
- 1. 회사는 서비스를 통하여 회원의 정보를 저장하고 수시로 찾아내는 쿠키(cookie)를 설치/운용할 경우도 있습니다. 쿠키란 웹 서버가 웹 브라우저에 보내어 저장했다가 서버의 부가적인 요청이 있을 때 다시 서버로 보내주는 문자열 정보를 말합니다. 회원이 홈페이지에 접속하면 회원의 브라우저에 있는 쿠키의 내용을 읽고, 추가정보를 찾아 접속에 따른 성명 등의 추가 입력 없이 서비스를 제공할 수 있습니다.
- 2. 회사가 쿠키를 통해 수집하는 정보는 회원의 ID에 한하며, 그 외의 다른 정보는 수집하지 않습니다. 회사가 쿠키(cookie)를 통해 수집한 회원의 ID는 다음의 목적을 위해 사용될 수 있습니다. 
-  * 회원 구분 또는 국가 정보에 따라 차별화된 정보 제공
-  * 회원과 비회원의 접속 빈도 또는 머문 시간 등을 분석하여 이용자의 취향과 관심분야를 파악하여 마케팅에 활용
-  * 브라우저 언어 설정 등 자취를 추적하여 다음 번 접속 때 맞춤 서비스를 제공 
-  * 회원들의 습관을 분석하여 서비스 개편 등의 척도 
- 3. 회원은 쿠키 설치에 대한 선택권을 가지고 있습니다. 웹 브라우저 상단의 “도구 > 인터넷옵션 > 개인정보 > 고급”에서 모든 쿠키를 다 받아들이거나, 쿠키가 설치될 때 통지를 보내도록 하거나, 아니면 모든 쿠키를 거부할 수 있습니다. 단, 회원께서 쿠키 설치를 거부하였을 경우 서비스 이용에 불편이 있거나, 서비스 제공에 어려움이 있을 수 있습니다.
- 4. 쿠키는 브라우저의 종료 시나 로그아웃 시 만료됩니다.
+1. The Company, through the Service, may install and use cookies that frequently search and save the Member’s information. A cookie is a character string of data that a web server sends to and stores in a web browser and the web browser re-sends upon additional request from the server. When the Member accesses the Homepage, cookies installed in the Member’s browser shall be read to find additional information in order to provide the Service without the additional input of additional information, such as name.
+2. The Personal information that the Company collects using cookies is limited to Member IDs; no other information is collected. The Member ID collected by the cookies may be used for the following purposes:
+* Differentiating between Members or providing country-specific information.
+* Analyzing the access frequency or duration of use by members and non-members for the identification of user preferences and interests that shall be used for marketing.
+* Tracing Member settings such as browser language, to provide a customized Service for subsequent access.
+* Analyzing Member habits that shall serve as the criteria for Service renewal
+3. The Member has the right to choose whether or not to install cookies. By accessing [Internet Options] > [Privacy] > [Settings] in the [Tools] menu at the top of the web browser, the Member can choose to accept all cookies, to receive a notice whenever cookies are installed, or to refuse the installation of all cookies. Blocking cookies may cause inconveniences or interferences to the use of the Service.
+4. Cookies expire when the browser is shut down or after logging out.
 
 # 개인정보처리방침의 고지 또는 통지방법 
 
