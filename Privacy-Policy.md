@@ -80,25 +80,27 @@ In the event of a partial or complete transfer, merger, or inheritance resulting
 * If particularly permitted under applicable Korean laws, such as the Protection of Communications Secrets Act, the Framework Act on National Taxes, the Act on Information and Communications Network, the Personal Information Protection Act, the Act on Real Name Financial Transactions and Confidentiality, the Use and Protection of Credit Information Act, the Framework Act on Telecommunications, the Telecommunications Business Act, the Local Tax Act, the Framework Act on Consumers, the Bank of Korea Act, or the Criminal Procedure Act, etc. However, even if administrative authorities or investigative agencies request the disclosure of the Personal Information for administrative or investigative purposes on the premise that such action is “permitted under applicable Korean laws,” the Personal Information of a Member shall not be provided, unless subject to lawful procedures – i.e., if a warrant is issued in accordance with the law, or if the head of the organisation has signed a relevant document.
 * If necessary for statistics, academic study/research or market research; provided that the Personal Information is provided in a processed form that no specific individual can be identified.
 
-# 개인정보 처리 업무의 위탁 
+# Outsourcing of Personal Information Management
 
- 1. 회사는 기본적인 서비스 제공, 보다 나은 서비스 제공, 고객편의 제공 등 원활한 업무 수행을 위하여 다음과 같이 개인정보 처리 업무를 외부 전문업체(또는 회사의 다른 서비스)에 위탁하여 운영하고 있습니다.
+1. For the smooth operation of the service, including the provision of standard service, improved service, and Member convenience, the management of Personal Information is outsourced to professional agencies (or the Company’s other service) as follows:
 
-|수탁자|수탁범위 |
+|Outsourced Service Providers|Scope of Outsourced|
 |-----|-----|
-|인크로스㈜, 이노아이(주), (주)마티아솔루션, 씨온드림㈜|서비스 운영, 고객 및 개발사 상담업무 위탁운영 
-|㈜다날|휴대전화 소액 결제 
-|이니시스㈜|신용카드 결제
-|㈜한국문화진흥|컬쳐랜드 문화상품권 결제 관련 서비스 운영
-|티모넷|모바일 티머니 결제 관련 서비스 운영
-|포인트아이㈜|Application DRM 서비스 운영 
-|한국모바일인증(KMC), 서울신용평가정보㈜|실명/본인인증
-|지티이노비전, (주)다모아솔루션, 아이에스플러스,<br>(주)엑셈,(주)와이드티엔에스, 에스피테크놀러지, kth,<br>카레즈소프트, 엘티비전, 이노아이(주)|ONE스토어 개발자센터 및 ONE스토어 시스템 구축 및 유지보수 
-|(주)테스트이앤씨|ONE스토어 개발자센터 서버 품질 관리 
-|위트콤㈜ |컬러링 설정/관리/보관함 서비스 운영 및 제반 개발사 관리 활동
-|㈜케이티엠하우스, kth |경품 등 광고사업관련 고객 및 개발사 관리 활동
-|㈜한국무선인터넷산업연합회 |앱 안심 결제터 운영관련 대고객/개발사 민원처리 
-|SK 플래닛 |현금영수증 발행을 위한 인프라 운영
+|Incross(c), Inno I(c), Matth Solution(c), 
+SeeOnDream(c)|Service Operation and Customer Consultations
+|Danal(c)|Mobile phone small amount settlement
+|Inicis(c)|Credit card transaction
+|KCPi(c)|Payment of cultural gift certificate
+|t-m onet|Mobile T-money settlement
+|Point-I(c)|Service Operation of Application DRM
+|FLK(c)|Development and Service Operation of in-App purchase SDK and of Download Server Platform, and Service Usage Statistics/Analysis
+|Point-I(c)|Service Operation of Application DRM 
+|Korea Mobile Certification (KMC),<br>Seoul Credit Rating & Information inc.|Name/Identity Authentication
+|GTinovision(c),<br>Damoa Solution(c),<br>IS plus, Ex-em(c),<br>WideTNS(c),<br>SPtek(c), kth,<br>Karezsoft, LTvision, Inno I(c)|Development and Maintenance of System and Service
+|(c) Test E&C|Server system maintenance and QA
+|(c)KT M house, kth|Service outsourcing for AD, premiums 
+|(c) Moiba|Handling customer complaints by customers / development companies
+|SK planet(c)|Infra service for issuing receipts 
 
 2. 회사는 위탁업무계약서 등을 통하여 개인정보보호 관련 법규의 준수, 개인정보에 관한 비밀유지, 제3자 제공에 대한 금지, 사고시의 책임 부담, 위탁기간, 처리 종료 후의 개인정보의 반환 또는 파기의무 등을 규정하고, 이를 준수하도록 관리하고 있습니다.
 
