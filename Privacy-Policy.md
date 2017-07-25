@@ -33,11 +33,13 @@ In order to protect your Personal Information, the Company makes its best effort
 |Essential Information|Verification of circumstances of use of service|IP Address, Date/Time of Visits, Web Browser Cookies 
 |Optional Information|Financial information for use of invoicing, tax, and payment services|Corporate Registration Number, Bank Account, Copy of Bank Statement
 
-#### 본인 인증 정보 시 수집/이용 정보 ( 한국법에 따라 한국인 회원에만 해당 정보를 수집합니다.)
-|인증 수단|인증 시 이용 정보|인증 후 저장 정보 
+####  Individual Identity Authentication Information (only applied to Korean Members)
+
+|Authentication Method|Information Used for Authentication|Information Saved After Authentication 
 |:-----:|-----|-----|
-|휴대폰| 이동통신사<br>이동전화번호<br>본인 생년월일<br>성별<br>이름<br>내외국인 여부<br><br>※ 만 19세미만 미성년자 회원의 경우 정산정보 입력 시:<br>법정대리인 성명<br>법정대리인 생년월일<br>법정대리인 성별<br>법정대리인 내외국인 여부<br>법정대리인 이동전화번호|본인 생년월일<br>본인 회원번호<br>등록일시<br><br>※ 만 19세미만 미성년자 회원의 경우 정산정보 입력 시: <br>법정대리인 동의여부<br>법정대리인 성명<br>법정대리인 생년월일<br>법정대리인 성별<br>법정대리인 이동전화번호<br>법정대리인 통신사코드|
-|아이핀|아이핀 ID일<br>아이핀 Password |본인 생년월일<br>본인 회원번호<br>등록일시<br><br>※ 만 19세미만 미성년자 회원의 경우 정산정보 입력 시:<br>법정대리인 동의여부<br>법정대리인 성명<br>법정대리인 생년월일
+|Mobile Phone| Telecommunication Company<br>Individual’s Mobile Phone Number<br>Individual’s Birth Date<br>Individual’s Gender<br>Individual’s Full Name<br>Whether the Individual is a Local/Foreigner<br><br>※ If the Member is a minor (under 19 years old), form must be signed by a Legal Representative to sell paid apps or in-app items. Information below used for authentication in these cases:<br>Legal Representative’s Full Name<br>Legal Representative’s Birth Date<br>Legal Representative’s Gender<br>Whether the Legal Representative is a Local/Foreigner<br>Legal Representative’s Mobile Phone Number|Individual’s Birth Date<br>Individual’s Member Number<br>Registration Date and Time<br><br>※ If the Member is a minor (under 19 years old), form must be signed by a Legal Representative to sell paid apps or in-app items. Information below saved in these cases:<br>Legal Representative’s Consent<br>Legal Representative’s Full Name<br>Legal Representative’s Birth Date<br>Legal Representative’s Gender<br>Legal Representative’s Mobile Phone Number<br>Legal Representative’sCommunication Company Code|
+
+|i-Pin|아이핀 ID일<br>아이핀 Password |Individual’s Birth Date<br>Individual’s Member Number<br>Registration Date and Time<br><br>※ If the Member is a minor (under 19 years old), form must be signed by a Legal Representative to sell paid apps or in-app items. Information below saved in these cases:<br>Legal Representative’s Consent<br>Legal Representative’s Full Name<br>Legal Representative’s Birth Date
 
 #### 보유/이용기간 
   * 회원의 개인정보는 본 서비스 회원께 서비스를 제공하는 기간 동안에 보유 및 이용되고, 회원 탈퇴 시 수집된 개인의 정보가 열람 또는 이용될 수 없도록 파기 처리되거나 개인정보 유효기간 도래 시까지 보관합니다. 다만, 회원 재가입, 임의 해지 등을 반복적으로 행함으로써 본 서비스가 제공하는 할인쿠폰, 이벤트 혜택 등의 경제상의 이익을 불법 편법적으로 수취하거나 이 과정에서 명의도용 등의 행위가 발생하는 것을 방지하기 위한 목적 및 서비스 제공과 관련된 각종 문의사항에 응대하기 위해 회원 탈퇴 후 1개월 동안 회원가입 시 동의하신 회원의 개인정보를 보관합니다. 또한, 관계법령의 규정에 의하여 보존할 필요성이 있는 경우에는 관계법령에 따라 보존합니다. 유효기간이라 함은 일정기간(1년) 서비스를 이용하지 않은 경우로써, 탈퇴 등의 조치가 적용됩니다. 
