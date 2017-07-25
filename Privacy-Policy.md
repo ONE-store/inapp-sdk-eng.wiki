@@ -86,7 +86,7 @@ In the event of a partial or complete transfer, merger, or inheritance resulting
 
 |Outsourced Service Providers|Scope of Outsourced|
 |-----|-----|
-|Incross(c), Inno I(c), Matth Solution(c),SeeOnDream(c)|Service Operation and Customer Consultations
+|Incross(c),<br>Inno I(c),<br>Matth Solution(c),<br>SeeOnDream(c)|Service Operation and Customer Consultations
 |Danal(c)|Mobile phone small amount settlement
 |Inicis(c)|Credit card transaction
 |KCPi(c)|Payment of cultural gift certificate
