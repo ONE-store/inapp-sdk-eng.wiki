@@ -56,30 +56,29 @@ The expiry date of Personal Information refers to the case that the Service has 
 |Protection of Communications Secrets Act|Providing information when requested by investigative agency with the warrant of the court|Data Log, IP Addresses, etc. that are required to be provided in order to factually verify communications data|3 Months| 
 |Use and Protection of Credit Information Act|Records related to collection, handling, and use of credit information, etc. |Identification Data for a Person or a Person in Charge including Name, Birthday, Mobile Phone Number, etc.|3 Years|
 
->회원의 동의를 받아 보유하고 있는 거래정보에 대해 회원께서 열람을 요구하는 경우, 지체없이 해당 정보를 열람/ 확인할 수 있도록 조치합니다.
+>In the event that the Member requests to view the transaction information that is kept by the Company with the Member’s consent, the Company shall promptly take the necessary measures to allow the Member to view and check the information
 
-# 개인정보 수집에 대한 동의
+# Consent to the Collection of Personal Information
 
-회사는 회원께서 개인정보의 수집, 이용에 관한 내용에 대해 「동의한다」 또는 「동의하지 않는다」 버튼을 클릭할 수 있는 절차를 마련하고 있으며, 회원께서 「동의한다」 버튼을 클릭하면 개인정보 수집에 대해 동의한 것으로 봅니다.
+The Company establishes a procedure in which Members may select either a ‘Consent’ or ‘Do Not Consent’ button in regards to the collection and use of the Members’ Personal Information. By clicking ‘Consent,’ it shall be deemed that the Member consents to the collection of his/her Personal Information.
 
-# 개인정보의 수집 방법 
+# Collection Method of the Personal Information 
 
-회사는 홈페이지에서의 가입 절차, 상담절차, 이벤트나 경품 행사, 개인정보 처리업무 수탁사 또는 제휴사 등으로부터의 수집, 이동 전화 및 유,무선 인터넷 서비스 사용시 생성정보 수집 툴을 통한 방법(쿠키) 등으로 개인 정보를 수집합니다.
+The Company shall collect Personal Information through the member registration process on its Homepage, consultations, event or giveaway functions, agencies that are entrusted with or manage Personal Information, and through the use of the information collecting tools (cookies) of mobile phones and wired/wireless Internet services.
 
-# 수집한 개인정보의 이용 및 제3자 제공 
+# Use and Provision of Collected Personal Information to Third Parties
 
- 1. 회사는 회원의 개인정보를 가입신청서, 서비스이용약관, 개인정보처리방침의 개인정보의 수집 및 이용목적에서 고지한 범위 내에서 사용하며, 동 범위를 초과하여 이용하거나 타인 또는 타기업, 기관에 제공하지 않습니다. 단, 다음의 경우에는 주의를 기울여 개인정보를 이용 및 제공할 수 있습니다. 
- * 제휴관계<br>
- 보다 나은 서비스 제공을 위하여 회원의 개인정보를 제휴사에게 제공하거나 또는 제휴사와 공유할 수 있습니다. 개인정보를 제공하거나 공유할 경우에는 사전에 회원께 제휴사가 누구인지, 제공 또는 공유되는 개인정보항목이 무엇인지, 왜 그러한 개인정보가 제공되거나 공유되어야 하는지, 그리고 언제까지 어떻게 보호, 관리되는지에 대해 개별적으로 서면 또는 E-mail 등을 통해 고지하여 동의를 구하는 절차를 거치게 되며, 회원께서 동의하지 않는 경우에는 제휴사에게 제공하거나 제휴사와 공유하지 않습니다. 제휴관계에 변화가 있거나 제휴관계가 종결될 때도 같은 절차에 의하여 고지하거나 동의를 구합니다.
- * 매각, 인수합병 등<br>
- 영업의 전부 또는 일부를 양도하거나, 합병, 상속 등으로 서비스 제공자의 권리,의무를 이전 승계하는 경우 개인정보보호 관련 회원의 권리를 보장하기 위하여 반드시 그 사실을 회원께 통지합니다.
+1. The Company uses the Member’s Personal Information within the scope specified in the member application form, TOS, and the section titled, <Purpose of Collection and Use of Personal Information, Items Collected, and Retention Period> of this Privacy Policy, and shall not use such information beyond the mentioned scope, nor provide such information to any third party, corporation, or organisation. However, the Personal Information may be used and provided with caution in the following circumstances
+* Business Partners<br>
+A Member’s Personal Information may be provided to or shared with business partners in order to provide an improved Service. Prior to the provision or sharing of the Personal Information, consent shall be obtained from each of the Members through an email or written notice specifying the information regarding who the business partner is, the Personal Information that shall be provided or shared, the purpose of such provision or sharing, and until when and how such Personal Information shall be protected or managed. In the event that the Member does not consent, the Member’s Personal Information shall not be provided to, nor shared with, the business partners. The Member shall be notified of, or consent shall be sought regarding, any change or termination of the business affiliation relationship in the like manner.
+* Sales, Mergers, and Acquisitions<br>
+In the event of a partial or complete transfer, merger, or inheritance resulting in the succession of rights and obligations of the Service provider, a notification of such an event shall be made to the Member in order to protect the Members’ rights related to Personal Information.
 
- 2. 회사는 수집한 개인정보를 개인정보 수집 시 회원께 고지하고 동의를 얻은 범위를 넘어 이용하거나 제3자에게 제공하지 않습니다. 다만, 회원의 동의가 있거나 다음에 해당하는 경우에는 예외로 합니다.
- * 서비스의 제공에 관한 계약의 이행을 위하여 필요한 개인정보로서 경제적, 기술적인 사유로 통상의 동의를 받는 것이 현저히 곤란한 경우  
- * 서비스 제공에 따른 요금정산을 위하여 필요한 경우
- * 통신비밀보호법, 국세기본법, 정보통신망법, 개인정보보호법, 금융실명거래 및 비밀보장에 관한 법률, 신용정보의 이용 및 보호에 관한 법률, 전기통신기본법, 전기통신사업법, 지방세법, 소비자기본법, 한국은행법, 형사소송법 등 다른 법률에 특별한 규정이 있는 경우. 단, '법률에 특별한 규정이 있는 경우'로 행정목적이나 수사목적으로 행정관청 또는 수사기관이 요구해 온 경우라도 무조건 회원의 개인정보를 제공하지 않으며, 법률에 규정된 바에 따라 영장 또는 기관장의 직인이 날인된 서면에 의한 경우 등 적법한 절차에 따라 제공합니다.
- * 통계작성/학술연구 또는 시장조사를 위하여 필요한 경우로서 특정 개인을 알아볼 수 없는 형태로 가공하여 제공하는 경우
-
+2. The Company shall not use nor share with Third Parties, the collected Personal Information beyond the scope permitted by the Member at time of collection. However, the Personal Information may be used or shared beyond the scope permitted if the Member’s consent is obtained or in any of the following circumstances:
+* If the Personal Information is needed to carry out a contract regarding the provision of the Service, and an ordinary consent is significantly difficult to obtain due to economic/technical reasons.
+* If necessary for the calculation/settlement of a fee upon the provision of the Service.
+* If particularly permitted under applicable Korean laws, such as the Protection of Communications Secrets Act, the Framework Act on National Taxes, the Act on Information and Communications Network, the Personal Information Protection Act, the Act on Real Name Financial Transactions and Confidentiality, the Use and Protection of Credit Information Act, the Framework Act on Telecommunications, the Telecommunications Business Act, the Local Tax Act, the Framework Act on Consumers, the Bank of Korea Act, or the Criminal Procedure Act, etc. However, even if administrative authorities or investigative agencies request the disclosure of the Personal Information for administrative or investigative purposes on the premise that such action is “permitted under applicable Korean laws,” the Personal Information of a Member shall not be provided, unless subject to lawful procedures – i.e., if a warrant is issued in accordance with the law, or if the head of the organisation has signed a relevant document.
+* If necessary for statistics, academic study/research or market research; provided that the Personal Information is provided in a processed form that no specific individual can be identified.
 
 # 개인정보 처리 업무의 위탁 
 
