@@ -1,4 +1,4 @@
-The ONEstore Developer Center website ( http://dev.onestore.co.kr , hereinafter, referred to as the “Website”), operated and provided by One store Co., Ltd., LG Uplus Corp. and KT Corp. (hereinafter, referred to as the “Company”), which supports the e-commerce related service and other services (hereinafter, referred to as the “Service”), is aware that your Personal Information is valuable.
+The ONE store Developer Center website ( http://dev.onestore.co.kr , hereinafter, referred to as the “Website”), operated and provided by One store Co., Ltd., LG Uplus Corp. and KT Corp. (hereinafter, referred to as the “Company”), which supports the e-commerce related service and other services (hereinafter, referred to as the “Service”), is aware that your Personal Information is valuable.
 In order to protect your Personal Information, the Company makes its best efforts by stipulating a management policy for Personal Information which is handled as below.
 
 # General Provisions 
