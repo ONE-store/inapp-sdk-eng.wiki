@@ -50,10 +50,10 @@ The expiry date of Personal Information refers to the case that the Service has 
 |Framework Act on National Taxes|Allowing a withholding agent to carry out withholding duty by handling data, including Personal Information.|Individual and Business Identifications including Name, Country, Resident Registration Number, Business Registration Number, etc.|5 years|
 |Framework Act on National Taxes|Calculating the exclusion period on imposition of national tax|Proofs of National Tax, including Account Information, Copy of Bank Book, etc.|5 years|
 |Framework Act on National Taxes|Calculating the extinctive prescription such as authority to collect national tax, etc. |Report of the Tax Base and the Tax Amount, such as Price Settlements, etc. |10 years for National tax over 500 million(KRW)<br>5 years in other cases|
-|Act on The Consumer Protection in Electronic Commerce, Etc.|소비자의 불만 또는 분쟁처리|개인 및 담당자의 성명, ID, E-mail, 이동전호번호 등 소비자 식별정보 및 분쟁처리 기록|3 Years| 
-|Act on The Consumer Protection in Electronic Commerce, Etc.|대금결제 및 재화 등의 공급에 관한 기록|소비자 식별정보, 계약/청약철회 기록|5 Years| 
-|Act on The Consumer Protection in Electronic Commerce, Etc.|표시/광고에 관한 기록|성명, E-mail, 상호, 사업자 등록번호, 대표번호 및 이메일|6 Months|
-|Protection of Communications Secrets Act|법원의 영장을 받아 수사기관이 요청시 제공|IP주소, 방문일시, 쿠키 등 통신사실확인자료 제공 시 필요한 로그기록자료|3 Months| 
+|Act on The Consumer Protection in Electronic Commerce, Etc.|Records related to customers’ complaints or dispute resolution|Consumer Identification Information and Records Related to Handling of Consumer Complaints or Disputes, such as Full Name (or the Name of Person in Charge), ID, Email, Mobile Phone Number, etc.|3 Years| 
+|Act on The Consumer Protection in Electronic Commerce, Etc.|Records related to payment settlement and supply of commodities, etc.|Consumer Identification Information and Records Related to Signing or Revocation of Contracts or Offers, etc.|5 Years| 
+|Act on The Consumer Protection in Electronic Commerce, Etc.|Records related to indication/advertisements|Full Name, Email, Company Name, Corporate Registration Number, CS Contact information (Phone Number and Email)|6 Months|
+|Protection of Communications Secrets Act|Providing information when requested by investigative agency with the warrant of the court|Data Log, IP Addresses, etc. that are required to be provided in order to factually verify communications data|3 Months| 
 |Use and Protection of Credit Information Act|Records related to collection, handling, and use of credit information, etc. |Identification Data for a Person or a Person in Charge including Name, Birthday, Mobile Phone Number, etc.|3 Years|
 
 >회원의 동의를 받아 보유하고 있는 거래정보에 대해 회원께서 열람을 요구하는 경우, 지체없이 해당 정보를 열람/ 확인할 수 있도록 조치합니다.
