@@ -1,25 +1,26 @@
-원스토어(주), (주)엘지유플러스, (주)케이티 (이하 “회사”라 함)가 운영하는 웹사이트 (http://dev.onestore.co.kr 이하 “웹사이트”라고 함)에서 회원에게 공동으로 제공하는 전자상거래 관련 서비스 및 기타 서비스(이하 “서비스”라 함)는 회원의 개인정보보호를 소중하게 생각하고, 회원의 개인정보를 보호하기 위하여 항상 최선을 다해 노력하고 있습니다.
+The ONEstore Developer Center website ( http://dev.onestore.co.kr , hereinafter, referred to as the “Website”), operated and provided by One store Co., Ltd., LG Uplus Corp. and KT Corp. (hereinafter, referred to as the “Company”), which supports the e-commerce related service and other services (hereinafter, referred to as the “Service”), is aware that your Personal Information is valuable.
+In order to protect your Personal Information, the Company makes its best efforts by stipulating a management policy for Personal Information which is handled as below.
 
-# 총칙 
+# General Provisions 
 
- 1. 개인정보란 생존하고 있는 개인에 관한 정보로서 당해 개인을 알아볼 수 있는 부호, 문자, 음성, 음향 및 영상 등의 정보(당해 정보만으로는 특정 개인을 알아볼 수 없는 경우에도 다른 정보와 용이하게 결합하여 알아볼 수 있는 것을 포함)를 말합니다.
- 2. 회사는 고객정보보호를 가장 소중하게 생각하며, 정보통신망 이용촉진 및 정보보호 등에 관한 법률(이하 “정보통신망법”이라 함) 및 개인정보보호법을 비롯한 모든 개인정보보호 관련 법률규정을 준수하고 있습니다.
- 3. 회사는 본 개인정보처리방침을 통하여 회원께서 제공하시는 개인정보가 어떤 용도와 방식으로 이용되고 있으며 개인정보를 효과적이고 적극적으로 보호하기 위해 회사가 노력하는 사항을 알려드립니다.
- 4. 회사는 본 개인정보처리방침을 홈페이지(dev.onestore.co.kr) 첫 화면 또는 서비스 가입 화면에 공개함으로써 회원께서 언제나 용이하게 보실 수 있도록 조치하고 있습니다.
- 5. 본 서비스의 개인정보처리방침은 관련 법률 및 관련 규정의 변경 또는 내부 운영 방침의 변경에 따라 변경될 수 있습니다. 개인정보처리방침이 변경될 경우 변경된 사항을 홈페이지를 통하여 공지함으로써 개정된 내용을 회원께서 쉽게 알아보실 수 있도록 하고 있습니다.
+1. “Personal Information” refers to the information of a living person from which the individual can be identified through marks, letters, voice, sounds, images, etc. (Including data from which alone is not sufficient to identify a specific person, but from which, if easily combined with any other information, a specific person is identifiable).
+2. The Company values the protection of the Personal Information of its Members highly, and complies with all regulations related to the protection of Personal Information, including the Act on Promotion of Information and Communications Network Utilization and Information Protection, Etc. (hereinafter “Act on Information and Communications Network”) and the Personal Information Protection Act.
+3. This Privacy Policy informs Members of the purpose and method of the use and collection of the Member’s Personal Information, and demonstrates the Company’s efforts in effectively and actively protecting the collected Personal Information.
+4. The Company discloses this Privacy Policy on the initial page of the Homepage (dev.onestore.co.kr) or Service registration page, to provide Members with easy access and review.
+5. This Privacy Policy may be modified to reflect any changes to the applicable laws and regulations, or according to changes in the Company’s internal policy. Any changes made to the Privacy Policy are announced on the Homepage in order to provide Members with easy access and review.
 
-# 개인정보의 수집 항목, 이용 목적 및 보유/이용기간 
+# Purpose of Collection and Use of Personal Information, Items Collected, and Retention Period
 
-#### 1. 개인회원
+#### 1. Individual Member 
 
-|구분 |목적 |항목 |
+|Information Type |Purpose |Items |
 |:-----:|-----|-----|
-|필수| 회원가입, 이용자 식별 및 본인여부 확인￼￼|성명, ID, PASSWORD, 생년월일, 보안질문답변, 전화번호, 이동전화번호, 국가, 주소, *본인인증 정보 
-|필수|계약 이행을 위한 연락<br> 민원 등 고객 고충 처리| E-mail, 전화번호, 이동전화번호 
-|필수|통신사실확인 등 운영업무| IP address, 방문 일시
-|필수|부정이용 방지| ID, 성명, 탈퇴일자, 탈퇴사유 
-|필수|안정적인 서비스 제공| IP address, 방문 기록, 쿠키정보 
-|선택|부가세 납부 등 세금/정산 업무| 주민등록번호, 계좌정보, 통장사본
+|Essential Information| User identification and identity verification ￼￼|Full Name, ID, Password, Birth Date, Security Question/Answer, Telephone Number, Mobile Phone Number, Country, Address, Individual Identity Authentication Information* 
+|Essential Information|Receipt and handling of complaints related to use of the service | Email, Telephone Number, Mobile Phone Number 
+|Essential Information|Operation and analysis of the user’s use of the service | IP Address, Date/Time of Visits, Web Browser Cookies
+|Essential Information|Detection of fraudulent transactions| ID, Full Name, Date of Withdrawal, Reasons for Withdrawal 
+|Essential Information|Verification of circumstances of use of service| IP Address, Date/Time of Visits, Web Browser Cookies 
+|Optional Information|Financial information for use of invoicing, tax, and payment services| Resident Registration Number, Bank Account, Copy of Bank Statement
  
 #### 2. 사업자 회원
 
