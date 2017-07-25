@@ -22,16 +22,16 @@ In order to protect your Personal Information, the Company makes its best effort
 |Essential Information|Verification of circumstances of use of service| IP Address, Date/Time of Visits, Web Browser Cookies 
 |Optional Information|Financial information for use of invoicing, tax, and payment services| Resident Registration Number, Bank Account, Copy of Bank Statement
  
-#### 2. 사업자 회원
+#### 2. Corporate Member
 
-|구분 |목적 |항목 |
+|Information Type |Purpose |Items |
 |:-----:|-----|-----|
-|필수| 이용자 식별 및 본인여부 확인|ID, PASSWORD, 보안질문답변, 국가, 상호, 사업자등록번호, 담당자 본인 인증 정보 (전화번호, 이동전화번호, 이메일 등) 
-|필수|계약 이행을 위한 연락<br>민원 등 고객 고충 처리|담당자 정보 (전화번호, 이동전화번호, 이메일) 및 대표 정보 (대표번호, 대표 이메일)
-|필수|통신사실확인 등 운영업무|IP address, 방문 일시 
-|필수|부정이용 방지|ID, 상호, 탈퇴일자, 탈퇴사유 
-|필수|안정적인 서비스 제공|￼IP address, 방문 기록, 쿠키정보 
-|선택|부가세 납부 등 세금/정산 업무|사업자등록번호, 계좌정보, 통장사본
+|Essential Information|User identification and identity verification|ID, Password, Security Question/Answer, Country, Company Name, Corporate Registration Number, Individual Identity Authentication Information of Person in Charge* (Telephone Number, Mobile Phone Number, Email and etc.) 
+|Essential Information|Receipt and handling of complaints related to use of the service|Information of Person in Charge (Telephone Number, Mobile Phone Number, Email) and Customer Service Center Contact Information (CS Center Phone Number, CS Email)
+|Essential Information|Operation and analysis of the user’s use of the service|IP Address, Date/Time of Visits 
+|Essential Information|Detection of fraudulent transactions|ID, Full Name, Date of Withdrawal, Reasons for Withdrawal 
+|Essential Information|Verification of circumstances of use of service|IP Address, Date/Time of Visits, Web Browser Cookies 
+|Optional Information|Financial information for use of invoicing, tax, and payment services|Corporate Registration Number, Bank Account, Copy of Bank Statement
 
 #### 본인 인증 정보 시 수집/이용 정보 ( 한국법에 따라 한국인 회원에만 해당 정보를 수집합니다.)
 |인증 수단|인증 시 이용 정보|인증 후 저장 정보 
