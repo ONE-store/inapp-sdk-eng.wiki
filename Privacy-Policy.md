@@ -176,22 +176,20 @@ The Company takes the following technical measures in order to protect the Membe
 * In the event a public computer is used to access the Service Homepage and the Member intends to move to another site while he/she is still logged in, or if the Member wishes to end the session of the Service, the Member must log out of the Service and shut down the applicable Homepage to appropriately end his or her session. If not, the Member’s Personal Information, such as ID or password, may be easily leaked to a third party through the browser.
 * In the event a Member’s Personal Information is lost, leaked, falsified, or damaged due to any other mistake made by an internal manager or mismanagement of technology, the Company shall immediately notify the Members of such a mistake, and take the appropriate measures and provide necessary compensation.
 
-# 의견수렴 및 불만 처리 
+# Handling of Opinions and Complaints
 
-1. 회사는 회원과의 원활한 의사소통을 위해 고객센터 등 고객상담창구를 운영하고 있으며 회원께서 문의사항이 있으실 경우 아래의 연락처로 문의하시면 언제든 성실한 답변을 받으실 수 있습니다.
- * 개인정보 관련 고객센터
-    - 개인정보처리담당자 : cscenter@onestore.co.kr
-    - 전화번호 : 이동전화 114(통신사 관계없음)  
- * 사이버상담: 본 서비스에 접속하신 후 Q&A 코너에서 상담원에게 질문을 하실 수 있습니다.
-2. E-mail이나 팩스 및 우편을 이용한 상담은 접수 후 24시간 이내에 답변이 될 수 있도록 노력하겠습니다.
-3. 기타 개인정보 침해에 관한 상담이 필요한 경우에는 한국정보보호진흥원 개인정보침해신고센터, 경찰청 사이버테러대응센터 등으로 문의하실 수 있습니다.
- * 개인정보침해신고센터 
-    - 전화: 118 
+1. The Company operates Member centers, such as the Member Satisfaction Center, for smooth communication with its Members. Should a Member have inquiries, the following contacts can be reached for a timely and sincere response.
+* Member Center Related to Personal Information
+    - Officer in charge of handling Personal Information: cscenter@tstore.co.kr
+    - Phone numbers: mobile phone 1534-01 (Free), (without telephone exchange number) 1600-6573 (Paid) 
+* Website Consultations: Inquiries can be sent to cyber consultants via the Q&A section of the Member Satisfaction Center menu in the Service.
+2. The Company shall make every effort to respond to inquiries made through email, fax or postal services within 24 hours of the receipt of such inquiries.
+3. Consultations or inquiries regarding infringement of Personal Information may be directed to the Personal Information Infringement Reporting Center of the Korea Information Security Agency, or Cyber Terror Response Center of the Korean National Police Agency
+ * Personal Information Infringement Reporting Center
+    - Telephone: 118 
     - URL: http://privacy.kisa.or.kr
- * 대검찰청 사이버범죄수사단 
-    - 전화: 02-3480-3571 
- * 경찰청 사이버테러대응센터
-    - 전화: 1566 - 0112 
+ * Cyber Terror Response Center of the Korean National Police Agency
+    - Telephone: 02-3939-112
     - URL: http://www.netan.go.kr
 
 
