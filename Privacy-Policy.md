@@ -40,20 +40,21 @@ In order to protect your Personal Information, the Company makes its best effort
 |Mobile Phone| Telecommunication Company<br>Individual’s Mobile Phone Number<br>Individual’s Birth Date<br>Individual’s Gender<br>Individual’s Full Name<br>Whether the Individual is a Local/Foreigner<br><br>※ If the Member is a minor (under 19 years old), form must be signed by a Legal Representative to sell paid apps or in-app items. Information below used for authentication in these cases:<br>Legal Representative’s Full Name<br>Legal Representative’s Birth Date<br>Legal Representative’s Gender<br>Whether the Legal Representative is a Local/Foreigner<br>Legal Representative’s Mobile Phone Number|Individual’s Birth Date<br>Individual’s Member Number<br>Registration Date and Time<br><br>※ If the Member is a minor (under 19 years old), form must be signed by a Legal Representative to sell paid apps or in-app items. Information below saved in these cases:<br>Legal Representative’s Consent<br>Legal Representative’s Full Name<br>Legal Representative’s Birth Date<br>Legal Representative’s Gender<br>Legal Representative’s Mobile Phone Number<br>Legal Representative’s Communication Company Code|
 |i-Pin|i-Pin ID<br>i-Pin Password|Individual’s Birth Date<br>Individual’s Member Number<br>Registration Date and Time<br><br>※ If the Member is a minor (under 19 years old), form must be signed by a Legal Representative to sell paid apps or in-app items. Information below saved in these cases:<br>Legal Representative’s Consent<br>Legal Representative’s Full Name<br>Legal Representative’s Birth Date|
 
-#### 보유/이용기간 
-  * 회원의 개인정보는 본 서비스 회원께 서비스를 제공하는 기간 동안에 보유 및 이용되고, 회원 탈퇴 시 수집된 개인의 정보가 열람 또는 이용될 수 없도록 파기 처리되거나 개인정보 유효기간 도래 시까지 보관합니다. 다만, 회원 재가입, 임의 해지 등을 반복적으로 행함으로써 본 서비스가 제공하는 할인쿠폰, 이벤트 혜택 등의 경제상의 이익을 불법 편법적으로 수취하거나 이 과정에서 명의도용 등의 행위가 발생하는 것을 방지하기 위한 목적 및 서비스 제공과 관련된 각종 문의사항에 응대하기 위해 회원 탈퇴 후 1개월 동안 회원가입 시 동의하신 회원의 개인정보를 보관합니다. 또한, 관계법령의 규정에 의하여 보존할 필요성이 있는 경우에는 관계법령에 따라 보존합니다. 유효기간이라 함은 일정기간(1년) 서비스를 이용하지 않은 경우로써, 탈퇴 등의 조치가 적용됩니다. 
-  * 회원의 개인정보는 회원의 본 서비스 회원 탈퇴 이후에도 상법 및 ‘전자상거래 등에서의 소비자보호에 관한 법률(이하 ‘전자상거래법’이라 함), 전자금융거래법, 여신전문금융업법 국세기본법, 법인세법, 부가가치세법 등 관계법령에 따라 보존할 필요가 있는 경우에는 회사는 관계법령에서 정한 기간 동안 회원정보를 보관합니다. 이 경우 회사는 보관하는 정보를 그 보관의 목적으로만 이용하며 상세 항목 및 각 보유기간은 다음과 같습니다
+#### Retention Period
+  * The Member’s Personal Information shall be retained and used only during the Service period. The Personal Information shall be destroyed or stored until the time of membership withdrawal or the expiry date of Personal Information* in order to prevent access to or use of the Personal Information thereafter; provided, however, in the event that such Personal Information does not need to be retained and kept in accordance with applicable Korean laws and regulations or for the purpose of preventing the illegal or expedient receiving of economic interests such as discount coupons, event benefits, etc. provided by the Service through repetitive subscription and termination of membership of the Service, or any illegal acts in relation thereto, such as the illegal use of another individual’s name, the Personal Information that was provided during member subscription shall be retained for one (1) month from the date of withdrawal of membership.
+The expiry date of Personal Information refers to the case that the Service has not been used for a certain amount of time (one (1) year). After this period, any action such as membership withdrawal will be applied.
+* In cases where your Personal Information should be retained, even in cases where a Member has already terminated the Service, in accordance with the relevant laws below, the Company will store such information for the period set forth in the relevant laws, such as the Commercial Act, the Act on the Consumer Protection in Electronic Commerce, Etc. (hereafter referred to as the “E-Commerce Act”), the Electronic Financial Transactions Act, the Specialised Credit Financial Business Act, the Framework Act on National Taxes, the Corporate Tax Act, the Value-Added Tax Act, etc. The Personal Information may be retained for a period of time specified in the law or regulation; provided that access to and use of the Personal Information shall be limited to the applicable reason. The retention periods are as follows:
  
-|관련 법률 |목적 |수집항목 |보유기간 |
+|The relevant laws |Purpose |Items |Period |
 |:-----:|-----|-----|-----|
-|국세기본법<br>(정산, 민감정보 기록)|소득세의 원천징수 의무를 수행하기 위하여 필요한 장부 및 증거서류 (국세기본법 제85조의3)|성명, 국가, 주민등록번호, 사업자등록번호 등 개인 및 사업자 식별 정보 | 5년 |
-|국세기본법<br>(정산, 민감정보 기록)|국세 부과 제척기간 계산 (국세기본법 제26조의2 1항)|계좌정보, 통장사본 등 국세 증빙자료|5년 |
-|국세기본법<br>(정산, 민감정보 기록)|국세징수권 등 소멸시효 계산 (국세기본법 제27조)|대금 결제 등 과세표준과 세액의 신고자료|국세(10년)<br>그 외(5년)|
-|전자상거래등에서의 소비자보호에 관한 법률 (거래기록)|소비자의 불만 또는 분쟁처리|개인 및 담당자의 성명, ID, E-mail, 이동전호번호 등 소비자 식별정보 및 분쟁처리 기록|3년| 
-|전자상거래등에서의 소비자보호에 관한 법률 (거래기록)|대금결제 및 재화 등의 공급에 관한 기록|소비자 식별정보, 계약/청약철회 기록|5년| 
-|전자상거래등에서의 소비자보호에 관한 법률 (거래기록)|표시/광고에 관한 기록|성명, E-mail, 상호, 사업자 등록번호, 대표번호 및 이메일|6개월 |
-|통신비밀보호법<br>(통신사실확인자료)|법원의 영장을 받아 수사기관이 요청시 제공|IP주소, 방문일시, 쿠키 등 통신사실확인자료 제공 시 필요한 로그기록자료|3개월| 
-|신용정보의 이용 및 보호에 관한 법률 (본인확인 자료)|신용정보의 수집/처리 및 이용 등에 관한 기록|본인 및 담당자의 성명, 생년월일, 이동전화번호 등 본인확인 자료|3년|
+|Framework Act on National Taxes|Allowing a withholding agent to carry out withholding duty by handling data, including Personal Information.|Individual and Business Identifications including Name, Country, Resident Registration Number, Business Registration Number, etc.|5 years|
+|Framework Act on National Taxes|Calculating the exclusion period on imposition of national tax|Proofs of National Tax, including Account Information, Copy of Bank Book, etc.|5 years|
+|Framework Act on National Taxes|Calculating the extinctive prescription such as authority to collect national tax, etc. |Report of the Tax Base and the Tax Amount, such as Price Settlements, etc. |10 years for National tax over 500 million(KRW)<br>5 years in other cases|
+|Act on The Consumer Protection in Electronic Commerce, Etc.|소비자의 불만 또는 분쟁처리|개인 및 담당자의 성명, ID, E-mail, 이동전호번호 등 소비자 식별정보 및 분쟁처리 기록|3 Years| 
+|Act on The Consumer Protection in Electronic Commerce, Etc.|대금결제 및 재화 등의 공급에 관한 기록|소비자 식별정보, 계약/청약철회 기록|5 Years| 
+|Act on The Consumer Protection in Electronic Commerce, Etc.|표시/광고에 관한 기록|성명, E-mail, 상호, 사업자 등록번호, 대표번호 및 이메일|6 Months|
+|Protection of Communications Secrets Act|법원의 영장을 받아 수사기관이 요청시 제공|IP주소, 방문일시, 쿠키 등 통신사실확인자료 제공 시 필요한 로그기록자료|3 Months| 
+|Use and Protection of Credit Information Act|Records related to collection, handling, and use of credit information, etc. |Identification Data for a Person or a Person in Charge including Name, Birthday, Mobile Phone Number, etc.|3 Years|
 
 >회원의 동의를 받아 보유하고 있는 거래정보에 대해 회원께서 열람을 요구하는 경우, 지체없이 해당 정보를 열람/ 확인할 수 있도록 조치합니다.
 
