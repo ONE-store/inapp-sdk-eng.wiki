@@ -122,6 +122,7 @@ The Company shall destroy, in accordance with the retention and usage periods, t
 1. Procedure and Point of Time of Destruction<br>
 Upon the accomplishment of the purposes, such as at the termination of the Service, any information that was provided by the Member for subscription to the Service, or for any other reason, shall be disposed of after the retention period of the applicable internal policies and regulations (please refer to the above “Retention/Use Period of Personal Information”). If there are no remaining claim-obligation relationships, the Personal Information collected and electronically managed at the time of Service subscription shall be immediately deleted upon the point of withdrawal of membership.
 However, for Member response and cooperation with investigative authorities regarding delinquent users, the Personal Information shall be kept for twelve (12) months after the termination of the membership, and shall be completely deleted thenceforth.
+
 2. Method of Destruction<br>
 Personal Information recorded on paper shall be disposed of by shredding using a shredder, burning, and melting using chemicals, while Personal information recorded on electronic files shall be unrecoverable destroyed using appropriate technological means.
 
@@ -163,9 +164,9 @@ The Company takes the following technical measures in order to protect the Membe
 * For the sound protection of Personal Information, the Company operates its major systems and equipment after obtaining certifications from external professional establishments regarding its system for information protection and management.
 * The Company establishes the necessary procedures for accessing and managing the Members’ Personal Information, and requires that its employees understand and comply with such procedures.
 * The Company limits the number of personnel authorized to access the Members’ Personal Information to a minimum. Such limited personnel are as follows:
-**Persons who conduct marketing operations directed at Members
-**Persons who carry out the management of the Personal Information such as Personal Information Managers and officers
-**Persons who inevitably need to handle the Personal Information due to other job duties
+- Persons who conduct marketing operations directed at Members
+- Persons who carry out the management of the Personal Information such as Personal Information Managers and officers
+- Persons who inevitably need to handle the Personal Information due to other job duties
 * The Company establishes the procedures necessary for accessing and managing the Members’ Personal Information, and requires that its employees understand and comply with said procedures; internal and outsourced education is provided on a regular basis to employees who handle Personal Information, in order to support the acquisition of new security technology and knowledge on Personal Information protection.
 * Hand-over procedures for those handling Personal Information are thoroughly conducted in a security-enhanced environment, and individual responsibility for the infringement of Personal Information upon entering or leaving the Company is clearly set out.
 * Computer and data storage rooms, etc., are designated as restricted areas and physical/logical access thereto is restricted.
@@ -201,7 +202,7 @@ The Company takes the following technical measures in order to protect the Membe
 
 | | (c)KT | (c)LG U+ | One store Co., Ltd. |
 |-----|-----|-----|-----|
-|Head of Personal Information Protection | Kim Hakjun VP<br>email: 1store@kt.com<br><br>phone: KT carrier users 100+call button(free) | Choi Chang-guk<br>email : store@lguplus.co.kr<br>phone: 114(mobile)  |  Kang Jungyu Director<br>email: cscenter@onestore.co.kr<br>phone: 1600-6573(free)
+|Head of Personal Information Protection | Kim Hakjun VP<br>email: 1store@kt.com<br>phone: KT carrier users 100+call button(free) | Choi Chang-guk<br>email : store@lguplus.co.kr<br>phone: 114(mobile)  |  Kang Jungyu Director<br>email: cscenter@onestore.co.kr<br>phone: 1600-6573(free)
 |Personal Information Manager| Lee Pilguk<br>email : 1store@kt.com<br>phone: KT carrier users 100+call button(paid)  | Seo Sangtae<br>email: store@lguplus.co.kr<br>phone: 114(mobile) | Park Yunhye<br>email: cscenter@onestore.co.kr<br>phone: 1600-6573(paid)
 
 
