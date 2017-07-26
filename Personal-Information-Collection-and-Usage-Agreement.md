@@ -18,7 +18,7 @@ The Company, (c)ONEstore, KT(c) and LG Uplus(c), carries out service contract, p
 |Authentication Method|Information Used for Authentication|Information Saved After Authentication
 |:-----:|-----|-----|
 |Mobile Phone|* Telecommunication Company<br>* Individual’s Mobile Phone Number<br>* Individual’s Birth Date<br>* Individual’s Gender<br>* Individual’s Full Name<br>* Whether the Legal Representative is a Local/Foreigner<br>※ If the member is a minor (under 19 years old), form shall be signed by legal Representative to sell the  paid apps or in-app items:<br>* Legal Representative’s Full Name<br>* Legal Representative’s Birth Date<br>* Legal Representative’s Gender<br>* Whether the Legal Representative is a Local/Foreigner<br>* Legal Representative’s Mobile Phone Number|* Individual’s Birth Date<br>* Individual’s Member Number<br>* Registration Date and Time<br>※ If the member is a minor (under 19 years old), form shall be signed by legal Representative to sell the  paid apps or in-app items:<br>* Legal Representative’s Consent<br>* Legal Representative’s Full Name<br>* Legal Representative’s Birth Date<br>* Legal Representative’s Gender<br>* Legal Representative’s Mobile Phone Number<br>* Communication Company Code
-|i-Pin|*i-Pin ID<br>* i-Pin Password|* Individual’s Birth Date<br>* Individual’s Member Number<br>* Registration Date and Time<br>※ If the member is a minor (under 19 years old), form shall be signed by legal Representative to sell the  paid apps or in-app items:<br>* Legal Representative’s Consent<br>* Legal Representative’s Full Name<br>* Legal Representative’s Birth Date
+|i-Pin|* i-Pin ID<br>* i-Pin Password|* Individual’s Birth Date<br>* Individual’s Member Number<br>* Registration Date and Time<br>※ If the member is a minor (under 19 years old), form shall be signed by legal Representative to sell the  paid apps or in-app items:<br>* Legal Representative’s Consent<br>* Legal Representative’s Full Name<br>* Legal Representative’s Birth Date
 
 > The following information may be generated and collected during use of the Service or business operations: Records on Service usage, including suspension and termination
 
@@ -28,17 +28,26 @@ The Company, (c)ONEstore, KT(c) and LG Uplus(c), carries out service contract, p
 * Used for the calculation service and retaining of the records of ecommerce transactions.
 * Used for service/event planning and to provide an optimized Service according to user type and country interest.
 
-|관련 법률 |목적 |수집항목 |보유기간
-|:-----:|-----|-----|-----|
-|국세기본법<BR>(정산, 민감정보 기록)|세법에 따른 원천징수의무자는 원천징수 사무를 수행하기 위하여 개인정보가 포함된 자료를 처리함 |성명, 국가, 주민등록번호, 사업자등록번호 등 개인 및 사업자 식별 정보|10년
-||국세 부과 제척기간 계산|계좌정보, 통장사본 등 국세 증빙자료|10년
-||국세징수권 등 소멸시효 계산|대금 결제 등 과세표준과 세액의 신고자료|국세(10년)<br> 그 외(5년)
-|전자상거래등에서의 소비자보호에 관한 법률(거래기록)|소비자의 불만 또는 분쟁처리|개인 및 담당자의 성명, ID, E-mail, 이동전호번호 등 소비자 식별정보 및 분쟁처리 기록|3년
-||대금결제 및 재화 등의 공급에 관한 기록|소비자 식별정보, 계약/청약철회 기록|5년
-||표시/광고에 관한 기록|성명, E-mail, 상호, 사업자 등록번호, 대표번호 및 이메일|6개월
-|통신비밀보호법(통신사실확인자료)|법원의 영장을 받아 수사기관이 요청시 제공|IP주소, 방문일시, 쿠키 등 통신사실확인자료 제공 시 필요한 로그기록자료|3개월
-|신용정보의 이용 및 보호에 관한 법률(본인확인 자료)|신용정보의 수집/처리 및 이용 등에 관한 기록|본인 및 담당자의 성명, 생년월일, 이동전화번호 등 본인확인 자료|3년
 
-# 동의 거부권 및 거부 시 불이익 사항 
+# Retention/Use Period of Personal Information 
 
-고객님께서는 동의거부 권리가 있으며, 동의거부 시 ONE 스토어 개발자센터 가입이 불가합니다.
+1. The customer’s Personal Information shall be retained and used only during the Service period. The Personal Information shall be destroyed upon membership withdrawal in order to prevent access to or use of the Personal Information thereafter; provided, however in event that such Personal Information does not need to be retained and kept in accordance with applicable Korean laws and regulations or for the purpose of preventing the illegal or expedient receiving of economic interests such as discount coupons, event benefits, etc. provided by the Service through repetitive subscription and termination of membership of the Service, or any illegal acts in relation thereto such as the illegal use of another individual’s name, the Personal Information that was provided during member subscription shall be retained for twelve (12) month from the date of withdrawal of membership.
+2. In the event that it is necessary to retain Personal Information, even the customer already terminated the Service, in accordance with applicable Korean laws and regulations such as the Commercial Code, regulations regarding the protection of consumers in electronic commerce (hereafter referred to as the “E-Commerce  Act”), the Electronic Financial Transactions Act, the Specialized Credit Financial Business Act, the Framework Act on National Taxes, the Corporate Tax Act, the Value-Added Tax Act, etc., the Personal Information may be retained for a period of time specified in the law or regulation; provided that access to and use of the Personal Information shall be limited to the applicable reason. The retention periods are as follows:
+# 1. If a consent for retention has been separately obtained, the Personal Information shall be retained for the promised period of time.
+Log records, IP address, etc. needed for the provision of data confirming telecommunication: 3 months (Communications Privacy Act)
+Records related to indication/advertisements: 6 months (Electronic Commercial Code)
+Records related to signing or revocation of contracts or offers, etc.: 5 year (Electronic Commercial Code)
+Records related to payments and supply of goods, etc.: 5 years (Electronic Commercial Code)
+Records related to handling of consumer complaints or disputes: 3 years (Electronic Commercial Code)
+Records related to credit information collection/handling and use: 3 years (Regulations regarding credit information use and protection)
+
+3. In the event that the customer requests to view the transaction information that is kept by the Company with the customer’s consent, the company shall promptly take the necessary measures to allow the customer to view and check the information.
+
+
+# Veto and Disadvantage
+
+People have right to disagree with the way we collect and process personal information. If you choose not to provide the information we request, you may be unable to use some of our services.
+
+# Language
+
+The parties hereto acknowledge that this Privacy Policy is originally written in the Korean language and this is an English translation of such Korean Privacy Policy, provided for your convenience only. If any discrepancy exists between the Korean and English versions, the Korean version will control.
