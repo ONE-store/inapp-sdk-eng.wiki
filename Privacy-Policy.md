@@ -201,8 +201,8 @@ The Company takes the following technical measures in order to protect the Membe
 
 | | (c)KT | (c)LG U+ | One store Co., Ltd. |
 |-----|-----|-----|-----|
-|Head of Personal Information Protection | Kim Hakjun VP<br>email: 1store@kt.com<br>phone: KT carrier users 100+call button(free) | Choi Chang-guk<br>email : store@lguplus.co.kr<br>phone: 114(mobile)  |  Kang Jungyu Director<br>email: cscenter@onestore.co.kr<br>phone: 1600-6573(free)
-|Personal Information Manager| Lee Pilguk<br>email : 1store@kt.com<br>phone: KT carrier users 100+call button(paid)  | Seo Sangtae<br>email: store@lguplus.co.kr<br>phone: 114(mobile) | Park Yunhye<br>email: cscenter@onestore.co.kr<br>phone: 1600-6573(paid)
+|Head of Personal Information Protection | Kim Hakjun VP<br>* email: 1store@kt.com<br>* phone: KT carrier users 100+call button(free) | Choi Chang-guk<br>* email : store@lguplus.co.kr<br>* phone: 114(mobile)  |  Kang Jungyu Director<br>* email: cscenter@onestore.co.kr<br>* phone: 1600-6573(free)
+|Personal Information Manager| Lee Pilguk<br>* email : 1store@kt.com<br>* phone: KT carrier users 100+call button(paid)  | Seo Sangtae<br>* email: store@lguplus.co.kr<br>* phone: 114(mobile) | Park Yunhye<br>* email: cscenter@onestore.co.kr<br>* phone: 1600-6573(paid)
 
 
 # Transmission of Advertising Information 
