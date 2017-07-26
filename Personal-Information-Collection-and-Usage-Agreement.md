@@ -13,7 +13,7 @@ The Company, (c)ONEstore, KT(c) and LG Uplus(c), carries out service contract, p
 |Corporate Member|Essential Information|ID, Password, Security Question/Answer, Country, Company Name, Corporate Registration Number, IP Address, Date/ Time of Visit, Information of Person in Charge (Full Name, Mobile Phone Number, Email, Telephone Number)
 |Corporate Member|Optional Information|Primary Telephone Number, Primary Email, Bank Account, Bank account statement 
 
-## Individual Identity Authentication Information (only applied to Korean Members)
+> Individual Identity Authentication Information (only applied to Korean Members)
 
 |Authentication Method|Information Used for Authentication|Information Saved After Authentication
 |:-----:|-----|-----|
