@@ -5,6 +5,7 @@ The Company, (c)ONEstore, KT(c) and LG Uplus(c), carries out service contract, p
 
 ## 1. Personal Information Collected 
 * The Company collects and uses the Personal Information as follows:
+
 |Member Type|Information Type|Collected Information|
 |:-----:|-----|-----|
 |Individual Member|Essential Information￼￼|Full Name, ID, Password, Email, Birth Date, Security Question/Answer, Country, Address, Telephone Number, Mobile Phone Number, IP Address, Date/Time of Visit
