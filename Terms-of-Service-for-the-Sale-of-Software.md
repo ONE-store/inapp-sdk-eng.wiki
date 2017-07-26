@@ -18,16 +18,16 @@ Any matters not stipulated in the TOS shall be governed in accordance with appli
 # Article 4 (Definitions) 
 
  1. The capitalized terms used in this TOS shall have the following meanings respectively ascribed thereto:
-   1) "Service”: The mail order sales mediation services or related information provision/distribution services rendered by the Company so that the user can purchase the product or service such as digital contents in accordance with this TOS on olleh market, T store and U+store, the e-commerce transaction services each operated by the Company(hereinafter, “the Store”) or commercial transaction service, etc. designated by the Company.
-   2) "Product, etc": The product or any related service such as computer program works or digital contents registered by the Member on Website or the Store for sales or transmission in accordance with the form commonly provided by the Company.
-   3) "Member": A natural person or legal entity that has consented to the TOS by accessing the Website and obtaining an ID (unique number) and Password in order to gain use of the Service.
-   4) "ID (Unique Number)": A combination of letters (in the English alphabet) and numbers selected by the Member and approved by the Company for the identification of the Member and the use of the Service.
-   5) "Password": A combination of letters and numbers set up by the Member to protect the information of the Member.
-   6) "Operator": A person appointed by the Company to support the overall management and smooth operation of the Service.
-   7) "Postings": Any sign, letter, sound, image, moving image, writing or other type of information including pictures, other files, and links posted in the Service by the Members in connection with the Member’s use of the Service.
-   8) "SMS Authentication": Verifying the mobile operator that the customer trying an authentication signed up for by sending a SMS with a random set of numbers to the customer’s mobile phone, and having the customer register the said numbers on the Website.
-   9) "Identity Authentication": Confirming whether the name and information with which the identity can be certified (or a company name and business registration number for a Member that is a business-operator) of the Member coincide.
-   10) "Service Fee": The fee charged on the Member by the Company in return for the use of the Service providing, verifying and distributing related information to the Purchaser who purchased the Product, etc. through the Service.
+ - 1) "Service”: The mail order sales mediation services or related information provision/distribution services rendered by the Company so that the user can purchase the product or service such as digital contents in accordance with this TOS on olleh market, T store and U+store, the e-commerce transaction services each operated by the Company(hereinafter, “the Store”) or commercial transaction service, etc. designated by the Company.
+ - 2) "Product, etc": The product or any related service such as computer program works or digital contents registered by the Member on Website or the Store for sales or transmission in accordance with the form commonly provided by the Company.
+ - 3) "Member": A natural person or legal entity that has consented to the TOS by accessing the Website and obtaining an ID (unique number) and Password in order to gain use of the Service.
+ - 4) "ID (Unique Number)": A combination of letters (in the English alphabet) and numbers selected by the Member and approved by the Company for the identification of the Member and the use of the Service.
+ - 5) "Password": A combination of letters and numbers set up by the Member to protect the information of the Member.
+ - 6) "Operator": A person appointed by the Company to support the overall management and smooth operation of the Service.
+ - 7) "Postings": Any sign, letter, sound, image, moving image, writing or other type of information including pictures, other files, and links posted in the Service by the Members in connection with the Member’s use of the Service.
+  - 8) "SMS Authentication": Verifying the mobile operator that the customer trying an authentication signed up for by sending a SMS with a random set of numbers to the customer’s mobile phone, and having the customer register the said numbers on the Website.
+ - 9) "Identity Authentication": Confirming whether the name and information with which the identity can be certified (or a company name and business registration number for a Member that is a business-operator) of the Member coincide.
+ - 10) "Service Fee": The fee charged on the Member by the Company in return for the use of the Service providing, verifying and distributing related information to the Purchaser who purchased the Product, etc. through the Service.
  2. The capitalized terms used herein are subject to the laws and regulations and the respective Service guidelines, unless otherwise specified under Section 1 of this Article.
 
 # Article 5 (Effect)
