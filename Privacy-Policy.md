@@ -193,60 +193,31 @@ The Company takes the following technical measures in order to protect the Membe
     - URL: http://www.netan.go.kr
 
 
-# 개인정보관리 책임자 및 담당자 
+# Personal Information Managers and Officers
 
-1. 회사는 회원의 개인정보보호를 매우 소중하게 생각하며, 회원의 개인정보가 훼손, 침해 또는 누설되지 않도록 최선을 다하고 있습니다. 그러나 기술적인 보완조치를 했음에도 불구하고, 해킹 등 기본적인 네트워크상의 위험성에 의해 발생하는 예기치 못한 사고로 인한 정보의 훼손 및 방문자가 작성한 게시물에 의한 각종 분쟁에 관해서는 책임이 없습니다.
-2. 회원의 개인정보보호 관련 문의 시 고객센터에서 신속하고 성실하게 답변을 드리도록 하고 있습니다. 또한 회원이 본 서비스의 개인정보보호 담당자와 연락을 원하실 경우 아래의 연락처 또는 E-mail로 연락을 주시면 개인정보 관련 문의사항에 대하여 신속하고 성실하게 답변해 드리겠습니다. 
+1. The Company values the protection of the Personal Information of its Members, and strives to prevent damages, infringements, or leakages of the Personal Information. However, the Company shall not be liable for any damages to information incurred from unexpected accidents caused by basic network risks such as hacking, despite the fact that necessary technical protection measures were taken, nor for any disputes that may occur from postings made by visitors.
+2. The Member Satisfaction Center of this Service shall respond to any inquiries related to Personal Information protection in a timely and accurate manner. In addition, if the Member wishes to contact the personnel in charge of Personal Information protection, the Member can contact the following personnel via email for a timely and sincere response:
 
-| | (주)케이티 |(주)엘지유플러스 |원스토어(주)|
+| | (c)KT | (c)LG U+ | One store Co., Ltd. |
 |-----|-----|-----|-----|
-|개인정보보호 책임자<br>(=개인정보보호 총괄책임자) | 김학준 상무<br>이메일: 1store@kt.com<br>전화번호: KT 이동전화 100+통화(무료) | 최창국 담당<br>이메일 : store@lguplus.co.kr<br>전화번호: 114(이동전화) | 강준규 본부장<br>이메일: cscenter@onestore.co.kr<br>전화번호: 국번없이 1600-6573(유료)
-|개인정보보호 담당자| 이필국 과장<br>이메일 : 1store@kt.com전화번호: KT 이동전화 100+통화(무료) | 서상태 팀장<br>이메일: store@lguplus.co.kr<br>전화번호: 114(이동전화) | 박윤혜 매니저<br>이메일: cscenter@onestore.co.kr<br>전화번호: 국번없이 1600-6573(유료)
+|Head of Personal Information Protection | Kim Hakjun VP<br>email: 1store@kt.com<br><br>phone: KT carrier users 100+call button(free) | Choi Chang-guk<br>email : store@lguplus.co.kr<br>phone: 114(mobile)  |  Kang Jungyu Director<br>email: cscenter@onestore.co.kr<br>phone: 1600-6573(free)
+|Personal Information Manager| Lee Pilguk<br>email : 1store@kt.com<br>phone: KT carrier users 100+call button(paid)  | Seo Sangtae<br>email: store@lguplus.co.kr<br>phone: 114(mobile) | Park Yunhye<br>email: cscenter@onestore.co.kr<br>phone: 1600-6573(paid)
 
 
-# 광고성 정보 전송 
+# Transmission of Advertising Information 
 
-1. 회사는 고객의 사전 동의 없이 영리목적의 광고성 정보를 전송하지 않습니다.
-2. 회사는 신상품이나 이벤트 정보안내 등 고객 지향적인 마케팅을 수행하기 위하여 광고성 정보를 E-mail으로 전송하는 경우에는 광고성 정보 전송에 대한 고객의 사전 동의를 득하고 E-mail의 제목란 및 본문란에 아래와 같이 고객이 광고성 정보임을 쉽게 알아 볼 수 있도록 조치합니다. 
-  * E-mail의 제목란 : '(광고)' 또는 '(성인광고)'라는 문구를 제목란의 처음에 빈칸 없이 한글로 표시하고 이어서 E-mail 본문란의 주요 내용을 표시합니다.  
-3. 광고수신에 동의한 고객에게 팩스, 이동전화 문자메시지 전송 등 E-mail 이외의 방법을 통해 영리목적의 광고성 정보를 전송하는 경우에도 전송자의 명칭을 표기하는 등 필요한 조치를 취합니다.
+1. The Company shall not transmit any advertising information for profit-making purposes without the prior consent of the Member.
+2. In the event the Company transmits advertisements via email for the purpose of carrying out Member-oriented marketing, such as to promote new products or events, prior Member consent regarding the transmission of advertisements shall be obtained, and measures such as below shall be taken in the email’s subject and body in order to ensure easy recognition by the Member that the email contains advertising information.
+* Email Subject: The phrases “(Advertisement)” or “(Adult Advertisement)” shall be the first letters to appear, without any preceding spacing, in the email’s subject line, and the corresponding content shall be included in the body of the email.
+3. In the event that the advertising information for profit-making purposes is transmitted to consenting Members through methods other than fax, mobile phone SMS, or email, the transmitter shall take necessary measures, such as marking the transmitted information with the transmitter’s name.
  
-# 고지의무 
+# Obligation to Notify 
 
-현 개인정보처리방침은 2009년 6월 30일에 제정되었으며 정부의 정책 또는 보안기술의 변경에 따라 내용의 추가, 삭제 및 수정이 있을 경우에는 개정 최소 7일 전부터 홈페이지의 '공지'란을 통해 고지할 것입니다.
+This Privacy Policy was enacted on June 30, 2009. Any additions, deletions, or revisions of the Privacy Policy in accordance with changes in government policy or security technology shall be announced in the “[Public Announcement]” section of the Homepage at least seven (7) days prior to the effective date thereof.
 
-[부칙]
-본 개인정보처리방침은 2016년 12월 26일부터 시행합니다.
+# Language
 
-# 개정이력
+The parties hereto acknowledge that this Privacy Policy was originally written in the Korean language and this is an English translation of such Korean Privacy Policy, provided for your convenience only. If any discrepancy exists between the Korean and English versions, the Korean version will take precedence.
 
-[2009.09.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20090901)<br>
-[2009.10.16](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20091016)<br>
-[2010.01.27](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20100127)<br>
-[2010.02.10](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20100210)<br>
-[2010.08.31](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20100831)<br>
-[2010.10.14](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20101014)<br>
-[2010.12.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20101201)<br>
-[2010.12.21](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20101221)<br>
-[2011.01.14](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20110114)<br>
-[2011.05.31](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20110531)<br>
-[2011.10.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20111001)<br>
-[2012.02.22](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20120222)<br>
-[2012.04.27](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20120427)<br>
-[2012.10.10](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20121010)<br>
-[2012.12.18](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20121218)<br>
-[2013.02.18](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20130218)<br>
-[2013.04.24](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20130424)<br>
-[2013.07.03](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20130703)<br>
-[2013.09.05](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20130905)<br>
-[2014.02.10](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20140210)<br>
-[2014.03.07](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20140307)<br>
-[2014.06.23](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20140623)<br>
-[2014.08.07](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20140807)<br>
-[2015.04.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20150401)<br>
-[2015.07.17](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20150717)<br>
-[2016.03.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20160301)<br>
-[2016.05.20](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20160520)<br>
-[2016.08.12](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20160812)<br>
-
-
+**[Supplementary Provision]**
+(Date of Enforcement) These TOS shall be effective as of 26 December, 2016
