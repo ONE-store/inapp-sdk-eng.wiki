@@ -42,7 +42,7 @@ Any matters not stipulated in the TOS shall be governed in accordance with appli
 3. A. The Applicant will consent to the TOS, and fill out the following information, such as personal information, in the application form provided by the Company:
 
 - 1) Mandatory items for an individual Member
-* Name 
+** Name 
 * ID (unique number) and Password 
 *Mobile phone number 
 * SMS Authentication number 
