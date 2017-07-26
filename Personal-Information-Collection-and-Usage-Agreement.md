@@ -1,40 +1,32 @@
-# 개인정보 수집 / 이용 동의
-(주)원스토어, (주)케이티, (주)엘지유플러스 주식회사 귀중
+# Information we collect and how we process it
+The Company, (c)ONEstore, KT(c) and LG Uplus(c), carries out service contract, provides various services including payment, member management, marketing, and advertisement, and collects customer information as follows.
 
-# __개인정보 수집 / 이용 목적 및 수집항목__
+# Items Collected and Purpose for Collection and Use of Personal Information
 
-## 1. 개인회원
-|구분|목적|항목 |
+## 1. Personal Information Collected 
+* The Company collects and uses the Personal Information as follows:
+|Member Type|Information Type|Collected Information|
 |:-----:|-----|-----|
-|필수|회원가입, 이용자 식별 및 본인여부 확인￼￼|성명, ID, PASSWORD, 생년월일, 보안질문답변, 전화번호, 이동전화번호, 국가, 주소, *본인인증 정보
-|필수|계약 이행을 위한 연락,민원 등 고객 고충 처리| E-mail, 전화번호, 이동전화번호
-|필수|통신사실확인 등 운영업무| IP address, 방문 일시
-|필수|부정이용 방지| ID, 성명, 탈퇴일자, 탈퇴사유
-|필수|안정적인 서비스 제공| IP address, 방문 기록, 쿠키정보
+|Individual Member|Essential Information￼￼|Full Name, ID, Password, Email, Birth Date, Security Question/Answer, Country, Address, Telephone Number, Mobile Phone Number, IP Address, Date/Time of Visit
+|Individual Member|Optional Information |Resident Registration Number, Bank Account 
+|Corporate Member|Essential Information|ID, Password, Security Question/Answer, Country, Company Name, Corporate Registration Number, IP Address, Date/ Time of Visit, Information of Person in Charge (Full Name, Mobile Phone Number, Email, Telephone Number)
+|Corporate Member|Optional Information|Primary Telephone Number, Primary Email, Bank Account, Bank account statement 
 
+## Individual Identity Authentication Information (only applied to Korean Members)
 
-## 2. 사업자 회원
-
-|구분|목적|항목|
+|Authentication Method|Information Used for Authentication|Information Saved After Authentication
 |:-----:|-----|-----|
-| 필수 |이용자 식별 및 본인 여부 확인 | ID, PASSWORD, 보안질문답변, 국가, 상호, 사업자등록번호, *담당자 본인 인증 정보 (전화번호, 이동전화번호, 이메일 등)|
-| 필수 |계약 이행을 위한 연락<br> 민원 등 고객 고충 처리|담당자 정보 (전화번호, 이동전화번호, 이메일) 및 대표 정보 (대표번호, 대표 이메일)
-| 필수 |통신사실확인 등 운영업무|IP address, 방문 일시
-| 필수 |부정이용 방지|ID, 상호, 탈퇴일자, 탈퇴사유
-| 필수 |안정적인 서비스 제공|￼IP address, 방문 기록, 쿠키정보
+|Mobile Phone|* Telecommunication Company<br>* Individual’s Mobile Phone Number<br>* Individual’s Birth Date<br>* Individual’s Gender<br>* Individual’s Full Name<br>* Whether the Legal Representative is a Local/Foreigner<br>※ If the member is a minor (under 19 years old), form shall be signed by legal Representative to sell the  paid apps or in-app items:<br>* Legal Representative’s Full Name<br>* Legal Representative’s Birth Date<br>* Legal Representative’s Gender<br>* Whether the Legal Representative is a Local/Foreigner<br>* Legal Representative’s Mobile Phone Number|* Individual’s Birth Date<br>* Individual’s Member Number<br>* Registration Date and Time<br>
+※ If the member is a minor (under 19 years old), form shall be signed by legal Representative to sell the  paid apps or in-app items:<br>* Legal Representative’s Consent<br>* Legal Representative’s Full Name<br>* Legal Representative’s Birth Date<br>* Legal Representative’s Gender<br>* Legal Representative’s Mobile Phone Number<br>* Communication Company Code
+|i-Pin|*i-Pin ID<br>* i-Pin Password|* Individual’s Birth Date<br>* Individual’s Member Number<br>* Registration Date and Time<br>※ If the member is a minor (under 19 years old), form shall be signed by legal Representative to sell the  paid apps or in-app items:<br>* Legal Representative’s Consent<br>* Legal Representative’s Full Name<br>* Legal Representative’s Birth Date
 
+> The following information may be generated and collected during use of the Service or business operations: Records on Service usage, including suspension and termination
 
-## 3. 본인 인증 정보 시 수집/이용 정보 : 한국법에 따라 한국인 회원에만 해당 정보를 수집합니다.
-
-|인증 수단|인증 시 이용 정보|인증 후 저장 정보
-|:-----:|-----|-----|
-|휴대폰| 이동통신사<br>이동전화번호<br>본인 생년월일<br>성별<br>이름<br>내외국인 여부| 본인 생년월일<br>본인 회원번호<br>등록일시
-|아이핀| 아이핀 ID<br>아이핀 Password|본인 생년월일<br>본인 회원번호<br>등록일시
-
-
-## 4. 보유/이용기간
-  * 회원의 개인정보는 본 서비스 고객님께 서비스를 제공하는 기간 동안에 보유 및 이용되고, 회원 탈퇴 시 수집된 개인의 정보가 열람 또는 이용될 수 없도록 파기 처리되거나 개인정보 유효기간 도래 시까지 보관합니다. 다만, 회원 재가입, 임의 해지 등을 반복적으로 행함으로써 본 서비스가 제공하는 할인쿠폰, 이벤트 혜택 등의 경제상의 이익을 불법 편법적으로 수취하거나 이 과정에서 명의도용 등의 행위가 발생하는 것을 방지하기 위한 목적 및 서비스 제공과 관련된 각종 문의사항에 응대하기 위해 회원 탈퇴 후 1개월 동안 회원가입 시 동의하신 회원의 개인정보를 보관합니다. 또한, 관계법령의 규정에 의하여 보존할 필요성이 있는 경우에는 관계법령에 따라 보존합니다. 유효기간이라 함은 일정기간(1년) 서비스를 이용하지 않은 경우로써, 탈퇴 등의 조치가 적용됩니다.<br>
-  * 회원의 개인정보는 고객님의 본 서비스 회원 탈퇴 이후에도 상법 및 ‘전자상거래 등에서의 소비자보호에 관한 법률(이하 ‘전자상거래법’이라 함), 전자금융거래법, 여신전문금융업법 국세기본법, 법인세법, 부가가치세법 등 관계법령에 따라 보존할 필요가 있는 경우에는 회사는 관계법령에서 정한 기간 동안 회원정보를 보관합니다. 이 경우 회사는 보관하는 정보를 그 보관의 목적으로만 이용하며 상세 항목 및 각 보유기간은 다음과 같습니다
+## 2. Purpose of Use
+  * Used to verify the identity of the Individual, confirm the Individual’s intention for subscribing to the Service, and verify minors, as well as prevent unlawful use by delinquent members.
+* Serves as statistics that provide for the stable provision and improvement of the Service, and shall be used to handle customer inquiries and complaints that occur during Service usage.
+* Used for the calculation service and retaining of the records of ecommerce transactions.
+* Used for service/event planning and to provide an optimized Service according to user type and country interest.
 
 |관련 법률 |목적 |수집항목 |보유기간
 |:-----:|-----|-----|-----|
