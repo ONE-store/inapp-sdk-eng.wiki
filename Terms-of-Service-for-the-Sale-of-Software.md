@@ -41,7 +41,7 @@ Any matters not stipulated in the TOS shall be governed in accordance with appli
 2. Only an individual over 14 or a business entity (i.e., business operator that is a natural person or a legal entity) may subscribe as a Member, and the Applicant shall apply for subscription in the Applicant’s real name. For this purpose, the Company may request verification of real name or certification of identity through a specialized institution. If the Applicant uses the name of another person or a stolen identity, the use of the Service may be restricted or the Applicant may be subject to punishment in accordance with applicable laws and regulations. 
 3. A. The Applicant will consent to the TOS, and fill out the following information, such as personal information, in the application form provided by the Company:
 
-1) Mandatory items for an individual Member
+- 1) Mandatory items for an individual Member
 * Name 
 * ID (unique number) and Password 
 *Mobile phone number 
@@ -50,7 +50,7 @@ Any matters not stipulated in the TOS shall be governed in accordance with appli
 * Payment account information 
 * Other items that the Company may deem necessary (Ex: Collection of resident registration numbers by laws) 
 
-2) Mandatory items for a Member that is a business entity
+- 2) Mandatory items for a Member that is a business entity
 * Campany Name and Representative Name
 * ID (unique number) and Password 
 * Mobile phone number 
@@ -61,18 +61,18 @@ Any matters not stipulated in the TOS shall be governed in accordance with appli
 * Business’s telephone number and fax number
 * Other items that the Company may deem necessary
 
-3) The Company may withhold or suspend its approval of the service application in any of the following circumstances:
+- 3) The Company may withhold or suspend its approval of the service application in any of the following circumstances:
 * If it is found in the process for verifying the validity of the real name that the Applicant has applied for the Service using the name of another person;
 * If the Applicant re-applies for the Service within two (2) months of the termination of the Use Contract by the Company; 
 * When the Applicant whose membership was suspended by the Company re-applies for the Use Contract after voluntarily terminating the Use Contract during such suspension period;
 * If the Company lacks sufficient equipment/facilities to provide the Service or if there is a technical difficulty; or
 * If it is discovered that the application for use breaches the TOS or is illegal or undue, or if the Company, at its reasonable discretion, considers such withholding or suspension of approval to be necessary.
 
-4. In the event that the Company withholds or suspends its approval of the application for subscription in accordance with the previous Section, the Company will notify the Applicant of such fact.
-5. The Use Contract shall become effective upon the Company’s declaration of completion of subscription in the process of subscription to membership.
-6. If necessary for the purpose of improving the Service quality or otherwise, the Company may differentiate the use of Service through the subdivision of Service available time, number of uses, Service menu, or other necessary items, by dividing its Members by class.
-7. Consent to the TOS by a Member shall be deemed as consent to all Services provided or be provided by the Company.
-8. Any and all items announced/notified by the Company to the Member through its Website or the Developer Centre in accordance with any contract, agreement, or commitment that is additionally executed by mutual agreement between the Company and the Member with respect to the TOS, or the Company’s policy changes, revision and enactment of laws and regulations or public notification or instruction by public institutions or otherwise, shall be integrated into and constitute an integral part of the Use Contract.
+- 4. In the event that the Company withholds or suspends its approval of the application for subscription in accordance with the previous Section, the Company will notify the Applicant of such fact.
+- 5. The Use Contract shall become effective upon the Company’s declaration of completion of subscription in the process of subscription to membership.
+- 6. If necessary for the purpose of improving the Service quality or otherwise, the Company may differentiate the use of Service through the subdivision of Service available time, number of uses, Service menu, or other necessary items, by dividing its Members by class.
+- 7. Consent to the TOS by a Member shall be deemed as consent to all Services provided or be provided by the Company.
+- 8. Any and all items announced/notified by the Company to the Member through its Website or the Developer Centre in accordance with any contract, agreement, or commitment that is additionally executed by mutual agreement between the Company and the Member with respect to the TOS, or the Company’s policy changes, revision and enactment of laws and regulations or public notification or instruction by public institutions or otherwise, shall be integrated into and constitute an integral part of the Use Contract.
 
 # Article 7 (Supporting Document)
 
