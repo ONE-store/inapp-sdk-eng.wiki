@@ -16,7 +16,7 @@ In order to protect your Personal Information, the Company makes its best effort
 |Information Type |Purpose |Items |
 |:-----:|-----|-----|
 |Essential Information| User identification and identity verification ￼￼|Full Name, ID, Password, Birth Date, Security Question/Answer, Telephone Number, Mobile Phone Number, Country, Address, Individual Identity Authentication Information* 
-| |Receipt and handling of complaints related to use of the service | Email, Telephone Number, Mobile Phone Number 
+|Essential Information|Receipt and handling of complaints related to use of the service | Email, Telephone Number, Mobile Phone Number 
 |Essential Information|Operation and analysis of the user’s use of the service | IP Address, Date/Time of Visits, Web Browser Cookies
 |Essential Information|Detection of fraudulent transactions| ID, Full Name, Date of Withdrawal, Reasons for Withdrawal 
 |Essential Information|Verification of circumstances of use of service| IP Address, Date/Time of Visits, Web Browser Cookies 
@@ -33,7 +33,7 @@ In order to protect your Personal Information, the Company makes its best effort
 |Essential Information|Verification of circumstances of use of service|IP Address, Date/Time of Visits, Web Browser Cookies 
 |Optional Information|Financial information for use of invoicing, tax, and payment services|Corporate Registration Number, Bank Account, Copy of Bank Statement
 
-####  Individual Identity Authentication Information (only applied to Korean Members)
+> Individual Identity Authentication Information (only applied to Korean Members)
 
 |Authentication Method|Information Used for Authentication|Information Saved After Authentication 
 |:-----:|-----|-----|
