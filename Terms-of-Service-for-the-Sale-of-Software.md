@@ -42,7 +42,7 @@ Any matters not stipulated in the TOS shall be governed in accordance with appli
 3. A. The Applicant will consent to the TOS, and fill out the following information, such as personal information, in the application form provided by the Company:
 
 - 1) Mandatory items for an individual Member
-** Name 
+- * Name 
 * ID (unique number) and Password 
 *Mobile phone number 
 * SMS Authentication number 
@@ -114,12 +114,12 @@ The Company shall be responsible only for system operation and management for ef
 
 1. Nonconforming Product for sale that fall under any of the following categories shall not be sold, and the Member who registers such nonconforming Product for sale shall take all related responsibilities.
 
-1) Products with false or exaggerated advertisement; 
-2) Products that infringe a third party’s rights, such as intellectual property rights, trademark, etc; 
-3) Obscene or pornographic materials that are prohibited from being distributed under applicable laws and regulations, including the Criminal Law and the IC Network Act; 
-4) Unauthorized or illegally reproduced videos, records, games, etc; 
-5) Products classified as nonconforming Products for sale in accordance with a separate ‘[Onestore review guideline](http://dev.onestore.co.kr/devpoc/reference/view/Review_Guideline)’; or 
-6) Products violating any other applicable laws and regulations. 
+- 1) Products with false or exaggerated advertisement; 
+- 2) Products that infringe a third party’s rights, such as intellectual property rights, trademark, etc; 
+- 3) Obscene or pornographic materials that are prohibited from being distributed under applicable laws and regulations, including the Criminal Law and the IC Network Act; 
+- 4) Unauthorized or illegally reproduced videos, records, games, etc; 
+- 5) Products classified as nonconforming Products for sale in accordance with a separate ‘[Onestore review guideline](http://dev.onestore.co.kr/devpoc/reference/view/Review_Guideline)’; or 
+- 6) Products violating any other applicable laws and regulations. 
 
 2. In the event that any nonconforming Product for sale is found, the Company may delete information on the applicable Product or suspend their sale, and furthermore, may cancel any completed transaction if the applicable Product have been already sold. In such case, any Commission paid by the Member for the cancelled transaction shall not be refunded.
 3. The Company may suspend the membership of the Member who has registered nonconforming Product for sale, or withdraw such Member from the Service. The Company may claim against the Member for any and all damages arising out of or in connection with nonconforming Product for sale.
