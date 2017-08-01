@@ -221,4 +221,4 @@ This Privacy Policy was enacted on June 30, 2009. Any additions, deletions, or r
 The parties hereto acknowledge that this Privacy Policy was originally written in the Korean language and this is an English translation of such Korean Privacy Policy, provided for your convenience only. If any discrepancy exists between the Korean and English versions, the Korean version will take precedence.
 
 **[Supplementary Provision]**
-(Date of Enforcement) These TOS shall be effective as of 26 December, 2016
+(Date of Enforcement) These TOS shall be effective as of 01 August, 2017
