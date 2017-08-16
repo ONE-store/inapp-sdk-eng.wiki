@@ -114,7 +114,7 @@ http://iap.tstore.co.kr:8090/billIntf/billinglog/billloginquiry.action?DATE=2016
 
 This API can verify an e-receipt whichi is issued after an In-App product is purchased. It can send a request to and receive a response from the App2Server through the SDK. When it comes to the e-receipt verification, you are allowed only to **check the verification histoy within 10 minutes after the completion of purchase.** Currently, **only a single inquiry is available.** 
 
-###API Conntection Flow
+### API Conntection Flow
 
 **Built-in Model**
 
