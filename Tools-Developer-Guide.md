@@ -131,12 +131,16 @@ http://onesto.re/{product ID}?referrer=(STRING)
 ```{http}
 onestore://common/product/0000652407?referrer=com.square_enix.android.finalfantasy_sp 
 
-또는 
+or 
 
 http://onesto.re/0000652407?referrer=com.square_enix.android.finalfantasy_sp
 ```
 
 <br>
+
+
+**intent filter in AndroidManifest.xml**
+
 
 ## Call URL scheme from Mobile Web page
 
