@@ -141,6 +141,14 @@ http://onesto.re/0000652407?referrer=com.square_enix.android.finalfantasy_sp
 
 **intent filter in AndroidManifest.xml**
 
+```{http}
+<receiver android:name="com.tune.TuneTracker" android:exported="true">
+    <intent-filter>
+        <action android:name="com.android.vending.INSTALL_REFERRER" />
+        <action android:name="com.onestore.android.shopclient.INSTALL_REFERRER" />
+    </intent-filter>
+</receiver>
+
 
 ## Call URL scheme from Mobile Web page
 
