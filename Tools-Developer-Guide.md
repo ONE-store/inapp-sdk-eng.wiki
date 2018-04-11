@@ -9,12 +9,12 @@ This guide describes URL Scheme connection and various APIs of the ONE store App
 
 You can use URL scheme to open an app download page of ONE store in your mobile apps and browsers. Strings like `http://`, `ftp://`, `market:`// are called `URL scheme’` The way to execute an App via the URL scheme is as follows:    
 
-- The URL scheme is passed to Android system when a user clicks the hyperlink in an app or a web page
-- The system checks whether there is an app which is directly executable through the URL scheme
-- If there is one, the App can receive this URL scheme, the App is run and delivered with this URL.
-- While being executed, the App performs certain features by referring to the contents included in the URL.
+- A URL scheme is passed to Android system when a user clicks a hyperlink with it in an app or a web page
+- The system checks whether there is an app installed in the device which is directly executable through the URL scheme
+- If there is one, the system runs the app, passing over the URL scheme
+- While being executed, the app would perform certain features by referring to the contents included in the URL scheme.
 
-> If you run ONE store App on the web page using the URL scheme, you are required to implement an exception handling feature for an App, which is not installed. 
+> If you use the URL scheme through a mobile browser, you would need to implement an exception handling feature just in case ONE store is not installed in a device 
 
 <br>
 
@@ -25,19 +25,19 @@ You can use URL scheme to open an app download page of ONE store in your mobile 
   
 ### App/Game Detail Call
 
-In Product View, the clients of each mobile operator move to ‘See Details’ sceen for the corresponding product ID (‘See Details’ screen of a single product).
+In Product View, the clients of each mobile operator move to ‘See Details’ screen for the corresponding product ID (‘See Details’ screen of a single product).
 
 
 
 **Specification**
 ```{http}
-onestore://common/product/{product ID = PID}?view_type={value}
+onestore://common/product/{product ID = PID}
 
 ```
 
 **Sample**
 ```{http}
-onestore://common/product/0000252337?view_type=1
+onestore://common/product/0000252337
 
 ```
 
