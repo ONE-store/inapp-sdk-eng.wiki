@@ -138,6 +138,7 @@ http://onesto.re/0000652407?referrer=com.square_enix.android.finalfantasy_sp
 
 <br>
 
+Your app has to include "com.onestore.android.shopclient.INSTALL_REFERRER" of an intent filter in receiver of AndroidManifest.xml.
 
 **intent filter in AndroidManifest.xml**
 
@@ -149,6 +150,8 @@ http://onesto.re/0000652407?referrer=com.square_enix.android.finalfantasy_sp
     </intent-filter>
 </receiver>
 
+```
+<br>
 
 ## Call URL scheme from Mobile Web page
 
