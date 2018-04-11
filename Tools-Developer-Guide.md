@@ -109,9 +109,9 @@ http://onesto.re/0000252337
 
 <br>
 
-### Check referrer Statistics
+### Referrer Support
 
-If the statistic value of intent is required, enter the following items in common after command according to the following criteria. 
+If you need to analyze advertisement performance or collect statistical data, you would want to attach referrer parameter to the end of URL scheme. Once your app has an appropriate intent filter in AndroidManifest.xml, ONE Store will bring back the referrer to your app which you pass to ONE store through URL scheme in an advertisement.
 
 
 > For more detail, refer to Tool [**Reference**.](./Tools-Reference)
@@ -119,30 +119,21 @@ If the statistic value of intent is required, enter the following items in commo
 
 **Specification**
 ```{http}
-onestore://common/{individual connection command}?refType=(Int)&referrer=(STRING)&callerType=(INT) 
+onestore://common/product/{product ID}?referrer=(STRING)
+
+or 
+
+http://onesto.re/{product ID}?referrer=(STRING)
 
 ```
 
 **Sample**
-
-If you connect to the FINAL FANTASY VI (0000652407) download page in FINAL FANTASY I(com.square_enix.android.finalfantasy_sp),
-
 ```{http}
-onestore://common/product/0000652407?refType=1&referrer=com.square_enix.android.finalfantasy_sp&callerType=7
+onestore://common/product/0000652407?referrer=com.square_enix.android.finalfantasy_sp 
 
-```
+또는 
 
-
-If you connect to the FINAL FANTASY VI (0000652407) download page in the event web page,
-
-```{http}
-onestore://common/product/0000652407?refType=2&referrer=http://goo.gl/tQu1mP&callerType=8
-```
-
-If you connect to the FINAL FANTASY VI (0000652407) download page in partnership with HUNGRY APP(0000309884), 
-
-```{http}
-onestore://common/product/0000652407?refType=3&referrer=HUNGRY APP+0000309884&callerType=15
+http://onesto.re/0000652407?referrer=com.square_enix.android.finalfantasy_sp
 ```
 
 <br>
