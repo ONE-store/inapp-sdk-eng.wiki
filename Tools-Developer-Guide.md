@@ -7,11 +7,11 @@ This guide describes URL Scheme connection and various APIs of the ONE store App
 
 # URL Scheme Connection of ONE store App
 
-Please try `custom URL scheme` to run mobile Apps and ONE store Apps in the browser. Strings like `http://`, `ftp://`, `market:`// are called `URL scheme’` The way to execute an App via the URL scheme is as follows:    
+You can use URL scheme to open an app download page of ONE store in your mobile apps and browsers. Strings like `http://`, `ftp://`, `market:`// are called `URL scheme’` The way to execute an App via the URL scheme is as follows:    
 
-- The URL scheme is passed to the system when hyperlink is clicked in the App or web page
-- Check the URL scheme passed by the system to see if the App is executable
-- If the App can receive this URL scheme, the App is run and delivered with this URL.
+- The URL scheme is passed to Android system when a user clicks the hyperlink in an app or a web page
+- The system checks whether there is an app which is directly executable through the URL scheme
+- If there is one, the App can receive this URL scheme, the App is run and delivered with this URL.
 - While being executed, the App performs certain features by referring to the contents included in the URL.
 
 > If you run ONE store App on the web page using the URL scheme, you are required to implement an exception handling feature for an App, which is not installed. 
