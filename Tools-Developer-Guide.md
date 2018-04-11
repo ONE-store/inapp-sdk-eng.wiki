@@ -31,7 +31,7 @@ In Product View, the clients of each mobile operator move to ‘See Details’ s
 
 **Specification**
 ```{http}
-onestore://common/product/{product ID = PID}
+onestore://common/product/{product ID}
 
 ```
 
@@ -69,7 +69,7 @@ If the corresponding product is not the latest version, the updated version is a
 
 **Specification**
 ```{http}
-onestore://common/product/bg_update/{product ID = PID}
+onestore://common/product/bg_update/{product ID}
 
 ```
 
