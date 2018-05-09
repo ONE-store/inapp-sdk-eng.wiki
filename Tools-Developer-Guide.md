@@ -126,11 +126,11 @@ http://onesto.re/{product ID}?referrer=(STRING)
 
 **Sample**
 ```{http}
-onestore://common/product/0000652407?referrer=com.square_enix.android.finalfantasy_sp 
+onestore://common/product/0000652407?referrer=com.square_enix.android.finalfantasy_sp%26ck%3d5416300%26sn%3d17866395096%26cid%3d961204606_17866395096
 
 or 
 
-http://onesto.re/0000652407?referrer=com.square_enix.android.finalfantasy_sp
+http://onesto.re/0000652407?referrer=com.square_enix.android.finalfantasy_sp%26ck%3d5416300%26sn%3d17866395096%26cid%3d961204606_17866395096
 ```
 
 <br>
