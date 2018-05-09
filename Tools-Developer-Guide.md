@@ -111,10 +111,7 @@ http://onesto.re/0000252337
 
 ### Referrer Support
 
-If you need to analyze advertisement performance or collect statistical data, you would want to attach referrer parameter to the end of URL scheme. Once your app has an appropriate intent filter in AndroidManifest.xml, ONE Store will bring back the referrer to your app which you pass to ONE store through URL scheme in an advertisement.
-
-
-> For more detail, refer to Tool [**Reference**.](./Tools-Reference)
+If you need to analyze advertisement performance or collect statistical data, you would want to attach referrer parameter to the end of URL scheme. Because every tracking tool including AdBrix, TUNE, Adjust, and Appsflyer is supported, you can easily collect and analyze install marekting performance with a measurement URL you issue in your tracking tool. ONE Store support maximum 60 days look-back window, so that you can tailor it in your tracking tool according to your exact marketing purpose. 
 
 
 **Specification**
@@ -136,21 +133,6 @@ or
 http://onesto.re/0000652407?referrer=com.square_enix.android.finalfantasy_sp
 ```
 
-<br>
-
-Your app has to include "com.onestore.android.shopclient.INSTALL_REFERRER" of an intent filter in receiver of AndroidManifest.xml.
-
-**intent filter in AndroidManifest.xml**
-
-```{http}
-<receiver android:name="com.tune.TuneTracker" android:exported="true">
-    <intent-filter>
-        <action android:name="com.android.vending.INSTALL_REFERRER" />
-        <action android:name="com.onestore.android.shopclient.INSTALL_REFERRER" />
-    </intent-filter>
-</receiver>
-
-```
 <br>
 
 ## Call URL scheme from Mobile Web page
