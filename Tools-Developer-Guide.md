@@ -109,7 +109,7 @@ http://onesto.re/0000252337
 
 <br>
 
-### Referrer Support
+### Referrer Support (Tracking tool support)
 
 If you need to analyze advertisement performance or collect statistical data, you would want to attach referrer parameter to the end of URL scheme. Because every tracking tool including AdBrix, TUNE, Adjust, and Appsflyer is supported, you can easily collect and analyze install marekting performance with a measurement URL you issue in your tracking tool. ONE Store support maximum 60 days look-back window, so that you can tailor it in your tracking tool according to your exact marketing purpose. 
 
