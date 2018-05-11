@@ -1,3 +1,13 @@
+**< NOTE >**
+
+This documents are for ONE store IAP SDK v16(API v4).
+If you are looking for the latest version of ONE store IAP SDK v17(API v5), please refer to the url below:
+
+URL for the latest documents and downloads of ONE store IAP SDK v17(API v5) : [https://dev.onestore.co.kr/devpoc/reference/view/IAP_v17](https://dev.onestore.co.kr/devpoc/reference/view/IAP_v17)
+
+***
+
+
 This instruction guide is to help you apply the IAP SDK for an Android App in Unity3D environment.
 
 You can download default libraries (unity_adaptor) and test Apps related to Unity at  [Download](./IAP-Download).
