@@ -71,7 +71,7 @@ However, if you have not entered signing information, you could download the uns
 ![보안 센터 – ARM 적용된 SS-APK 다운로드](https://github.com/ONE-store/inapp-sdk/wiki/images/ARM06.png)
 
 
-
+<!--
 **Download ARM Verification Tool & Register Test Device**
 
 >Download ARM verification tool at: Verification Tool Download.
@@ -99,3 +99,4 @@ For the test checklist detail, refer to Tools *[Reference](./Tools-Reference)*
 >   - For more detail, refer to the following URLs
 >       * [http://developer.android.com/tools/publishing/app-signing.html](http://developer.android.com/tools/publishing/app-signing.html)
 >       * [http://developer.android.com/intl/ko/tools/help/zipalign.html](http://developer.android.com/intl/ko/tools/help/zipalign.html)
+-->
