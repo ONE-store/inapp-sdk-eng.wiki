@@ -101,4 +101,4 @@ For the test checklist detail, refer to Tools *[Reference](./Tools-Reference)*
 >       * [http://developer.android.com/intl/ko/tools/help/zipalign.html](http://developer.android.com/intl/ko/tools/help/zipalign.html)
 -->
 
-For more information of the app signing, please refer to the link : [https://developer.android.com/studio/publish/app-signing](https://developer.android.com/studio/publish/app-signing)
+For more information on the app signing, please refer to the link : [https://developer.android.com/studio/publish/app-signing](https://developer.android.com/studio/publish/app-signing)
