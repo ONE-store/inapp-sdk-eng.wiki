@@ -3,6 +3,11 @@
 
 This guide describes Application DRM (hereafter referred to as “ARM”), which is provided by ONE store as a solution to prevent illegal copying of Apps. 
 
+# Notes
+
+ONE store ARM does not support a multi dex apk.
+
+
 <br>
 
 # Application DRM 
