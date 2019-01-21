@@ -87,13 +87,13 @@ You can easily generate a connection address of App detail page by using product
 
 **Specification**
 ```{http}
-http://onesto.re/{productID}
+https://onesto.re/{productID}
 
 ```
 
 **Sample**
 ```{http}
-http://onesto.re/0000252337
+https://onesto.re/0000252337
 
 ```
 
@@ -120,7 +120,7 @@ onestore://common/product/{product ID}?referrer=(STRING)
 
 or 
 
-http://onesto.re/{product ID}?referrer=(STRING)
+https://onesto.re/{product ID}?referrer=(STRING)
 
 ```
 
@@ -130,7 +130,7 @@ onestore://common/product/0000652407?referrer=com.square_enix.android.finalfanta
 
 or 
 
-http://onesto.re/0000652407?referrer=com.square_enix.android.finalfantasy_sp%26ck%3d5416300%26sn%3d17866395096%26cid%3d961204606_17866395096
+https://onesto.re/0000652407?referrer=com.square_enix.android.finalfantasy_sp%26ck%3d5416300%26sn%3d17866395096%26cid%3d961204606_17866395096
 ```
 
 <br>
@@ -148,7 +148,7 @@ It can be immediately executed with an App. However, if setTimeout occurs using 
 ```{javascript}
 
 var url = "onestore://common/product/0000252337?view_type=1"; 
-var ONEstoreUrl = "http://onesto.re/0000252337" 
+var ONEstoreUrl = "https://onesto.re/0000252337" 
 
 function onClickApp(url) { 
     var clickedAt = +new Date; 
