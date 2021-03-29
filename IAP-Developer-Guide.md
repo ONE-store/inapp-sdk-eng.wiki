@@ -764,7 +764,7 @@ The Self Test is available only when the test phone number registered in the tes
 If you have difficulty in performing the Self Test as a foreign developer or you use the devices that are not supported by ONE store, use “IAP Setting App”, and you can run a normal test. 
 Download the App above, and set up the App following the instructions below.
 >
-<a class="c_btn" id="MDMsetting" style="color:#ffebee;"> [Download IAP Setting App](http://dev.onestore.co.kr/devpoc/reference/attach/iap_mdn_setting.apk/TstoreDevCenter/Tools_IAP)</a>
+<a class="c_btn" id="MDMsetting" style="color:#ffebee;"> [Download IAP Setting App](https://dev.onestore.co.kr/wiki/ko/doc/files/1572892/8291630/1/1603439172137/IAP_mdn_settings.apk)</a>
 >
 >>1. Check "Enable Setting".
 2. Set up "Mobile Operator (Carrier)"and enter "Mobile Phone Number(MDN)".
